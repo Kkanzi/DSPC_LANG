@@ -1,0 +1,8 @@
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DB\bin\Debug\Solva.Framework.DB.dll
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DB\bin\Debug\Solva.Framework.DB.pdb
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DB\bin\Debug\Oracle.DataAccess.dll
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DB\obj\Debug\Solva.Framework.DB.csproj.CoreCompileInputs.cache
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DB\obj\Debug\Solva.Framework.DB.csproj.CopyComplete
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DB\obj\Debug\Solva.Framework.DB.dll
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DB\obj\Debug\Solva.Framework.DB.pdb
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DB\obj\Debug\Solva.Framework.DB.csprojAssemblyReference.cache

@@ -1,0 +1,10 @@
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.SmartUpdater\bin\Debug\Solva.Framework.SmartUpdater.exe.config
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.SmartUpdater\bin\Debug\Solva.Framework.SmartUpdater.exe
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.SmartUpdater\bin\Debug\Solva.Framework.SmartUpdater.pdb
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.SmartUpdater\obj\x86\Debug\Solva.Framework.SmartUpdater.Properties.Resources.resources
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.SmartUpdater\obj\x86\Debug\Solva.Framework.SmartUpdater.SmartUpdater.resources
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.SmartUpdater\obj\x86\Debug\Solva.Framework.SmartUpdater.csproj.GenerateResource.cache
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.SmartUpdater\obj\x86\Debug\Solva.Framework.SmartUpdater.csproj.CoreCompileInputs.cache
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.SmartUpdater\obj\x86\Debug\Solva.Framework.SmartUpdater.exe
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.SmartUpdater\obj\x86\Debug\Solva.Framework.SmartUpdater.pdb
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.SmartUpdater\obj\x86\Debug\Solva.Framework.SmartUpdater.csprojAssemblyReference.cache

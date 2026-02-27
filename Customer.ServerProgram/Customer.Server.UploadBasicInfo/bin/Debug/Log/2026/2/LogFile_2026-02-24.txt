@@ -1,0 +1,10 @@
+[2026-02-24 15:20:43][PROGRAM][START] 
+[2026-02-24 15:20:43][MQ INIT][] MQ 전송 초기화
+[2026-02-24 15:20:43][입력][GetMethodAgentMqBasicInfo] System.Net.WebException: 원격 이름을 확인할 수 없습니다.: 'spcportal.hd-ce.com'
+   위치: System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   위치: System.Net.HttpWebRequest.GetRequestStream()
+   위치: Customer.Framework.Data.clsRabbitMQ.GetMethodAgentMqBasicInfo(String& rCode, String& rMsg) 파일 C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\Customer.Framework\Customer.Framework.Data\clsRabbitMQ.cs:줄 355
+[2026-02-24 15:20:43][MQ INIT][] ServerUrl : WlD+DQG4XUl5nrXut0a/ELyIf4/dXeoS3IiCndJvh7A2jf+AmJSPLVSgX+HBZ3TUfcp9PQxn14f3LTOg+ejfF2uQVEEOjg+xm+AW2wPls0C+X355prjrZmJTznaw68Oef6jV+8XUjaQ98eYfjfZ/sLv1x5bBdJ+MvAHTtGpnmXk=
+[2026-02-24 15:20:43][MQ INIT][] ServerHostName : sYreW4+gG/k5t75CdywAAeoIuRqchWuSWwoxaRMbcERy/btEvR0/gl35VQ8vkO6xAAUNSihJkFxhPEnsal8T4XsJbffYG5D776XTv3QsBfpoHutLghzwAwW4Hz7Mn+PsN003eS1K0HFT8Er9xXCgdW75Cs6wp2T23Btx4NQAj/0=
+[2026-02-24 15:20:43][MQ INIT][] ServerPort : U09NJZPjG4njPUNUMHfNVjoBF5QvTeiaBXZoLhn6MZXMI08D/FzkTcxXXi0OY3S9FcANEYxhZf1NWsTxDVUqPlVV/k7tY2KlRBvCAzKVYGWM4ViS4hk0eMX9gEARIjNVQddkAtWT/78J2dB5Zi/pCuPr9aCgvyVgloJOymwNLgo=
+[2026-02-24 15:20:43][MQ INIT][] UserID : IkoDe7VSrBXJcyKVR6w+Y6LW1bdqyTa8gzqpsq9T7d4mXMh9yAS0kdrQLAIvAvq92uP8zDoqkstbacvWIq895LLO386iLfjRFIpQ4Zd9zxqGgANNZv3ZdA+S3lCfz5EnSLlavpUZtfVxcY/X1Ni5CSTzHslAnLwh8S7ch7PeKnA=

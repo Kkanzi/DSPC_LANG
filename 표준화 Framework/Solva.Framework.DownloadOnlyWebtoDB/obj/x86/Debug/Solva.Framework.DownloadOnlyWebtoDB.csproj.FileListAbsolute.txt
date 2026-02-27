@@ -1,0 +1,15 @@
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWebtoDB\bin\Debug\Solva.Framework.DownloadOnlyWebtoDB.exe.config
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWebtoDB\bin\Debug\Solva.Framework.DownloadOnlyWebtoDB.exe
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWebtoDB\bin\Debug\Solva.Framework.DownloadOnlyWebtoDB.pdb
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWebtoDB\bin\Debug\Newtonsoft.Json.dll
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWebtoDB\bin\Debug\Solva.Framework.DB.dll
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWebtoDB\bin\Debug\Oracle.DataAccess.dll
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWebtoDB\bin\Debug\Solva.Framework.DB.pdb
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWebtoDB\obj\x86\Debug\Solva.Framework.DownloadOnlyWebtoDB.csprojAssemblyReference.cache
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWebtoDB\obj\x86\Debug\Solva.Framework.DownloadOnlyWebtoDB.Properties.Resources.resources
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWebtoDB\obj\x86\Debug\Solva.Framework.DownloadOnlyWebtoDB.DownloadOnlyWebtoDB.resources
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWebtoDB\obj\x86\Debug\Solva.Framework.DownloadOnlyWebtoDB.csproj.GenerateResource.cache
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWebtoDB\obj\x86\Debug\Solva.Framework.DownloadOnlyWebtoDB.csproj.CoreCompileInputs.cache
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWebtoDB\obj\x86\Debug\Solva.Framework.DownloadOnlyWebtoDB.csproj.CopyComplete
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWebtoDB\obj\x86\Debug\Solva.Framework.DownloadOnlyWebtoDB.exe
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWebtoDB\obj\x86\Debug\Solva.Framework.DownloadOnlyWebtoDB.pdb

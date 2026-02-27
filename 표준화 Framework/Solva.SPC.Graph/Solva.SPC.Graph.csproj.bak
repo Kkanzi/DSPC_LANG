@@ -1,0 +1,142 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{CF98A2EB-4B44-484F-8398-56162E615D78}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Solva.SPC.Graph</RootNamespace>
+    <AssemblyName>Solva.SPC.Graph</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>Svn</SccProjectName>
+    <SccLocalPath>Svn</SccLocalPath>
+    <SccAuxPath>Svn</SccAuxPath>
+    <SccProvider>SubversionScc</SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevExpress.Charts.v12.2.Core, Version=12.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Data.v12.2, Version=12.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Printing.v12.2.Core, Version=12.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Utils.v12.2, Version=12.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraBars.v12.2, Version=12.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraCharts.v12.2, Version=12.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraCharts.v12.2.UI, Version=12.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v12.2.Wizard, Version=12.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraEditors.v12.2, Version=12.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="HistogramData.cs" />
+    <Compile Include="NormalCurveData.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ucBarPointChart.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucBarPointChart.Designer.cs">
+      <DependentUpon>ucBarPointChart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucHistogram.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucHistogram.Designer.cs">
+      <DependentUpon>ucHistogram.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucPareto.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucPareto.Designer.cs">
+      <DependentUpon>ucPareto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucBarCumChart.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucBarCumChart.Designer.cs">
+      <DependentUpon>ucBarCumChart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucScatterChart.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucScatterChart.Designer.cs">
+      <DependentUpon>ucScatterChart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucTrendChart.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucTrendChart.Designer.cs">
+      <DependentUpon>ucTrendChart.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="ucBarPointChart.resx">
+      <DependentUpon>ucBarPointChart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucHistogram.resx">
+      <DependentUpon>ucHistogram.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucPareto.resx">
+      <DependentUpon>ucPareto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucBarCumChart.resx">
+      <DependentUpon>ucBarCumChart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucScatterChart.resx">
+      <DependentUpon>ucScatterChart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucTrendChart.resx">
+      <DependentUpon>ucTrendChart.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Solva.Framework.Comm\Solva.Framework.Comm.csproj">
+      <Project>{4F0B8CDF-266C-45AA-B6B3-605809C18558}</Project>
+      <Name>Solva.Framework.Comm</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Solva.STAT.Basic\Solva.STAT.Basic.csproj">
+      <Project>{ECD18641-589D-42F1-A8EB-2BB4E9A1154A}</Project>
+      <Name>Solva.STAT.Basic</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

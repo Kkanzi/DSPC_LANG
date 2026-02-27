@@ -1,0 +1,11 @@
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\데이터 수집\GatherData\GatherData_KG21\bin\Debug\config.ini
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\데이터 수집\GatherData\GatherData_KG21\bin\Debug\GatherData_KG21.exe.config
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\데이터 수집\GatherData\GatherData_KG21\bin\Debug\GatherData_KG21.exe
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\데이터 수집\GatherData\GatherData_KG21\bin\Debug\GatherData_KG21.pdb
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\데이터 수집\GatherData\GatherData_KG21\obj\Debug\GatherData_KG21.MainForm.resources
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\데이터 수집\GatherData\GatherData_KG21\obj\Debug\GatherData_KG21.Properties.Resources.resources
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\데이터 수집\GatherData\GatherData_KG21\obj\Debug\GatherData_KG21.csproj.GenerateResource.cache
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\데이터 수집\GatherData\GatherData_KG21\obj\Debug\GatherData_KG21.csproj.CoreCompileInputs.cache
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\데이터 수집\GatherData\GatherData_KG21\obj\Debug\GatherData_KG21.exe
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\데이터 수집\GatherData\GatherData_KG21\obj\Debug\GatherData_KG21.pdb
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\데이터 수집\GatherData\GatherData_KG21\obj\Debug\GatherData_KG21.csprojAssemblyReference.cache

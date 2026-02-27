@@ -1,0 +1,9 @@
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.STAT.Basic\bin\Debug\Solva.STAT.Basic.dll
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.STAT.Basic\bin\Debug\Solva.STAT.Basic.pdb
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.STAT.Basic\bin\Debug\MathNet.Numerics.dll
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.STAT.Basic\bin\Debug\Meta.Numerics.dll
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.STAT.Basic\obj\Debug\Solva.STAT.Basic.csproj.CoreCompileInputs.cache
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.STAT.Basic\obj\Debug\Solva.STAT.Basic.csproj.CopyComplete
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.STAT.Basic\obj\Debug\Solva.STAT.Basic.dll
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.STAT.Basic\obj\Debug\Solva.STAT.Basic.pdb
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.STAT.Basic\obj\Debug\Solva.STAT.Basic.csprojAssemblyReference.cache

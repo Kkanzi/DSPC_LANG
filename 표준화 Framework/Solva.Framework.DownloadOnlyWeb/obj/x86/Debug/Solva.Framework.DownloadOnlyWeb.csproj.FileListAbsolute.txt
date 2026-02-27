@@ -1,0 +1,12 @@
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWeb\bin\Debug\Solva.Framework.DownloadOnlyWeb.exe.config
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWeb\bin\Debug\Solva.Framework.DownloadOnlyWeb.exe
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWeb\bin\Debug\Solva.Framework.DownloadOnlyWeb.pdb
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWeb\bin\Debug\Newtonsoft.Json.dll
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWeb\obj\x86\Debug\Solva.Framework.DownloadOnlyWeb.Properties.Resources.resources
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWeb\obj\x86\Debug\Solva.Framework.DownloadOnlyWeb.SmartUpdaterWeb.resources
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWeb\obj\x86\Debug\Solva.Framework.DownloadOnlyWeb.csproj.GenerateResource.cache
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWeb\obj\x86\Debug\Solva.Framework.DownloadOnlyWeb.csproj.CoreCompileInputs.cache
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWeb\obj\x86\Debug\Solva.Framework.DownloadOnlyWeb.csproj.CopyComplete
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWeb\obj\x86\Debug\Solva.Framework.DownloadOnlyWeb.exe
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWeb\obj\x86\Debug\Solva.Framework.DownloadOnlyWeb.pdb
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.DownloadOnlyWeb\obj\x86\Debug\Solva.Framework.DownloadOnlyWeb.csprojAssemblyReference.cache

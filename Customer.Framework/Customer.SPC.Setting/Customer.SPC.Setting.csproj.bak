@@ -1,0 +1,272 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{D582CFBF-D47B-4070-B080-1D2D739DBB5E}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Customer.SPC.Setting</RootNamespace>
+    <AssemblyName>Customer.SPC.Setting</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>Svn</SccProjectName>
+    <SccLocalPath>Svn</SccLocalPath>
+    <SccAuxPath>Svn</SccAuxPath>
+    <SccProvider>SubversionScc</SccProvider>
+    <TargetFrameworkProfile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevExpress.Data.v12.2, Version=12.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Printing.v12.2.Core, Version=12.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Utils.v12.2, Version=12.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraEditors.v12.2, Version=12.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGrid.v12.2, Version=12.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraLayout.v12.2, Version=12.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="Microsoft.Web.WebView2.Core, Version=1.0.3537.50, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.Web.WebView2.1.0.3537.50\lib\net462\Microsoft.Web.WebView2.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.WinForms, Version=1.0.3537.50, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.Web.WebView2.1.0.3537.50\lib\net462\Microsoft.Web.WebView2.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.Wpf, Version=1.0.3537.50, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.Web.WebView2.1.0.3537.50\lib\net462\Microsoft.Web.WebView2.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="InfoSpecApprove.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InfoSpecApprove.designer.cs">
+      <DependentUpon>InfoSpecApprove.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popDiagram.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popDiagram.designer.cs">
+      <DependentUpon>popDiagram.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RegisterDrawing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RegisterDrawing.designer.cs">
+      <DependentUpon>RegisterDrawing.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Resource1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resource1.resx</DependentUpon>
+    </Compile>
+    <Compile Include="SPC001010.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC001010.Designer.cs">
+      <DependentUpon>SPC001010.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC001020.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC001020.Designer.cs">
+      <DependentUpon>SPC001020.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC001030.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC001030.Designer.cs">
+      <DependentUpon>SPC001030.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC001040.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC001040.Designer.cs">
+      <DependentUpon>SPC001040.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC001050.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC001050.Designer.cs">
+      <DependentUpon>SPC001050.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC002010.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC002010.Designer.cs">
+      <DependentUpon>SPC002010.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC002011.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC002011.Designer.cs">
+      <DependentUpon>SPC002011.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC002020.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC002020.Designer.cs">
+      <DependentUpon>SPC002020.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC002060.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC002060.Designer.cs">
+      <DependentUpon>SPC002060.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC002050.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC002050.Designer.cs">
+      <DependentUpon>SPC002050.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC002090.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC002090.Designer.cs">
+      <DependentUpon>SPC002090.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC002100.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC002100.Designer.cs">
+      <DependentUpon>SPC002100.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC002005.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC002005.Designer.cs">
+      <DependentUpon>SPC002005.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="InfoSpecApprove.resx">
+      <DependentUpon>InfoSpecApprove.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popDiagram.resx">
+      <DependentUpon>popDiagram.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="RegisterDrawing.resx">
+      <DependentUpon>RegisterDrawing.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resource1.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resource1.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC001010.resx">
+      <DependentUpon>SPC001010.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC001020.resx">
+      <DependentUpon>SPC001020.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC001030.resx">
+      <DependentUpon>SPC001030.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC001040.resx">
+      <DependentUpon>SPC001040.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC001050.resx">
+      <DependentUpon>SPC001050.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC002010.resx">
+      <DependentUpon>SPC002010.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC002011.resx">
+      <DependentUpon>SPC002011.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC002020.resx">
+      <DependentUpon>SPC002020.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC002050.resx">
+      <DependentUpon>SPC002050.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC002060.resx">
+      <DependentUpon>SPC002060.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC002090.resx">
+      <DependentUpon>SPC002090.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC002100.resx">
+      <DependentUpon>SPC002100.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC002005.resx">
+      <DependentUpon>SPC002005.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\표준화 Framework\Solva.Framework.Comm\Solva.Framework.Comm.csproj">
+      <Project>{4f0b8cdf-266c-45aa-b6b3-605809c18558}</Project>
+      <Name>Solva.Framework.Comm</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\표준화 Framework\Solva.Framework.Data\Solva.Framework.Data.csproj">
+      <Project>{06e85a96-1e9f-40e5-84b6-eec996f1ace5}</Project>
+      <Name>Solva.Framework.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\표준화 Framework\Solva.Framework.DB\Solva.Framework.DB.csproj">
+      <Project>{0ed115da-9e36-43bb-b4b0-44a0a46eb8b0}</Project>
+      <Name>Solva.Framework.DB</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Customer.Framework.Data\Customer.Framework.Data.csproj">
+      <Project>{DA4E8D04-1B27-4F42-99E4-0B73783AC9BD}</Project>
+      <Name>Customer.Framework.Data</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="image\FolderIcon.png" />
+    <Content Include="image\FolderIcon_gray.png" />
+    <Content Include="image\no-image-red.jpg" />
+    <Content Include="image\no-image.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="..\..\packages\Microsoft.Web.WebView2.1.0.3537.50\build\Microsoft.Web.WebView2.targets" Condition="Exists('..\..\packages\Microsoft.Web.WebView2.1.0.3537.50\build\Microsoft.Web.WebView2.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>이 프로젝트는 이 컴퓨터에 없는 NuGet 패키지를 참조합니다. 해당 패키지를 다운로드하려면 NuGet 패키지 복원을 사용하십시오. 자세한 내용은 http://go.microsoft.com/fwlink/?LinkID=322105를 참조하십시오. 누락된 파일은 {0}입니다.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\..\packages\Microsoft.Web.WebView2.1.0.3537.50\build\Microsoft.Web.WebView2.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\..\packages\Microsoft.Web.WebView2.1.0.3537.50\build\Microsoft.Web.WebView2.targets'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

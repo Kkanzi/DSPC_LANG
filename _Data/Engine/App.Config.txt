@@ -1,0 +1,68 @@
+    <!--혜인정밀-->
+    <add name="StandardSpc0" connectionString="data source = 127.0.0.1,1433 ; initial Catalog = DISPC_HY ; user id = solvatech ;PASSWORD = solva17$$"/>
+
+    <!--득인기공-->
+    <add name="StandardSpc1" connectionString="data source = 192.9.1.156,1433 ; initial Catalog = DISPC_DY ; user id = solvatech ;PASSWORD = solva17$$"/>
+
+    <!--DY POWER-->
+    <add name="StandardSpc2" connectionString="data source = 172.31.27.108,1433 ; initial Catalog = DISPC_DYP ; user id = solvatech ;PASSWORD = solva17$$"/>
+
+    <!--성원하이드로릭스-->
+    <add name="StandardSpc3" connectionString="data source = 192.168.0.197,1433 ; initial Catalog = DISPC_SW ; user id = solvatech ;PASSWORD = solva17$$"/>
+
+    <!--동해기계-->
+    <add name="StandardSpc4" connectionString="data source = 192.168.0.89,1433 ; initial Catalog = DISPC_DHM ; user id = solvatech ;PASSWORD = solva17$$"/>
+
+    <!--진성티이씨-->
+    <add name="StandardSpc5" connectionString="data source = 61.39.154.195,1433 ; initial Catalog = DISPC_JST ; user id = solvatech ;PASSWORD = solva17$$"/>
+
+    <!--건영테크-->
+    <add name="StandardSpc6" connectionString="data source = 192.168.0.240,1433 ; initial  Catalog = DISPC_KYT ; user id = solvatech ;PASSWORD = solva17$$"/>
+
+    <!--우진이엔지-->
+    <add name="StandardSpc7" connectionString="data source = 192.168.0.98,1433 ; initial Catalog = DISPC_WJE ; user id = solvatech ;PASSWORD = solva17$$"/>
+
+    <!--동일산업-->
+    <add name="StandardSpc8" connectionString="data source = 127.0.0.1,1433 ; initial Catalog = DISPC_DIL ; user id = solvatech ;PASSWORD = solva17$$"/>
+
+    <!--이원컴포텍-->
+    <add name="StandardSpc9" connectionString="data source = 10.250.254.230,1433 ; initial Catalog = DISPC_EWON ; user id = solvatech ;PASSWORD = solva17$$"/>
+    
+
+	------------------------------------------------------------------------------
+	Solva.Framework.SmartUpdaterWeb
+
+	
+    <!-- 여기에 설정할 Address는 협력업체의 DB서버로 한다.-->
+    <add key="UpdateUrl" value="http://127.0.0.1/spc_updateserver/"/>
+
+    <!--혜인정밀-->
+    <add key="UpdateUrl0" value="http://127.0.0.1/fileserver/"/>
+    
+    <!--득인기공-->
+    <add key="UpdateUrl1" value="http://192.9.1.156/fileserver/"/>
+    
+    <!--DY POWER-->
+    <add key="UpdateUrl2" value="http://172.31.27.108/spc_updateserver/"/>
+    
+    <!--성원하이드로릭스-->
+    <add key="UpdateUrl3" value="http://192.168.0.197/fileserver/"/>
+    
+    <!--동해기계-->
+    <add key="UpdateUrl4" value="http://192.168.0.89/fileserver/"/>
+
+    <!--진성티이씨-->
+    <add key="UpdateUrl5" value="http://61.39.154.195/fileserver/"/>
+    
+    <!--건영테크-->
+    <add key="UpdateUrl6" value="http://127.0.0.1/fileserver/"/>
+
+    <!--우진이엔지-->
+    <add key="UpdateUrl7" value="http://192.168.0.98/fileserver/"/>
+
+    <!--동일산업-->
+    <add key="UpdateUrl8" value="http://127.0.0.1/fileserver/"/>
+
+    <!--이원컴포텍-->
+    <add key="UpdateUrl9" value="http://10.250.254.230/fileserver/"/>    
+    

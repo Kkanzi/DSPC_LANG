@@ -1,0 +1,536 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{C32AF764-2BB5-4112-A572-05C222CFB224}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Customer.SPC.Business</RootNamespace>
+    <AssemblyName>Customer.SPC.Business</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>Svn</SccProjectName>
+    <SccLocalPath>Svn</SccLocalPath>
+    <SccAuxPath>Svn</SccAuxPath>
+    <SccProvider>SubversionScc</SccProvider>
+    <TargetFrameworkProfile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x86</PlatformTarget>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevExpress.Charts.v21.2.Core, Version=21.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+    </Reference>
+    <Reference Include="DevExpress.Data.v21.2, Version=21.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Pdf.v21.2.Core, Version=21.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Office.v21.2.Core, Version=21.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v21.2.Core, Version=21.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v21.2.Export, Version=21.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Printing.v21.2.Core, Version=21.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Data.Desktop.v21.2, Version=21.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Utils.v21.2, Version=21.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v21.2.Wizard, Version=21.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v21.2, Version=21.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v21.2.UI, Version=21.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraEditors.v21.2, Version=21.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPrinting.v21.2, Version=21.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGrid.v21.2, Version=21.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraLayout.v21.2, Version=21.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.Web.WebView2.Core, Version=1.0.3537.50, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.Web.WebView2.1.0.3537.50\lib\net462\Microsoft.Web.WebView2.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.WinForms, Version=1.0.3537.50, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.Web.WebView2.1.0.3537.50\lib\net462\Microsoft.Web.WebView2.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.Wpf, Version=1.0.3537.50, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.Web.WebView2.1.0.3537.50\lib\net462\Microsoft.Web.WebView2.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="frmSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSetting.Designer.cs">
+      <DependentUpon>frmSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputChoiceData.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputChoiceData.designer.cs">
+      <DependentUpon>InputChoiceData.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputMeasureData_SEAN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputMeasureData_SEAN.designer.cs">
+      <DependentUpon>InputMeasureData_SEAN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputMeasureData.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputMeasureData.designer.cs">
+      <DependentUpon>InputMeasureData.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popDayTrends.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popDayTrends.designer.cs">
+      <DependentUpon>popDayTrends.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popManageChartGuide.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popManageChartGuide.Designer.cs">
+      <DependentUpon>popManageChartGuide.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popOutlierAction.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popOutlierAction.Designer.cs">
+      <DependentUpon>popOutlierAction.cs</DependentUpon>
+    </Compile>
+    <Compile Include="pop6m.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="pop6m.Designer.cs">
+      <DependentUpon>pop6m.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popOutlierActionAll.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popOutlierActionAll.designer.cs">
+      <DependentUpon>popOutlierActionAll.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popOutlierGuide.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popOutlierGuide.Designer.cs">
+      <DependentUpon>popOutlierGuide.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popPpkGradeGuide.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popPpkGradeGuide.Designer.cs">
+      <DependentUpon>popPpkGradeGuide.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popSPC3010.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popSPC3010.designer.cs">
+      <DependentUpon>popSPC3010.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popSpecOut.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popSpecOut.designer.cs">
+      <DependentUpon>popSpecOut.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popSpecOutAll.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popSpecOutAll.designer.cs">
+      <DependentUpon>popSpecOutAll.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popTrendsPpk.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popTrendsPpk.Designer.cs">
+      <DependentUpon>popTrendsPpk.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="RegisterSpecOut_SEAN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RegisterSpecOut_SEAN.designer.cs">
+      <DependentUpon>RegisterSpecOut_SEAN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RegisterSpecOut.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RegisterSpecOut.designer.cs">
+      <DependentUpon>RegisterSpecOut.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC000000.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC000000.Designer.cs">
+      <DependentUpon>SPC000000.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC003010_SEAN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC003010_SEAN.Designer.cs">
+      <DependentUpon>SPC003010_SEAN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC003015_SEAN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC003015_SEAN.designer.cs">
+      <DependentUpon>SPC003015_SEAN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC003015.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC003015.designer.cs">
+      <DependentUpon>SPC003015.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC003050.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC003050.Designer.cs">
+      <DependentUpon>SPC003050.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC003010.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC003010.Designer.cs">
+      <DependentUpon>SPC003010.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC003020.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC003020.Designer.cs">
+      <DependentUpon>SPC003020.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC003030.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC003030.Designer.cs">
+      <DependentUpon>SPC003030.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC003040.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC003040.Designer.cs">
+      <DependentUpon>SPC003040.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC004010.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC004010.Designer.cs">
+      <DependentUpon>SPC004010.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC005010.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC005010.Designer.cs">
+      <DependentUpon>SPC005010.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC005020.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC005020.Designer.cs">
+      <DependentUpon>SPC005020.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC006010_SEAN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC006010_SEAN.Designer.cs">
+      <DependentUpon>SPC006010_SEAN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC006010.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC006010.Designer.cs">
+      <DependentUpon>SPC006010.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC006020.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC006020.Designer.cs">
+      <DependentUpon>SPC006020.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC006030.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC006030.Designer.cs">
+      <DependentUpon>SPC006030.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC006040.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC006040.Designer.cs">
+      <DependentUpon>SPC006040.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC008010.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC008010.Designer.cs">
+      <DependentUpon>SPC008010.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SPC008020.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPC008020.designer.cs">
+      <DependentUpon>SPC008020.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucContinuosChart.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucContinuosChart.Designer.cs">
+      <DependentUpon>ucContinuosChart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucDiscreteChart.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucDiscreteChart.Designer.cs">
+      <DependentUpon>ucDiscreteChart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl\ucComboBoxGrid.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl\ucComboBoxGrid.designer.cs">
+      <DependentUpon>ucComboBoxGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl\ucComboBoxGrid2.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl\ucComboBoxGrid2.designer.cs">
+      <DependentUpon>ucComboBoxGrid2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl\ucGridLookUpEdit.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserControl\ucLookUpEdit.cs">
+      <SubType>Component</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\RawKeyBoard\RawInput\RawInput.csproj">
+      <Project>{4143d085-38cf-4640-bb05-2fdffaf94d76}</Project>
+      <Name>RawInput</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\표준화 Framework\Solva.Framework.Comm\Solva.Framework.Comm.csproj">
+      <Project>{4f0b8cdf-266c-45aa-b6b3-605809c18558}</Project>
+      <Name>Solva.Framework.Comm</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\표준화 Framework\Solva.Framework.Data\Solva.Framework.Data.csproj">
+      <Project>{06e85a96-1e9f-40e5-84b6-eec996f1ace5}</Project>
+      <Name>Solva.Framework.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\표준화 Framework\Solva.Framework.DB\Solva.Framework.DB.csproj">
+      <Project>{0ed115da-9e36-43bb-b4b0-44a0a46eb8b0}</Project>
+      <Name>Solva.Framework.DB</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\표준화 Framework\Solva.SPC.ControlChart\Solva.SPC.ControlChart.csproj">
+      <Project>{2cdd19dd-c1d7-4716-9652-c6704889deed}</Project>
+      <Name>Solva.SPC.ControlChart</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\표준화 Framework\Solva.SPC.Graph\Solva.SPC.Graph.csproj">
+      <Project>{cf98a2eb-4b44-484f-8398-56162e615d78}</Project>
+      <Name>Solva.SPC.Graph</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\표준화 Framework\Solva.STAT.Basic\Solva.STAT.Basic.csproj">
+      <Project>{ecd18641-589d-42f1-a8eb-2bb4e9a1154a}</Project>
+      <Name>Solva.STAT.Basic</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Customer.Framework.Data\Customer.Framework.Data.csproj">
+      <Project>{DA4E8D04-1B27-4F42-99E4-0B73783AC9BD}</Project>
+      <Name>Customer.Framework.Data</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="frmSetting.resx">
+      <DependentUpon>frmSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputChoiceData.resx">
+      <DependentUpon>InputChoiceData.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputMeasureData_SEAN.resx">
+      <DependentUpon>InputMeasureData_SEAN.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputMeasureData.resx">
+      <DependentUpon>InputMeasureData.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popDayTrends.resx">
+      <DependentUpon>popDayTrends.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popManageChartGuide.resx">
+      <DependentUpon>popManageChartGuide.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popOutlierAction.resx">
+      <DependentUpon>popOutlierAction.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="pop6m.resx">
+      <DependentUpon>pop6m.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popOutlierActionAll.resx">
+      <DependentUpon>popOutlierActionAll.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popOutlierGuide.resx">
+      <DependentUpon>popOutlierGuide.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popPpkGradeGuide.resx">
+      <DependentUpon>popPpkGradeGuide.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popSPC3010.resx">
+      <DependentUpon>popSPC3010.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popSpecOut.resx">
+      <DependentUpon>popSpecOut.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popSpecOutAll.resx">
+      <DependentUpon>popSpecOutAll.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popTrendsPpk.resx">
+      <DependentUpon>popTrendsPpk.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RegisterSpecOut_SEAN.resx">
+      <DependentUpon>RegisterSpecOut_SEAN.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RegisterSpecOut.resx">
+      <DependentUpon>RegisterSpecOut.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC000000.resx">
+      <DependentUpon>SPC000000.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC003010_SEAN.resx">
+      <DependentUpon>SPC003010_SEAN.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC003015_SEAN.resx">
+      <DependentUpon>SPC003015_SEAN.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC003015.resx">
+      <DependentUpon>SPC003015.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC003050.resx">
+      <DependentUpon>SPC003050.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC003010.resx">
+      <DependentUpon>SPC003010.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC003020.resx">
+      <DependentUpon>SPC003020.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC003030.resx">
+      <DependentUpon>SPC003030.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC003040.resx">
+      <DependentUpon>SPC003040.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC004010.resx">
+      <DependentUpon>SPC004010.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC005010.resx">
+      <DependentUpon>SPC005010.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC005020.resx">
+      <DependentUpon>SPC005020.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC006010_SEAN.resx">
+      <DependentUpon>SPC006010_SEAN.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC006010.resx">
+      <DependentUpon>SPC006010.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC006020.resx">
+      <DependentUpon>SPC006020.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC006030.resx">
+      <DependentUpon>SPC006030.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC006040.resx">
+      <DependentUpon>SPC006040.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC008010.resx">
+      <DependentUpon>SPC008010.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPC008020.resx">
+      <DependentUpon>SPC008020.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucContinuosChart.resx">
+      <DependentUpon>ucContinuosChart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucDiscreteChart.resx">
+      <DependentUpon>ucDiscreteChart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl\ucComboBoxGrid.resx">
+      <DependentUpon>ucComboBoxGrid.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl\ucComboBoxGrid2.resx">
+      <DependentUpon>ucComboBoxGrid2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl\ucGridLookUpEdit.resx">
+      <DependentUpon>ucGridLookUpEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl\ucLookUpEdit.resx">
+      <DependentUpon>ucLookUpEdit.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Images\07.png" />
+    <Content Include="Images\08.png" />
+    <Content Include="Images\09.png" />
+    <Content Include="Images\no-image-red.jpg" />
+    <Content Include="Images\no-image.jpg" />
+    <Content Include="Images\도면.png" />
+    <None Include="Images\09s.png" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Resources\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="..\..\packages\Microsoft.Web.WebView2.1.0.3537.50\build\Microsoft.Web.WebView2.targets" Condition="Exists('..\..\packages\Microsoft.Web.WebView2.1.0.3537.50\build\Microsoft.Web.WebView2.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>이 프로젝트는 이 컴퓨터에 없는 NuGet 패키지를 참조합니다. 해당 패키지를 다운로드하려면 NuGet 패키지 복원을 사용하십시오. 자세한 내용은 http://go.microsoft.com/fwlink/?LinkID=322105를 참조하십시오. 누락된 파일은 {0}입니다.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\..\packages\Microsoft.Web.WebView2.1.0.3537.50\build\Microsoft.Web.WebView2.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\..\packages\Microsoft.Web.WebView2.1.0.3537.50\build\Microsoft.Web.WebView2.targets'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

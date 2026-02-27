@@ -1,0 +1,233 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{DA4E8D04-1B27-4F42-99E4-0B73783AC9BD}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Customer.Framework.Data</RootNamespace>
+    <AssemblyName>Customer.Framework.Data</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>Svn</SccProjectName>
+    <SccLocalPath>Svn</SccLocalPath>
+    <SccAuxPath>Svn</SccAuxPath>
+    <SccProvider>SubversionScc</SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevExpress.Data.v12.2, Version=12.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Utils.v12.2, Version=12.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraEditors.v12.2, Version=12.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGrid.v12.2, Version=12.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.Diagnostics.Tracing.EventSource, Version=1.1.28.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.Diagnostics.Tracing.EventSource.Redist.1.1.28\lib\net40\Microsoft.Diagnostics.Tracing.EventSource.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=12.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Newtonsoft.Json.12.0.2\lib\net45\Newtonsoft.Json.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="RabbitMQ.Client, Version=5.0.0.0, Culture=neutral, PublicKeyToken=89e7d7c5feba84ce, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\RabbitMQ.Client.5.1.0\lib\net451\RabbitMQ.Client.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="clsCommonFunction.cs" />
+    <Compile Include="clsCrypt.cs" />
+    <Compile Include="clsCryptReadWrite.cs" />
+    <Compile Include="clsRabbitMQ.cs" />
+    <Compile Include="clsVirualDiviceInput.cs" />
+    <Compile Include="CodeUtils.cs" />
+    <Compile Include="MultiLanguageInfo.cs" />
+    <Compile Include="popComfort.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popComfort.designer.cs">
+      <DependentUpon>popComfort.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CommonConst.cs" />
+    <Compile Include="ConnecNetworkFolder.cs" />
+    <Compile Include="ControlDiagram.cs" />
+    <Compile Include="DataInfo.cs" />
+    <Compile Include="Enumerations.cs" />
+    <Compile Include="InspectionSelectInfo.cs" />
+    <Compile Include="IStepData.cs" />
+    <Compile Include="popChangeData.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popChangeData.designer.cs">
+      <DependentUpon>popChangeData.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popFlatInput.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popFlatInput.designer.cs">
+      <DependentUpon>popFlatInput.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popGoodSelect.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popGoodSelect.Designer.cs">
+      <DependentUpon>popGoodSelect.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popInspectionSelect.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popInspectionSelect.Designer.cs">
+      <DependentUpon>popInspectionSelect.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popManualInput.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popManualInput.designer.cs">
+      <DependentUpon>popManualInput.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popMinMax.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popMinMax.designer.cs">
+      <DependentUpon>popMinMax.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popSelectInput.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popSelectInput.designer.cs">
+      <DependentUpon>popSelectInput.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popUserSelect.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popUserSelect.Designer.cs">
+      <DependentUpon>popUserSelect.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popWarnning.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popWarnning.designer.cs">
+      <DependentUpon>popWarnning.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Query.cs" />
+    <Compile Include="SpcPointInfo.cs" />
+    <Compile Include="ucProcessTree.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucProcessTree.designer.cs">
+      <DependentUpon>ucProcessTree.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserInfo.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="popComfort.resx">
+      <DependentUpon>popComfort.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popChangeData.resx">
+      <DependentUpon>popChangeData.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popFlatInput.resx">
+      <DependentUpon>popFlatInput.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popGoodSelect.resx">
+      <DependentUpon>popGoodSelect.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popInspectionSelect.resx">
+      <DependentUpon>popInspectionSelect.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popManualInput.resx">
+      <DependentUpon>popManualInput.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popMinMax.resx">
+      <DependentUpon>popMinMax.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popSelectInput.resx">
+      <DependentUpon>popSelectInput.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popUserSelect.resx">
+      <DependentUpon>popUserSelect.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popWarnning.resx">
+      <DependentUpon>popWarnning.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucProcessTree.resx">
+      <DependentUpon>ucProcessTree.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\RawKeyBoard\RawInput\RawInput.csproj">
+      <Project>{4143D085-38CF-4640-BB05-2FDFFAF94D76}</Project>
+      <Name>RawInput</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\표준화 Framework\Solva.Framework.DB\Solva.Framework.DB.csproj">
+      <Project>{0ed115da-9e36-43bb-b4b0-44a0a46eb8b0}</Project>
+      <Name>Solva.Framework.DB</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Procedure.sql" />
+    <None Include="Resources\main.jpg" />
+    <None Include="Resources\main_10005162.png" />
+    <None Include="Resources\noimage_10005162.png" />
+    <None Include="Resources\no-image-red.jpg" />
+    <None Include="Resources\W400_bg02_10005162.png" />
+    <None Include="Resources\noimage.png" />
+    <None Include="Resources\W400_bg02.png" />
+    <None Include="Resources\W400_bg021.png" />
+    <Content Include="Resources\두산_깜빡이.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

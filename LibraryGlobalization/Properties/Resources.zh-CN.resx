@@ -1,0 +1,2019 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="000112" xml:space="preserve">
+    <value>TEST</value>
+  </data>
+  <data name="000113" xml:space="preserve">
+    <value>TEST3</value>
+  </data>
+  <data name="SPC000001" xml:space="preserve">
+    <value>Company</value>
+  </data>
+  <data name="SPC000002" xml:space="preserve">
+    <value>User ID</value>
+  </data>
+  <data name="SPC000003" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="SPC000004" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="SPC000005" xml:space="preserve">
+    <value>Log in</value>
+  </data>
+  <data name="SPC000006" xml:space="preserve">
+    <value>KOREA ANSAN City</value>
+  </data>
+  <data name="SPC000007" xml:space="preserve">
+    <value>Save ID</value>
+  </data>
+  <data name="SPC000008" xml:space="preserve">
+    <value>Fold Menu</value>
+  </data>
+  <data name="SPC000009" xml:space="preserve">
+    <value>Search Control Chart</value>
+  </data>
+  <data name="SPC000010" xml:space="preserve">
+    <value>Variable Control Chart</value>
+  </data>
+  <data name="SPC000011" xml:space="preserve">
+    <value>Attribute Control Chart</value>
+  </data>
+  <data name="SPC000012" xml:space="preserve">
+    <value>Look All Control Chart</value>
+  </data>
+  <data name="SPC000013" xml:space="preserve">
+    <value>Data Management</value>
+  </data>
+  <data name="SPC000014" xml:space="preserve">
+    <value>Input Data</value>
+  </data>
+  <data name="SPC000015" xml:space="preserve">
+    <value>Corrective Action</value>
+  </data>
+  <data name="SPC000016" xml:space="preserve">
+    <value>Corrective Action Status</value>
+  </data>
+  <data name="SPC000017" xml:space="preserve">
+    <value>Process Capability Status</value>
+  </data>
+  <data name="SPC000018" xml:space="preserve">
+    <value>Assignable Cause Status</value>
+  </data>
+  <data name="SPC000019" xml:space="preserve">
+    <value>Master Code Management</value>
+  </data>
+  <data name="SPC000020" xml:space="preserve">
+    <value>Input Master Code</value>
+  </data>
+  <data name="SPC000021" xml:space="preserve">
+    <value>User Management</value>
+  </data>
+  <data name="SPC000022" xml:space="preserve">
+    <value>SPC Item Management</value>
+  </data>
+  <data name="SPC000023" xml:space="preserve">
+    <value>SPC Data Mapping</value>
+  </data>
+  <data name="SPC000024" xml:space="preserve">
+    <value>Setting</value>
+  </data>
+  <data name="SPC000025" xml:space="preserve">
+    <value>Assignable Cause Setting</value>
+  </data>
+  <data name="SPC000026" xml:space="preserve">
+    <value>Favorites</value>
+  </data>
+  <data name="SPC000027" xml:space="preserve">
+    <value>Ppk Rank Status</value>
+  </data>
+  <data name="SPC000028" xml:space="preserve">
+    <value>Process Capability Trend</value>
+  </data>
+  <data name="SPC000029" xml:space="preserve">
+    <value>Accummulation</value>
+  </data>
+  <data name="SPC000030" xml:space="preserve">
+    <value>Corrective Action Trend</value>
+  </data>
+  <data name="SPC000031" xml:space="preserve">
+    <value>Field monitor</value>
+  </data>
+  <data name="SPC000032" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="SPC000033" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="SPC000034" xml:space="preserve">
+    <value>Register</value>
+  </data>
+  <data name="SPC000035" xml:space="preserve">
+    <value>Upload</value>
+  </data>
+  <data name="SPC000036" xml:space="preserve">
+    <value>Download</value>
+  </data>
+  <data name="SPC000037" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="SPC000038" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="SPC000039" xml:space="preserve">
+    <value>SPC Indicator</value>
+  </data>
+  <data name="SPC000040" xml:space="preserve">
+    <value>Ppk Trend Status</value>
+  </data>
+  <data name="SPC000041" xml:space="preserve">
+    <value>Control Chart Status</value>
+  </data>
+  <data name="SPC000042" xml:space="preserve">
+    <value>Analysis Chart Delay Status</value>
+  </data>
+  <data name="SPC000043" xml:space="preserve">
+    <value>Asignable Cause Alarm</value>
+  </data>
+  <data name="SPC000044" xml:space="preserve">
+    <value>Case</value>
+  </data>
+  <data name="SPC000045" xml:space="preserve">
+    <value>Corrective Action Rate</value>
+  </data>
+  <data name="SPC000046" xml:space="preserve">
+    <value>Mean</value>
+  </data>
+  <data name="SPC000047" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="SPC000048" xml:space="preserve">
+    <value>Accummulation</value>
+  </data>
+  <data name="SPC000049" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="SPC000050" xml:space="preserve">
+    <value>Control Use</value>
+  </data>
+  <data name="SPC000051" xml:space="preserve">
+    <value>Process</value>
+  </data>
+  <data name="SPC000052" xml:space="preserve">
+    <value>Part Name</value>
+  </data>
+  <data name="SPC000053" xml:space="preserve">
+    <value>ea</value>
+  </data>
+  <data name="SPC000054" xml:space="preserve">
+    <value>SPC Item</value>
+  </data>
+  <data name="SPC000055" xml:space="preserve">
+    <value>Sampling Data</value>
+  </data>
+  <data name="SPC000056" xml:space="preserve">
+    <value>n</value>
+  </data>
+  <data name="SPC000057" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="SPC000058" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="SPC000059" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="SPC000060" xml:space="preserve">
+    <value>Process Name</value>
+  </data>
+  <data name="SPC000061" xml:space="preserve">
+    <value>SPC Item</value>
+  </data>
+  <data name="SPC000062" xml:space="preserve">
+    <value>Work Place</value>
+  </data>
+  <data name="SPC000063" xml:space="preserve">
+    <value>Control Chart Type</value>
+  </data>
+  <data name="SPC000064" xml:space="preserve">
+    <value>Assignable Cause</value>
+  </data>
+  <data name="SPC000065" xml:space="preserve">
+    <value>Rule</value>
+  </data>
+  <data name="SPC000066" xml:space="preserve">
+    <value>ZONE</value>
+  </data>
+  <data name="SPC000067" xml:space="preserve">
+    <value>SPEC</value>
+  </data>
+  <data name="SPC000068" xml:space="preserve">
+    <value>Ppk Rank</value>
+  </data>
+  <data name="SPC000069" xml:space="preserve">
+    <value>Rank</value>
+  </data>
+  <data name="SPC000070" xml:space="preserve">
+    <value>Analysis Use</value>
+  </data>
+  <data name="SPC000071" xml:space="preserve">
+    <value>Control Chart</value>
+  </data>
+  <data name="SPC000072" xml:space="preserve">
+    <value>Basic Statistics</value>
+  </data>
+  <data name="SPC000073" xml:space="preserve">
+    <value>Individual Search</value>
+  </data>
+  <data name="SPC000074" xml:space="preserve">
+    <value>Plant</value>
+  </data>
+  <data name="SPC000075" xml:space="preserve">
+    <value>Machine Name</value>
+  </data>
+  <data name="SPC000076" xml:space="preserve">
+    <value>Value</value>
+  </data>
+  <data name="SPC000077" xml:space="preserve">
+    <value>LTL</value>
+  </data>
+  <data name="SPC000078" xml:space="preserve">
+    <value>UTL</value>
+  </data>
+  <data name="SPC000079" xml:space="preserve">
+    <value>SPEC</value>
+  </data>
+  <data name="SPC000080" xml:space="preserve">
+    <value>Control Limit</value>
+  </data>
+  <data name="SPC000081" xml:space="preserve">
+    <value>Section</value>
+  </data>
+  <data name="SPC000082" xml:space="preserve">
+    <value>Value</value>
+  </data>
+  <data name="SPC000083" xml:space="preserve">
+    <value>n</value>
+  </data>
+  <data name="SPC000084" xml:space="preserve">
+    <value>s</value>
+  </data>
+  <data name="SPC000085" xml:space="preserve">
+    <value>V</value>
+  </data>
+  <data name="SPC000086" xml:space="preserve">
+    <value>Result</value>
+  </data>
+  <data name="SPC000087" xml:space="preserve">
+    <value>Abnormal</value>
+  </data>
+  <data name="SPC000088" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="SPC000089" xml:space="preserve">
+    <value>Short-Term.</value>
+  </data>
+  <data name="SPC000090" xml:space="preserve">
+    <value>Long-Term.</value>
+  </data>
+  <data name="SPC000091" xml:space="preserve">
+    <value>σ Within</value>
+  </data>
+  <data name="SPC000092" xml:space="preserve">
+    <value>S</value>
+  </data>
+  <data name="SPC000093" xml:space="preserve">
+    <value>σ Total</value>
+  </data>
+  <data name="SPC000094" xml:space="preserve">
+    <value>AD</value>
+  </data>
+  <data name="SPC000095" xml:space="preserve">
+    <value>Upper Propotion(ppm)</value>
+  </data>
+  <data name="SPC000096" xml:space="preserve">
+    <value>Lower Propotion(ppm)</value>
+  </data>
+  <data name="SPC000097" xml:space="preserve">
+    <value>Total Propotion(ppm)</value>
+  </data>
+  <data name="SPC000098" xml:space="preserve">
+    <value>Option</value>
+  </data>
+  <data name="SPC000099" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="SPC000100" xml:space="preserve">
+    <value>Manual</value>
+  </data>
+  <data name="SPC000101" xml:space="preserve">
+    <value>It is Wrong</value>
+  </data>
+  <data name="SPC000102" xml:space="preserve">
+    <value>Warning</value>
+  </data>
+  <data name="SPC000103" xml:space="preserve">
+    <value>Inprogress</value>
+  </data>
+  <data name="SPC000104" xml:space="preserve">
+    <value>No Data</value>
+  </data>
+  <data name="SPC000105" xml:space="preserve">
+    <value>No Data</value>
+  </data>
+  <data name="SPC000106" xml:space="preserve">
+    <value>Data</value>
+  </data>
+  <data name="SPC000107" xml:space="preserve">
+    <value>Basic Chart</value>
+  </data>
+  <data name="SPC000108" xml:space="preserve">
+    <value>Korean</value>
+  </data>
+  <data name="SPC000109" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="SPC000110" xml:space="preserve">
+    <value>Chinese</value>
+  </data>
+  <data name="SPC000111" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="SPC000112" xml:space="preserve">
+    <value>@Total</value>
+  </data>
+  <data name="SPC000113" xml:space="preserve">
+    <value>@Current Month</value>
+  </data>
+  <data name="SPC000114" xml:space="preserve">
+    <value>@Three Months</value>
+  </data>
+  <data name="SPC000115" xml:space="preserve">
+    <value>@Including Unused</value>
+  </data>
+  <data name="SPC000116" xml:space="preserve">
+    <value>@PPI Rank Status</value>
+  </data>
+  <data name="SPC000117" xml:space="preserve">
+    <value>@Multiple Batches</value>
+  </data>
+  <data name="SPC000118" xml:space="preserve">
+    <value>@Item Number</value>
+  </data>
+  <data name="SPC000119" xml:space="preserve">
+    <value>@Inspection Items</value>
+  </data>
+  <data name="SPC000120" xml:space="preserve">
+    <value>@Add a Cell</value>
+  </data>
+  <data name="SPC000121" xml:space="preserve">
+    <value>@Data Enquiry</value>
+  </data>
+  <data name="SPC000122" xml:space="preserve">
+    <value>@Production Quantity</value>
+  </data>
+  <data name="SPC000123" xml:space="preserve">
+    <value>@Poor Quantity</value>
+  </data>
+  <data name="SPC000124" xml:space="preserve">
+    <value>@Initial Goods</value>
+  </data>
+  <data name="SPC000125" xml:space="preserve">
+    <value>@Intermediate Goods</value>
+  </data>
+  <data name="SPC000126" xml:space="preserve">
+    <value>@Last Goods</value>
+  </data>
+  <data name="SPC000127" xml:space="preserve">
+    <value>@Work Flow</value>
+  </data>
+  <data name="SPC000128" xml:space="preserve">
+    <value>@Select Product</value>
+  </data>
+  <data name="SPC000129" xml:space="preserve">
+    <value>@Select Item Number</value>
+  </data>
+  <data name="SPC000130" xml:space="preserve">
+    <value>@Select SPC Item</value>
+  </data>
+  <data name="SPC000131" xml:space="preserve">
+    <value>@Select Date</value>
+  </data>
+  <data name="SPC000132" xml:space="preserve">
+    <value>@Date Input / Edit and Save</value>
+  </data>
+  <data name="SPC000133" xml:space="preserve">
+    <value>@Manual Input DATA Enquiry</value>
+  </data>
+  <data name="SPC000134" xml:space="preserve">
+    <value>@Assignable Cause Occurrence / Action Status</value>
+  </data>
+  <data name="SPC000135" xml:space="preserve">
+    <value>@Date of Occurrence</value>
+  </data>
+  <data name="SPC000136" xml:space="preserve">
+    <value>@Action Date</value>
+  </data>
+  <data name="SPC000137" xml:space="preserve">
+    <value>@Abnormal Condition Rule</value>
+  </data>
+  <data name="SPC000138" xml:space="preserve">
+    <value>@Progress</value>
+  </data>
+  <data name="SPC000139" xml:space="preserve">
+    <value>@Verification Result</value>
+  </data>
+  <data name="SPC000140" xml:space="preserve">
+    <value>@Action Result</value>
+  </data>
+  <data name="SPC000141" xml:space="preserve">
+    <value>@Incomplete</value>
+  </data>
+  <data name="SPC000142" xml:space="preserve">
+    <value>@OCAP Enrollment</value>
+  </data>
+  <data name="SPC000143" xml:space="preserve">
+    <value>@Ppk Rank Criteria</value>
+  </data>
+  <data name="SPC000144" xml:space="preserve">
+    <value>@Confirmation Matter</value>
+  </data>
+  <data name="SPC000145" xml:space="preserve">
+    <value>@Solution</value>
+  </data>
+  <data name="SPC000146" xml:space="preserve">
+    <value>@Use</value>
+  </data>
+  <data name="SPC000147" xml:space="preserve">
+    <value>@All Company Performance</value>
+  </data>
+  <data name="SPC000148" xml:space="preserve">
+    <value>@Details DATA</value>
+  </data>
+  <data name="SPC000149" xml:space="preserve">
+    <value>@Specify Date</value>
+  </data>
+  <data name="SPC000150" xml:space="preserve">
+    <value>@Performance</value>
+  </data>
+  <data name="SPC000151" xml:space="preserve">
+    <value>@Accumulate</value>
+  </data>
+  <data name="SPC000152" xml:space="preserve">
+    <value>@Month</value>
+  </data>
+  <data name="SPC000153" xml:space="preserve">
+    <value>@Monthly Trends</value>
+  </data>
+  <data name="SPC000154" xml:space="preserve">
+    <value>@Process Capacity</value>
+  </data>
+  <data name="SPC000155" xml:space="preserve">
+    <value>@SPC Item Code</value>
+  </data>
+  <data name="SPC000156" xml:space="preserve">
+    <value>@Item Code</value>
+  </data>
+  <data name="SPC000157" xml:space="preserve">
+    <value>@An Annual Average</value>
+  </data>
+  <data name="SPC000158" xml:space="preserve">
+    <value>@See also Trends</value>
+  </data>
+  <data name="SPC000159" xml:space="preserve">
+    <value>@Delete Registration File</value>
+  </data>
+  <data name="SPC000160" xml:space="preserve">
+    <value>@Are you sure you want to remove the registered files?</value>
+  </data>
+  <data name="SPC000161" xml:space="preserve">
+    <value>@Delete File</value>
+  </data>
+  <data name="SPC000162" xml:space="preserve">
+    <value>@Rule of Assignable Cause</value>
+  </data>
+  <data name="SPC000163" xml:space="preserve">
+    <value>@Cause of Occurrence of Abnormal cause by Plant</value>
+  </data>
+  <data name="SPC000164" xml:space="preserve">
+    <value>@Action Trend</value>
+  </data>
+  <data name="SPC000165" xml:space="preserve">
+    <value>@Assignable Cause Case</value>
+  </data>
+  <data name="SPC000166" xml:space="preserve">
+    <value>@Assignable Cause Action Status</value>
+  </data>
+  <data name="SPC000167" xml:space="preserve">
+    <value>@Completion Rate</value>
+  </data>
+  <data name="SPC000168" xml:space="preserve">
+    <value>@Ongoing</value>
+  </data>
+  <data name="SPC000169" xml:space="preserve">
+    <value>@Completion</value>
+  </data>
+  <data name="SPC000170" xml:space="preserve">
+    <value>@See Management Control Chart Application Standard </value>
+  </data>
+  <data name="SPC000171" xml:space="preserve">
+    <value>@Select Year / Month</value>
+  </data>
+  <data name="SPC000172" xml:space="preserve">
+    <value>@Item Type</value>
+  </data>
+  <data name="SPC000173" xml:space="preserve">
+    <value>@Control Chart Type</value>
+  </data>
+  <data name="SPC000174" xml:space="preserve">
+    <value>@Management Control Chart Application Standard </value>
+  </data>
+  <data name="SPC000175" xml:space="preserve">
+    <value>@Standard</value>
+  </data>
+  <data name="SPC000176" xml:space="preserve">
+    <value>@Item Code</value>
+  </data>
+  <data name="SPC000177" xml:space="preserve">
+    <value>@Item Name</value>
+  </data>
+  <data name="SPC000178" xml:space="preserve">
+    <value>@Data collection period is over 1 month</value>
+  </data>
+  <data name="SPC000179" xml:space="preserve">
+    <value>@More than 20 bunch</value>
+  </data>
+  <data name="SPC000180" xml:space="preserve">
+    <value>@Ppk 1.0 Over</value>
+  </data>
+  <data name="SPC000181" xml:space="preserve">
+    <value>@Control limit line Recalculate is Not included in The number of out of control</value>
+  </data>
+  <data name="SPC000182" xml:space="preserve">
+    <value>@For normal distribution (only for metering type)</value>
+  </data>
+  <data name="SPC000183" xml:space="preserve">
+    <value>@If the number of out of control is less than 10% of the total points</value>
+  </data>
+  <data name="SPC000184" xml:space="preserve">
+    <value>@It will be changed for management in the above 5 conditions.</value>
+  </data>
+  <data name="SPC000185" xml:space="preserve">
+    <value>@Mail Alarm List</value>
+  </data>
+  <data name="SPC000186" xml:space="preserve">
+    <value>@Select Abnormality Date</value>
+  </data>
+  <data name="SPC000187" xml:space="preserve">
+    <value>@Select Alarm Type</value>
+  </data>
+  <data name="SPC000188" xml:space="preserve">
+    <value>@Today</value>
+  </data>
+  <data name="SPC000189" xml:space="preserve">
+    <value>@Abnormality Date</value>
+  </data>
+  <data name="SPC000190" xml:space="preserve">
+    <value>@Search Date (Date The Mail Was Sent)</value>
+  </data>
+  <data name="SPC000191" xml:space="preserve">
+    <value>@Mail Alarm Type</value>
+  </data>
+  <data name="SPC000192" xml:space="preserve">
+    <value>@Mail Address</value>
+  </data>
+  <data name="SPC000193" xml:space="preserve">
+    <value>@Title</value>
+  </data>
+  <data name="SPC000194" xml:space="preserve">
+    <value>@Mail</value>
+  </data>
+  <data name="SPC000195" xml:space="preserve">
+    <value>@Note</value>
+  </data>
+  <data name="SPC000196" xml:space="preserve">
+    <value>@Reset Password</value>
+  </data>
+  <data name="SPC000197" xml:space="preserve">
+    <value>@Control Chart Settings</value>
+  </data>
+  <data name="SPC000198" xml:space="preserve">
+    <value>@Control Chart Point</value>
+  </data>
+  <data name="SPC000199" xml:space="preserve">
+    <value>@The Number</value>
+  </data>
+  <data name="SPC000200" xml:space="preserve">
+    <value>@Size</value>
+  </data>
+  <data name="SPC000201" xml:space="preserve">
+    <value>@Control Chart Color</value>
+  </data>
+  <data name="SPC000202" xml:space="preserve">
+    <value>@Standard</value>
+  </data>
+  <data name="SPC000203" xml:space="preserve">
+    <value>@Control Standard</value>
+  </data>
+  <data name="SPC000204" xml:space="preserve">
+    <value>@Control Chart Product Settings</value>
+  </data>
+  <data name="SPC000205" xml:space="preserve">
+    <value>@Control Chart Thickness</value>
+  </data>
+  <data name="SPC000206" xml:space="preserve">
+    <value>@Font Settings</value>
+  </data>
+  <data name="SPC000207" xml:space="preserve">
+    <value>@Change Password</value>
+  </data>
+  <data name="SPC000208" xml:space="preserve">
+    <value>@Font Name</value>
+  </data>
+  <data name="SPC000209" xml:space="preserve">
+    <value>@Font Size</value>
+  </data>
+  <data name="SPC000210" xml:space="preserve">
+    <value>@Decimal Place</value>
+  </data>
+  <data name="SPC000211" xml:space="preserve">
+    <value>@Original Password</value>
+  </data>
+  <data name="SPC000212" xml:space="preserve">
+    <value>@New Password</value>
+  </data>
+  <data name="SPC000213" xml:space="preserve">
+    <value>@Confirm Password</value>
+  </data>
+  <data name="SPC000214" xml:space="preserve">
+    <value>@Password Combination Rule: English + Number + Special sign (No matter in order)</value>
+  </data>
+  <data name="SPC000215" xml:space="preserve">
+    <value>@Select Option to Use</value>
+  </data>
+  <data name="SPC000216" xml:space="preserve">
+    <value>@One point is outside the K standard deviation from the centerline</value>
+  </data>
+  <data name="SPC000217" xml:space="preserve">
+    <value>@K-Tuple consecutive points are on the same side from the centerline</value>
+  </data>
+  <data name="SPC000218" xml:space="preserve">
+    <value>@K-Tuple consecutive points all rise or fall</value>
+  </data>
+  <data name="SPC000219" xml:space="preserve">
+    <value>@K-Tuple consecutive points alternately rising or falling</value>
+  </data>
+  <data name="SPC000220" xml:space="preserve">
+    <value>@K-Tuple points out of K+1-Tuple points are out of 2 standard deviation from center line (one side)</value>
+  </data>
+  <data name="SPC000221" xml:space="preserve">
+    <value>@K-Tuple points out of K+1-Tuple points are within 1 standard deviation from the center line (one side)</value>
+  </data>
+  <data name="SPC000222" xml:space="preserve">
+    <value>@K-Tuple consecutive points are within one standard deviation from the center line (both sides)</value>
+  </data>
+  <data name="SPC000223" xml:space="preserve">
+    <value>@K-Tuple consecutive points outside the standard deviation range from the center line (both sides)</value>
+  </data>
+  <data name="SPC000224" xml:space="preserve">
+    <value>@Manager ID</value>
+  </data>
+  <data name="SPC000225" xml:space="preserve">
+    <value>@Name</value>
+  </data>
+  <data name="SPC000226" xml:space="preserve">
+    <value>@Whether or not to use</value>
+  </data>
+  <data name="SPC000227" xml:space="preserve">
+    <value>@Out of Control Line (N-Tuple consecutive)</value>
+  </data>
+  <data name="SPC000228" xml:space="preserve">
+    <value>@Mail Alarm Settings</value>
+  </data>
+  <data name="SPC000229" xml:space="preserve">
+    <value>@Team Leader or Not</value>
+  </data>
+  <data name="SPC000230" xml:space="preserve">
+    <value>@Management Control Chart Application Standard Settings</value>
+  </data>
+  <data name="SPC000231" xml:space="preserve">
+    <value>@More than N-Tuple bunch</value>
+  </data>
+  <data name="SPC000232" xml:space="preserve">
+    <value>@PPK N Over</value>
+  </data>
+  <data name="SPC000233" xml:space="preserve">
+    <value>@If it is a normal distribution</value>
+  </data>
+  <data name="SPC000234" xml:space="preserve">
+    <value>@If the number of out of control is less than N% of the total points</value>
+  </data>
+  <data name="SPC000235" xml:space="preserve">
+    <value>@You have already selected data.</value>
+  </data>
+  <data name="SPC000236" xml:space="preserve">
+    <value>@No data selected.</value>
+  </data>
+  <data name="SPC000237" xml:space="preserve">
+    <value>@Standard Deviation Differential Application Rule</value>
+  </data>
+  <data name="SPC000238" xml:space="preserve">
+    <value>@Remark record</value>
+  </data>
+  <data name="SPC000239" xml:space="preserve">
+    <value>@Control Limit Standard Deviation Differential Application Standard</value>
+  </data>
+  <data name="SPC000240" xml:space="preserve">
+    <value>@Condition of Application</value>
+  </data>
+  <data name="SPC000241" xml:space="preserve">
+    <value>@Item to keep Ppk A Rank for more than 6 months</value>
+  </data>
+  <data name="SPC000242" xml:space="preserve">
+    <value>@Apply only to Xbar (X) control chart (not applicable to R, Rm chart)</value>
+  </data>
+  <data name="SPC000243" xml:space="preserve">
+    <value>@Applicable standard deviation multiple</value>
+  </data>
+  <data name="SPC000244" xml:space="preserve">
+    <value>@Contents</value>
+  </data>
+  <data name="SPC000245" xml:space="preserve">
+    <value>@Production Quantity</value>
+  </data>
+  <data name="SPC000246" xml:space="preserve">
+    <value>@Breakaway Check</value>
+  </data>
+  <data name="SPC000247" xml:space="preserve">
+    <value>@P(Percent Defective)</value>
+  </data>
+  <data name="SPC000248" xml:space="preserve">
+    <value>@Reflection Result</value>
+  </data>
+  <data name="SPC000249" xml:space="preserve">
+    <value>@Success</value>
+  </data>
+  <data name="SPC000250" xml:space="preserve">
+    <value>@Failure</value>
+  </data>
+  <data name="SPC000251" xml:space="preserve">
+    <value>@Please enter Production Quantity OR number of defective products.</value>
+  </data>
+  <data name="SPC000252" xml:space="preserve">
+    <value>@Please select the product first.</value>
+  </data>
+  <data name="SPC000253" xml:space="preserve">
+    <value>@Please select the item correctly.</value>
+  </data>
+  <data name="SPC000254" xml:space="preserve">
+    <value>@The number of defects can not be larger than the number of products.</value>
+  </data>
+  <data name="SPC000255" xml:space="preserve">
+    <value>@Saved..</value>
+  </data>
+  <data name="SPC000256" xml:space="preserve">
+    <value>@Entered Fewer Samples</value>
+  </data>
+  <data name="SPC000257" xml:space="preserve">
+    <value>@Save Failed</value>
+  </data>
+  <data name="SPC000258" xml:space="preserve">
+    <value>@Failed to save</value>
+  </data>
+  <data name="SPC000259" xml:space="preserve">
+    <value>@There is an incorrect measurement value. Please check.</value>
+  </data>
+  <data name="SPC000260" xml:space="preserve">
+    <value>@Save Result</value>
+  </data>
+  <data name="SPC000261" xml:space="preserve">
+    <value>@Please select SPC item.</value>
+  </data>
+  <data name="SPC000262" xml:space="preserve">
+    <value>@The file has been deleted.</value>
+  </data>
+  <data name="SPC000263" xml:space="preserve">
+    <value>@Plant</value>
+  </data>
+  <data name="SPC000264" xml:space="preserve">
+    <value>@Plant Name</value>
+  </data>
+  <data name="SPC000265" xml:space="preserve">
+    <value>@Subject 1 Code</value>
+  </data>
+  <data name="SPC000266" xml:space="preserve">
+    <value>@Subject 1 Name</value>
+  </data>
+  <data name="SPC000267" xml:space="preserve">
+    <value>@Subject 2 Code</value>
+  </data>
+  <data name="SPC000268" xml:space="preserve">
+    <value>@Subject 2 Name</value>
+  </data>
+  <data name="SPC000269" xml:space="preserve">
+    <value>@Subject 3 Code</value>
+  </data>
+  <data name="SPC000270" xml:space="preserve">
+    <value>@Subject 3 Name</value>
+  </data>
+  <data name="SPC000271" xml:space="preserve">
+    <value>@Workplace Code</value>
+  </data>
+  <data name="SPC000272" xml:space="preserve">
+    <value>@Workplace Name</value>
+  </data>
+  <data name="SPC000273" xml:space="preserve">
+    <value>@Vehicle Code</value>
+  </data>
+  <data name="SPC000274" xml:space="preserve">
+    <value>@Vehicle Name</value>
+  </data>
+  <data name="SPC000275" xml:space="preserve">
+    <value>@Plant Code</value>
+  </data>
+  <data name="SPC000276" xml:space="preserve">
+    <value>@Plant Name(Chinese)</value>
+  </data>
+  <data name="SPC000277" xml:space="preserve">
+    <value>@Plant Name(English)</value>
+  </data>
+  <data name="SPC000278" xml:space="preserve">
+    <value>@Subject Name(Chinese)</value>
+  </data>
+  <data name="SPC000279" xml:space="preserve">
+    <value>@Subject Name(English)</value>
+  </data>
+  <data name="SPC000280" xml:space="preserve">
+    <value>@Subject1</value>
+  </data>
+  <data name="SPC000281" xml:space="preserve">
+    <value>@Subject2</value>
+  </data>
+  <data name="SPC000282" xml:space="preserve">
+    <value>@Subject3</value>
+  </data>
+  <data name="SPC000283" xml:space="preserve">
+    <value>@Workshop / Facility</value>
+  </data>
+  <data name="SPC000284" xml:space="preserve">
+    <value>@Workshop Name(Chinese)</value>
+  </data>
+  <data name="SPC000285" xml:space="preserve">
+    <value>@Workshop Name(English)</value>
+  </data>
+  <data name="SPC000286" xml:space="preserve">
+    <value>@Workshop Management</value>
+  </data>
+  <data name="SPC000287" xml:space="preserve">
+    <value>@Facility Management</value>
+  </data>
+  <data name="SPC000288" xml:space="preserve">
+    <value>@Product Name(Chinese)</value>
+  </data>
+  <data name="SPC000289" xml:space="preserve">
+    <value>@Product Name(English)</value>
+  </data>
+  <data name="SPC000290" xml:space="preserve">
+    <value>@Vehicle Name(Chinese)</value>
+  </data>
+  <data name="SPC000291" xml:space="preserve">
+    <value>@Vehicle Name(English)</value>
+  </data>
+  <data name="SPC000292" xml:space="preserve">
+    <value>@Inspection type Name(Chinese)</value>
+  </data>
+  <data name="SPC000293" xml:space="preserve">
+    <value>@Inspection type Name(English)</value>
+  </data>
+  <data name="SPC000294" xml:space="preserve">
+    <value>@Product Name(Chinese)</value>
+  </data>
+  <data name="SPC000295" xml:space="preserve">
+    <value>@Product Name(English)</value>
+  </data>
+  <data name="SPC000296" xml:space="preserve">
+    <value>@Mapping Table</value>
+  </data>
+  <data name="SPC000297" xml:space="preserve">
+    <value>@Vehicle Management</value>
+  </data>
+  <data name="SPC000298" xml:space="preserve">
+    <value>@Inspection Type</value>
+  </data>
+  <data name="SPC000299" xml:space="preserve">
+    <value>@Process Information</value>
+  </data>
+  <data name="SPC000300" xml:space="preserve">
+    <value>@SAP Data</value>
+  </data>
+  <data name="SPC000301" xml:space="preserve">
+    <value>@ID(Employee Number)</value>
+  </data>
+  <data name="SPC000302" xml:space="preserve">
+    <value>@Group Management</value>
+  </data>
+  <data name="SPC000303" xml:space="preserve">
+    <value>@Name</value>
+  </data>
+  <data name="SPC000304" xml:space="preserve">
+    <value>@Cell Phone Number</value>
+  </data>
+  <data name="SPC000305" xml:space="preserve">
+    <value>@Email Address</value>
+  </data>
+  <data name="SPC000306" xml:space="preserve">
+    <value>@Department</value>
+  </data>
+  <data name="SPC000307" xml:space="preserve">
+    <value>@Authority</value>
+  </data>
+  <data name="SPC000308" xml:space="preserve">
+    <value>@Group Code</value>
+  </data>
+  <data name="SPC000309" xml:space="preserve">
+    <value>@Group Name(Chinese)</value>
+  </data>
+  <data name="SPC000310" xml:space="preserve">
+    <value>@Group Name(English)</value>
+  </data>
+  <data name="SPC000311" xml:space="preserve">
+    <value>@Group Name</value>
+  </data>
+  <data name="SPC000312" xml:space="preserve">
+    <value>@Individual Code</value>
+  </data>
+  <data name="SPC000313" xml:space="preserve">
+    <value>@Individual Code Name(Chinese)</value>
+  </data>
+  <data name="SPC000314" xml:space="preserve">
+    <value>@Individual Code Name(English)</value>
+  </data>
+  <data name="SPC000315" xml:space="preserve">
+    <value>@Individual Management</value>
+  </data>
+  <data name="SPC000316" xml:space="preserve">
+    <value>@Process Code</value>
+  </data>
+  <data name="SPC000317" xml:space="preserve">
+    <value>@Inspection Type Code</value>
+  </data>
+  <data name="SPC000318" xml:space="preserve">
+    <value>@Process Name</value>
+  </data>
+  <data name="SPC000319" xml:space="preserve">
+    <value>@Inspection Items Code</value>
+  </data>
+  <data name="SPC000320" xml:space="preserve">
+    <value>@Inspection Items Name(Chinese)</value>
+  </data>
+  <data name="SPC000321" xml:space="preserve">
+    <value>@Inspection Items Name(English)</value>
+  </data>
+  <data name="SPC000322" xml:space="preserve">
+    <value>@Bunch Size</value>
+  </data>
+  <data name="SPC000323" xml:space="preserve">
+    <value>@Sample Size</value>
+  </data>
+  <data name="SPC000324" xml:space="preserve">
+    <value>@Center Standard</value>
+  </data>
+  <data name="SPC000325" xml:space="preserve">
+    <value>@Upper limit Standard</value>
+  </data>
+  <data name="SPC000326" xml:space="preserve">
+    <value>@Lower limit Standard</value>
+  </data>
+  <data name="SPC000327" xml:space="preserve">
+    <value>@Standard Infomation</value>
+  </data>
+  <data name="SPC000328" xml:space="preserve">
+    <value>@Limit(Upper)</value>
+  </data>
+  <data name="SPC000329" xml:space="preserve">
+    <value>@Limit(Lower)</value>
+  </data>
+  <data name="SPC000330" xml:space="preserve">
+    <value>@Auto or Not</value>
+  </data>
+  <data name="SPC000331" xml:space="preserve">
+    <value>@Managed Item Attribute</value>
+  </data>
+  <data name="SPC000332" xml:space="preserve">
+    <value>@Management Characteristics</value>
+  </data>
+  <data name="SPC000333" xml:space="preserve">
+    <value>@Whether the management chart for management is applied</value>
+  </data>
+  <data name="SPC000334" xml:space="preserve">
+    <value>@xbar CL(Management-Centric)</value>
+  </data>
+  <data name="SPC000335" xml:space="preserve">
+    <value>@xbar UCL(Management Maximum)</value>
+  </data>
+  <data name="SPC000336" xml:space="preserve">
+    <value>@xbar LCL(Management Minimum)</value>
+  </data>
+  <data name="SPC000337" xml:space="preserve">
+    <value>@R CL(Management Centric)</value>
+  </data>
+  <data name="SPC000338" xml:space="preserve">
+    <value>@R UCL(Management Maximum)</value>
+  </data>
+  <data name="SPC000339" xml:space="preserve">
+    <value>@R LCL(Management Minimum)</value>
+  </data>
+  <data name="SPC000340" xml:space="preserve">
+    <value>@For Management - Automatic Correction</value>
+  </data>
+  <data name="SPC000341" xml:space="preserve">
+    <value>@Login List</value>
+  </data>
+  <data name="SPC000342" xml:space="preserve">
+    <value>@Access Date</value>
+  </data>
+  <data name="SPC000343" xml:space="preserve">
+    <value>@End Date</value>
+  </data>
+  <data name="SPC000344" xml:space="preserve">
+    <value>@User ID</value>
+  </data>
+  <data name="SPC000345" xml:space="preserve">
+    <value>@User Name</value>
+  </data>
+  <data name="SPC000346" xml:space="preserve">
+    <value>@Business Code</value>
+  </data>
+  <data name="SPC000347" xml:space="preserve">
+    <value>@Working Days</value>
+  </data>
+  <data name="SPC000348" xml:space="preserve">
+    <value>@Employee Number</value>
+  </data>
+  <data name="SPC000349" xml:space="preserve">
+    <value>@Please select your company information.</value>
+  </data>
+  <data name="SPC000350" xml:space="preserve">
+    <value>@Please enter your ID.</value>
+  </data>
+  <data name="SPC000351" xml:space="preserve">
+    <value>@Please enter a password.</value>
+  </data>
+  <data name="SPC000352" xml:space="preserve">
+    <value>@ID does not exist.</value>
+  </data>
+  <data name="SPC000353" xml:space="preserve">
+    <value>@Please contact your administrator.</value>
+  </data>
+  <data name="SPC000354" xml:space="preserve">
+    <value>@Passwords do not match.</value>
+  </data>
+  <data name="SPC000355" xml:space="preserve">
+    <value>@The password you entered does not match.</value>
+  </data>
+  <data name="SPC000356" xml:space="preserve">
+    <value>@English + number + special symbols (No matter in order)</value>
+  </data>
+  <data name="SPC000357" xml:space="preserve">
+    <value>@Please enter your password in combination.</value>
+  </data>
+  <data name="SPC000358" xml:space="preserve">
+    <value>@Saved.</value>
+  </data>
+  <data name="SPC000359" xml:space="preserve">
+    <value>@Save failed.</value>
+  </data>
+  <data name="SPC000360" xml:space="preserve">
+    <value>@Screen</value>
+  </data>
+  <data name="SPC000361" xml:space="preserve">
+    <value>@Column1</value>
+  </data>
+  <data name="SPC000362" xml:space="preserve">
+    <value>@Set</value>
+  </data>
+  <data name="SPC000363" xml:space="preserve">
+    <value>@Column2</value>
+  </data>
+  <data name="SPC000364" xml:space="preserve">
+    <value>@Column3</value>
+  </data>
+  <data name="SPC000365" xml:space="preserve">
+    <value>@Grid Column</value>
+  </data>
+  <data name="SPC000366" xml:space="preserve">
+    <value>@Last 1 Week</value>
+  </data>
+  <data name="SPC000367" xml:space="preserve">
+    <value>@Last 2 Week</value>
+  </data>
+  <data name="SPC000368" xml:space="preserve">
+    <value>@Last 3 Week</value>
+  </data>
+  <data name="SPC000369" xml:space="preserve">
+    <value>@Last 4 Week</value>
+  </data>
+  <data name="SPC000370" xml:space="preserve">
+    <value>@Data Collection Period</value>
+  </data>
+  <data name="SPC000371" xml:space="preserve">
+    <value>@Current Page</value>
+  </data>
+  <data name="SPC000372" xml:space="preserve">
+    <value>@Close Screen</value>
+  </data>
+  <data name="SPC000373" xml:space="preserve">
+    <value>@Item Settings</value>
+  </data>
+  <data name="SPC000374" xml:space="preserve">
+    <value>@Stop</value>
+  </data>
+  <data name="SPC000375" xml:space="preserve">
+    <value>@Field Monitoring</value>
+  </data>
+  <data name="SPC000376" xml:space="preserve">
+    <value>@Abnormal point number</value>
+  </data>
+  <data name="SPC000377" xml:space="preserve">
+    <value>@Current item</value>
+  </data>
+  <data name="SPC000378" xml:space="preserve">
+    <value>@LS Automotive</value>
+  </data>
+  <data name="SPC000379" xml:space="preserve">
+    <value>@Daesung Electric</value>
+  </data>
+  <data name="SPC000380" xml:space="preserve">
+    <value>@Mass production</value>
+  </data>
+  <data name="SPC000381" xml:space="preserve">
+    <value>@Operating DB</value>
+  </data>
+  <data name="SPC000382" xml:space="preserve">
+    <value>@1 Months</value>
+  </data>
+  <data name="SPC000383" xml:space="preserve">
+    <value>@3 Months</value>
+  </data>
+  <data name="SPC000384" xml:space="preserve">
+    <value>@6 Months</value>
+  </data>
+  <data name="SPC000385" xml:space="preserve">
+    <value>@1 Year</value>
+  </data>
+  <data name="SPC000386" xml:space="preserve">
+    <value>@2 Year</value>
+  </data>
+  <data name="SPC000387" xml:space="preserve">
+    <value>@3 Year</value>
+  </data>
+  <data name="SPC000388" xml:space="preserve">
+    <value>@Full Control Chart</value>
+  </data>
+  <data name="SPC000389" xml:space="preserve">
+    <value>@Management Chart for Management</value>
+  </data>
+  <data name="SPC000390" xml:space="preserve">
+    <value>@Management Chart for Interpretation</value>
+  </data>
+  <data name="SPC000391" xml:space="preserve">
+    <value>@Management Purpose</value>
+  </data>
+  <data name="SPC000392" xml:space="preserve">
+    <value>@Year</value>
+  </data>
+  <data name="SPC000393" xml:space="preserve">
+    <value>@Week</value>
+  </data>
+  <data name="SPC000394" xml:space="preserve">
+    <value>@Day</value>
+  </data>
+  <data name="SPC000395" xml:space="preserve">
+    <value>@In the item settings, set the items to be monitored.</value>
+  </data>
+  <data name="SPC000396" xml:space="preserve">
+    <value>@No items selected.</value>
+  </data>
+  <data name="SPC000397" xml:space="preserve">
+    <value>@Help file not found.</value>
+  </data>
+  <data name="SPC000398" xml:space="preserve">
+    <value>@Information</value>
+  </data>
+  <data name="SPC000399" xml:space="preserve">
+    <value>@Would you like to bookmark it?</value>
+  </data>
+  <data name="SPC000400" xml:space="preserve">
+    <value>@Are you sure you want to delete your bookmarks?</value>
+  </data>
+  <data name="SPC000401" xml:space="preserve">
+    <value>@Are you sure you want to quit?</value>
+  </data>
+  <data name="SPC000402" xml:space="preserve">
+    <value>@It is not an Excel file format.</value>
+  </data>
+  <data name="SPC000403" xml:space="preserve">
+    <value>@No rows selected.</value>
+  </data>
+  <data name="SPC000404" xml:space="preserve">
+    <value>@Are you sure you want to delete the selected rows?</value>
+  </data>
+  <data name="SPC000405" xml:space="preserve">
+    <value>@Registered data can not be canceled.</value>
+  </data>
+  <data name="SPC000406" xml:space="preserve">
+    <value>@You can only use cancellation for added rows.</value>
+  </data>
+  <data name="SPC000407" xml:space="preserve">
+    <value>@Please check and save.</value>
+  </data>
+  <data name="SPC000408" xml:space="preserve">
+    <value>@Some lines are missing the required code.</value>
+  </data>
+  <data name="SPC000409" xml:space="preserve">
+    <value>@Redundant Code</value>
+  </data>
+  <data name="SPC000410" xml:space="preserve">
+    <value>@Code</value>
+  </data>
+  <data name="SPC000411" xml:space="preserve">
+    <value>@Already exists. (</value>
+  </data>
+  <data name="SPC000412" xml:space="preserve">
+    <value>@Row</value>
+  </data>
+  <data name="SPC000413" xml:space="preserve">
+    <value>@It is not a string form with 'key = value'.</value>
+  </data>
+  <data name="SPC000414" xml:space="preserve">
+    <value>@Add Row</value>
+  </data>
+  <data name="SPC000415" xml:space="preserve">
+    <value>@Copy</value>
+  </data>
+  <data name="SPC000416" xml:space="preserve">
+    <value>@Paste</value>
+  </data>
+  <data name="SPC000417" xml:space="preserve">
+    <value>@Anomaly Action Analysis</value>
+  </data>
+  <data name="SPC000418" xml:space="preserve">
+    <value>@Previous days</value>
+  </data>
+  <data name="SPC000419" xml:space="preserve">
+    <value>@Next day</value>
+  </data>
+  <data name="SPC000420" xml:space="preserve">
+    <value>@Year</value>
+  </data>
+  <data name="SPC000421" xml:space="preserve">
+    <value>@Abnormal Action Registration</value>
+  </data>
+  <data name="SPC000422" xml:space="preserve">
+    <value>@Checker</value>
+  </data>
+  <data name="SPC000423" xml:space="preserve">
+    <value>@Processing Result</value>
+  </data>
+  <data name="SPC000424" xml:space="preserve">
+    <value>@Abnormal Action Procedure</value>
+  </data>
+  <data name="SPC000425" xml:space="preserve">
+    <value>@Process Capability Trend Chart</value>
+  </data>
+  <data name="SPC000426" xml:space="preserve">
+    <value>@Total number data inquiry</value>
+  </data>
+  <data name="SPC000427" xml:space="preserve">
+    <value>@Step Classification</value>
+  </data>
+  <data name="SPC000428" xml:space="preserve">
+    <value>@Manual adjustment of management limits</value>
+  </data>
+  <data name="SPC000429" xml:space="preserve">
+    <value>@Show additional statistics</value>
+  </data>
+  <data name="SPC000430" xml:space="preserve">
+    <value>@Control Chart Purpose</value>
+  </data>
+  <data name="SPC000431" xml:space="preserve">
+    <value>@Total Number DATA</value>
+  </data>
+  <data name="SPC000432" xml:space="preserve">
+    <value>@Analysis Result</value>
+  </data>
+  <data name="SPC000433" xml:space="preserve">
+    <value>@Facility</value>
+  </data>
+  <data name="SPC000434" xml:space="preserve">
+    <value>@Process Capability Analysis</value>
+  </data>
+  <data name="SPC000435" xml:space="preserve">
+    <value>@See hidden items</value>
+  </data>
+  <data name="SPC000436" xml:space="preserve">
+    <value>@Select all managed items</value>
+  </data>
+  <data name="SPC000437" xml:space="preserve">
+    <value>@Ppk Rating Criteria</value>
+  </data>
+  <data name="SPC000438" xml:space="preserve">
+    <value>@Manual Input</value>
+  </data>
+  <data name="SPC000439" xml:space="preserve">
+    <value>@Infomation</value>
+  </data>
+  <data name="SPC000440" xml:space="preserve">
+    <value>@Initial Goods</value>
+  </data>
+  <data name="SPC000441" xml:space="preserve">
+    <value>@Intermediate Goods</value>
+  </data>
+  <data name="SPC000442" xml:space="preserve">
+    <value>@Last Goods</value>
+  </data>
+  <data name="SPC000443" xml:space="preserve">
+    <value>@Weekly</value>
+  </data>
+  <data name="SPC000444" xml:space="preserve">
+    <value>@Nighttime</value>
+  </data>
+  <data name="SPC000445" xml:space="preserve">
+    <value>@Day and night division</value>
+  </data>
+  <data name="SPC000446" xml:space="preserve">
+    <value>@Inspector</value>
+  </data>
+  <data name="SPC000447" xml:space="preserve">
+    <value>@Inspection Date</value>
+  </data>
+  <data name="SPC000448" xml:space="preserve">
+    <value>@LOT Number</value>
+  </data>
+  <data name="SPC000449" xml:space="preserve">
+    <value>@R Control Chart</value>
+  </data>
+  <data name="SPC000450" xml:space="preserve">
+    <value>@XBar Control Chart</value>
+  </data>
+  <data name="SPC000451" xml:space="preserve">
+    <value>@Business Unit / Corporation</value>
+  </data>
+  <data name="SPC000452" xml:space="preserve">
+    <value>@Characteristic</value>
+  </data>
+  <data name="SPC000453" xml:space="preserve">
+    <value>@Sub Total</value>
+  </data>
+  <data name="SPC000454" xml:space="preserve">
+    <value>@Car Type</value>
+  </data>
+  <data name="SPC000455" xml:space="preserve">
+    <value>@Days of stay</value>
+  </data>
+  <data name="SPC000456" xml:space="preserve">
+    <value>@D-6 Months</value>
+  </data>
+  <data name="SPC000457" xml:space="preserve">
+    <value>@D-5 Months</value>
+  </data>
+  <data name="SPC000458" xml:space="preserve">
+    <value>@D-4 Months</value>
+  </data>
+  <data name="SPC000459" xml:space="preserve">
+    <value>@D-3 Months</value>
+  </data>
+  <data name="SPC000460" xml:space="preserve">
+    <value>@D-2 Months</value>
+  </data>
+  <data name="SPC000461" xml:space="preserve">
+    <value>@D-1 Month</value>
+  </data>
+  <data name="SPC000462" xml:space="preserve">
+    <value>@D Month</value>
+  </data>
+  <data name="SPC000463" xml:space="preserve">
+    <value>@Data table by product (part number)</value>
+  </data>
+  <data name="SPC000464" xml:space="preserve">
+    <value>@Management Item</value>
+  </data>
+  <data name="SPC000465" xml:space="preserve">
+    <value>@Management Purpose</value>
+  </data>
+  <data name="SPC000466" xml:space="preserve">
+    <value>@Process Capability Details</value>
+  </data>
+  <data name="SPC000467" xml:space="preserve">
+    <value>@Management Item Status</value>
+  </data>
+  <data name="SPC000468" xml:space="preserve">
+    <value>@Assignable Cause Rule</value>
+  </data>
+  <data name="SPC000469" xml:space="preserve">
+    <value>@January</value>
+  </data>
+  <data name="SPC000470" xml:space="preserve">
+    <value>@February</value>
+  </data>
+  <data name="SPC000471" xml:space="preserve">
+    <value>@In March</value>
+  </data>
+  <data name="SPC000472" xml:space="preserve">
+    <value>@April</value>
+  </data>
+  <data name="SPC000473" xml:space="preserve">
+    <value>@In May</value>
+  </data>
+  <data name="SPC000474" xml:space="preserve">
+    <value>@June</value>
+  </data>
+  <data name="SPC000475" xml:space="preserve">
+    <value>@In July</value>
+  </data>
+  <data name="SPC000476" xml:space="preserve">
+    <value>@August</value>
+  </data>
+  <data name="SPC000477" xml:space="preserve">
+    <value>@September</value>
+  </data>
+  <data name="SPC000478" xml:space="preserve">
+    <value>@October</value>
+  </data>
+  <data name="SPC000479" xml:space="preserve">
+    <value>@November</value>
+  </data>
+  <data name="SPC000480" xml:space="preserve">
+    <value>@December</value>
+  </data>
+  <data name="SPC000481" xml:space="preserve">
+    <value>@HMI Division</value>
+  </data>
+  <data name="SPC000482" xml:space="preserve">
+    <value>@Worst Status</value>
+  </data>
+  <data name="SPC000483" xml:space="preserve">
+    <value>@Cause of Occurrence of Abnormal cause by product</value>
+  </data>
+  <data name="SPC000484" xml:space="preserve">
+    <value>@Electronic Devices Division</value>
+  </data>
+  <data name="SPC000485" xml:space="preserve">
+    <value>@Cause of Occurrence of Abnormal cause by Item Number</value>
+  </data>
+  <data name="SPC000486" xml:space="preserve">
+    <value>@Electronic Devices Division MC Production team</value>
+  </data>
+  <data name="SPC000487" xml:space="preserve">
+    <value>@Production Engineering Center</value>
+  </data>
+  <data name="SPC000488" xml:space="preserve">
+    <value>@OOS Number of Occurrences</value>
+  </data>
+  <data name="SPC000489" xml:space="preserve">
+    <value>@Process Abnormality Rule</value>
+  </data>
+  <data name="SPC000490" xml:space="preserve">
+    <value>@Ranking</value>
+  </data>
+  <data name="SPC000491" xml:space="preserve">
+    <value>@Detail Record</value>
+  </data>
+  <data name="SPC000492" xml:space="preserve">
+    <value>@Abnormal Cause Rule</value>
+  </data>
+  <data name="SPC000493" xml:space="preserve">
+    <value>@By business unit</value>
+  </data>
+  <data name="SPC000494" xml:space="preserve">
+    <value>@Electronic Devices</value>
+  </data>
+  <data name="SPC000495" xml:space="preserve">
+    <value>@Switch</value>
+  </data>
+  <data name="SPC000496" xml:space="preserve">
+    <value>@Overseas Corporation</value>
+  </data>
+  <data name="SPC000497" xml:space="preserve">
+    <value>@Purpose</value>
+  </data>
+  <data name="SPC000498" xml:space="preserve">
+    <value>@Total</value>
+  </data>
+  <data name="SPC000499" xml:space="preserve">
+    <value>@By business unit / item / product Control chart Conversion stagnation rate</value>
+  </data>
+  <data name="SPC000500" xml:space="preserve">
+    <value>@Select business unit</value>
+  </data>
+  <data name="SPC000501" xml:space="preserve">
+    <value>@Previous Month's Performance</value>
+  </data>
+  <data name="SPC000502" xml:space="preserve">
+    <value>@15 years cumulative</value>
+  </data>
+  <data name="SPC000503" xml:space="preserve">
+    <value>@Monthly performance</value>
+  </data>
+  <data name="SPC000504" xml:space="preserve">
+    <value>@Cause of Occurrence of Abnormal cause by product Trend</value>
+  </data>
+  <data name="SPC000505" xml:space="preserve">
+    <value>@Cause of Occurrence of Abnormal cause by Item Number Trend</value>
+  </data>
+  <data name="SPC000506" xml:space="preserve">
+    <value>@Management Object Item Number</value>
+  </data>
+  <data name="SPC000507" xml:space="preserve">
+    <value>@More than 3 months stagnation</value>
+  </data>
+  <data name="SPC000508" xml:space="preserve">
+    <value>@The average stagnation number of days</value>
+  </data>
+  <data name="SPC000509" xml:space="preserve">
+    <value>@Number of unapplied items</value>
+  </data>
+  <data name="SPC000510" xml:space="preserve">
+    <value>@Number of managed items</value>
+  </data>
+  <data name="SPC000511" xml:space="preserve">
+    <value>@Standard 1</value>
+  </data>
+  <data name="SPC000512" xml:space="preserve">
+    <value>@Standard 2</value>
+  </data>
+  <data name="SPC000513" xml:space="preserve">
+    <value>@Standard 3</value>
+  </data>
+  <data name="SPC000514" xml:space="preserve">
+    <value>@Standard 4</value>
+  </data>
+  <data name="SPC000515" xml:space="preserve">
+    <value>@Standard 5</value>
+  </data>
+  <data name="SPC000516" xml:space="preserve">
+    <value>@Business Unit Code</value>
+  </data>
+  <data name="SPC000517" xml:space="preserve">
+    <value>@Performance by Business Unit</value>
+  </data>
+  <data name="SPC000518" xml:space="preserve">
+    <value>@PPI Rank Status by product</value>
+  </data>
+  <data name="SPC000519" xml:space="preserve">
+    <value>@A Grade</value>
+  </data>
+  <data name="SPC000520" xml:space="preserve">
+    <value>@B Grade</value>
+  </data>
+  <data name="SPC000521" xml:space="preserve">
+    <value>@C Grade</value>
+  </data>
+  <data name="SPC000522" xml:space="preserve">
+    <value>@D Grade</value>
+  </data>
+  <data name="SPC000523" xml:space="preserve">
+    <value>@E Grade</value>
+  </data>
+  <data name="SPC000524" xml:space="preserve">
+    <value>@SPC management entry registration</value>
+  </data>
+  <data name="SPC000525" xml:space="preserve">
+    <value>@Management Upper</value>
+  </data>
+  <data name="SPC000526" xml:space="preserve">
+    <value>@Management Lower</value>
+  </data>
+  <data name="SPC000527" xml:space="preserve">
+    <value>@Adding a Cell</value>
+  </data>
+  <data name="SPC000528" xml:space="preserve">
+    <value>@SPC Managed Item Data Mapping</value>
+  </data>
+  <data name="SPC000529" xml:space="preserve">
+    <value>@SPC Item name</value>
+  </data>
+  <data name="SPC000530" xml:space="preserve">
+    <value>@New Item Number</value>
+  </data>
+  <data name="SPC000531" xml:space="preserve">
+    <value>@Existing Item Number</value>
+  </data>
+  <data name="SPC000532" xml:space="preserve">
+    <value>@Inspection item code name</value>
+  </data>
+  <data name="SPC000533" xml:space="preserve">
+    <value>@Applicability for management</value>
+  </data>
+  <data name="SPC000534" xml:space="preserve">
+    <value>@Production Status</value>
+  </data>
+  <data name="SPC000535" xml:space="preserve">
+    <value>@DB connection setup</value>
+  </data>
+  <data name="SPC000536" xml:space="preserve">
+    <value>@Department Code</value>
+  </data>
+  <data name="SPC000537" xml:space="preserve">
+    <value>@Screen Shot</value>
+  </data>
+  <data name="SPC000538" xml:space="preserve">
+    <value>@Comprehensive Analysis Status</value>
+  </data>
+  <data name="SPC000539" xml:space="preserve">
+    <value>@Correlation analysis</value>
+  </data>
+  <data name="SPC000540" xml:space="preserve">
+    <value>@Corrective Action</value>
+  </data>
+  <data name="SPC000541" xml:space="preserve">
+    <value>@AC Status</value>
+  </data>
+  <data name="SPC000542" xml:space="preserve">
+    <value>@Manual inspection item</value>
+  </data>
+  <data name="SPC000543" xml:space="preserve">
+    <value>@Login Status</value>
+  </data>
+  <data name="SPC000544" xml:space="preserve">
+    <value>@Data Input</value>
+  </data>
+  <data name="SPC000545" xml:space="preserve">
+    <value>@Setting the standard for applying the control chart</value>
+  </data>
+  <data name="SPC000546" xml:space="preserve">
+    <value>@Processing Status</value>
+  </data>
+  <data name="SPC000547" xml:space="preserve">
+    <value>@OCAP (corrective action)</value>
+  </data>
+  <data name="SPC000548" xml:space="preserve">
+    <value>@SPC monitoring</value>
+  </data>
+  <data name="SPC000549" xml:space="preserve">
+    <value>@Optional</value>
+  </data>
+  <data name="SPC000550" xml:space="preserve">
+    <value>@Select item</value>
+  </data>
+  <data name="SPC000551" xml:space="preserve">
+    <value>@Remove selection</value>
+  </data>
+  <data name="SPC000552" xml:space="preserve">
+    <value>@Save and close</value>
+  </data>
+  <data name="SPC000553" xml:space="preserve">
+    <value>@Assignable Cause Rule</value>
+  </data>
+  <data name="SPC000554" xml:space="preserve">
+    <value>@Previous month</value>
+  </data>
+  <data name="SPC000555" xml:space="preserve">
+    <value>@No content entered</value>
+  </data>
+  <data name="SPC000556" xml:space="preserve">
+    <value>@Notice</value>
+  </data>
+  <data name="SPC000557" xml:space="preserve">
+    <value>@Number of Abnormal</value>
+  </data>
+  <data name="SPC000558" xml:space="preserve">
+    <value>@Very good</value>
+  </data>
+  <data name="SPC000559" xml:space="preserve">
+    <value>@Good</value>
+  </data>
+  <data name="SPC000560" xml:space="preserve">
+    <value>@Usually</value>
+  </data>
+  <data name="SPC000561" xml:space="preserve">
+    <value>@Lack</value>
+  </data>
+  <data name="SPC000562" xml:space="preserve">
+    <value>@Very low</value>
+  </data>
+  <data name="SPC000563" xml:space="preserve">
+    <value>@Distribution</value>
+  </data>
+  <data name="SPC000564" xml:space="preserve">
+    <value>@The confirmation result entry is not entered.</value>
+  </data>
+  <data name="SPC000565" xml:space="preserve">
+    <value>@After inputting the confirmation result, please save it.</value>
+  </data>
+  <data name="SPC000566" xml:space="preserve">
+    <value>@Action Result The entry was not entered.</value>
+  </data>
+  <data name="SPC000567" xml:space="preserve">
+    <value>@Action Please input item and save.</value>
+  </data>
+  <data name="SPC000568" xml:space="preserve">
+    <value>@Date</value>
+  </data>
+  <data name="SPC000569" xml:space="preserve">
+    <value>@Subject Code</value>
+  </data>
+  <data name="SPC000570" xml:space="preserve">
+    <value>@Daily</value>
+  </data>
+  <data name="SPC000571" xml:space="preserve">
+    <value>@Monthly</value>
+  </data>
+  <data name="SPC000572" xml:space="preserve">
+    <value>@Item</value>
+  </data>
+  <data name="SPC000573" xml:space="preserve">
+    <value>@Trend</value>
+  </data>
+  <data name="SPC000574" xml:space="preserve">
+    <value>@Chart</value>
+  </data>
+  <data name="SPC000575" xml:space="preserve">
+    <value>@Breakaway</value>
+  </data>
+  <data name="SPC000576" xml:space="preserve">
+    <value>@Normal</value>
+  </data>
+  <data name="SPC000577" xml:space="preserve">
+    <value>@Please use the top search button first</value>
+  </data>
+  <data name="SPC000578" xml:space="preserve">
+    <value>@One or more specifications are not defined</value>
+  </data>
+  <data name="SPC000579" xml:space="preserve">
+    <value>@unidentified</value>
+  </data>
+  <data name="SPC000580" xml:space="preserve">
+    <value>@Abnormal occurrence trend</value>
+  </data>
+  <data name="SPC000581" xml:space="preserve">
+    <value>@Management Control Chart Application Standard</value>
+  </data>
+  <data name="SPC000582" xml:space="preserve">
+    <value>@Plant name</value>
+  </data>
+  <data name="SPC000583" xml:space="preserve">
+    <value>@Standard Deviation Differential Application</value>
+  </data>
+  <data name="SPC000584" xml:space="preserve">
+    <value>@Set management-only criteria</value>
+  </data>
+  <data name="SPC000585" xml:space="preserve">
+    <value>@Item Number Code</value>
+  </data>
+  <data name="SPC000586" xml:space="preserve">
+    <value>@Issue Details</value>
+  </data>
+  <data name="SPC000587" xml:space="preserve">
+    <value>@registrant</value>
+  </data>
+  <data name="SPC000588" xml:space="preserve">
+    <value>@Issue day</value>
+  </data>
+  <data name="SPC000589" xml:space="preserve">
+    <value>@Processing contents</value>
+  </data>
+  <data name="SPC000590" xml:space="preserve">
+    <value>@Processing staff</value>
+  </data>
+  <data name="SPC000591" xml:space="preserve">
+    <value>@Processing date</value>
+  </data>
+  <data name="SPC000592" xml:space="preserve">
+    <value>@Completed</value>
+  </data>
+  <data name="SPC000593" xml:space="preserve">
+    <value>@Total Issues</value>
+  </data>
+  <data name="SPC000594" xml:space="preserve">
+    <value>@Completion Issue</value>
+  </data>
+  <data name="SPC000595" xml:space="preserve">
+    <value>@Waiting issue</value>
+  </data>
+  <data name="SPC000596" xml:space="preserve">
+    <value>@start</value>
+  </data>
+  <data name="SPC000597" xml:space="preserve">
+    <value>@Close</value>
+  </data>
+  <data name="SPC000598" xml:space="preserve">
+    <value>@Out of control</value>
+  </data>
+  <data name="SPC000599" xml:space="preserve">
+    <value>@No data is available for that time period.</value>
+  </data>
+  <data name="SPC000600" xml:space="preserve">
+    <value>@Left bias</value>
+  </data>
+  <data name="SPC000601" xml:space="preserve">
+    <value>@Right bias</value>
+  </data>
+  <data name="SPC000602" xml:space="preserve">
+    <value>@Breakaway Point</value>
+  </data>
+  <data name="SPC000603" xml:space="preserve">
+    <value>@Process</value>
+  </data>
+  <data name="SPC000604" xml:space="preserve">
+    <value>@Countermeasure registration</value>
+  </data>
+  <data name="SPC000605" xml:space="preserve">
+    <value>@The file has been saved.</value>
+  </data>
+  <data name="SPC000606" xml:space="preserve">
+    <value>@No files found.</value>
+  </data>
+  <data name="SPC000607" xml:space="preserve">
+    <value>The file is open.</value>
+  </data>
+  <data name="SPC000608" xml:space="preserve">
+    <value>Please close existing file.</value>
+  </data>
+  <data name="SPC000609" xml:space="preserve">
+    <value>Yearly average</value>
+  </data>
+  <data name="SPC000610" xml:space="preserve">
+    <value>Changing information</value>
+  </data>
+  <data name="SPC000611" xml:space="preserve">
+    <value>Save Success</value>
+  </data>
+  <data name="SPC000612" xml:space="preserve">
+    <value>Save Results</value>
+  </data>
+  <data name="SPC000613" xml:space="preserve">
+    <value>@Search period</value>
+  </data>
+  <data name="SPC000614" xml:space="preserve">
+    <value>@Select all products</value>
+  </data>
+  <data name="SPC000615" xml:space="preserve">
+    <value>@Registered</value>
+  </data>
+  <data name="SPC000616" xml:space="preserve">
+    <value>@There is no item selected, or there is no data in the time range of the item.</value>
+  </data>
+  <data name="SPC000617" xml:space="preserve">
+    <value>@Selection</value>
+  </data>
+  <data name="SPC000618" xml:space="preserve">
+    <value>@SPC item registration by product number</value>
+  </data>
+  <data name="SPC000619" xml:space="preserve">
+    <value>@Select all</value>
+  </data>
+  <data name="SPC000620" xml:space="preserve">
+    <value>@Unused item.</value>
+  </data>
+  <data name="SPC000621" xml:space="preserve">
+    <value>@Select Entire Entries</value>
+  </data>
+  <data name="SPC000622" xml:space="preserve">
+    <value>@Detailed data</value>
+  </data>
+  <data name="SPC000623" xml:space="preserve">
+    <value>@The search condition is invalid.</value>
+  </data>
+  <data name="SPC000624" xml:space="preserve">
+    <value>Inspection Items Name</value>
+  </data>
+  <data name="SPC000625" xml:space="preserve">
+    <value>The item's SPEC is not defined.</value>
+  </data>
+  <data name="SPC000626" xml:space="preserve">
+    <value>Process Code2</value>
+  </data>
+  <data name="SPC000627" xml:space="preserve">
+    <value>Enter the new Process Code in Process Code2</value>
+  </data>
+  <data name="SPC000628" xml:space="preserve">
+    <value>Less than</value>
+  </data>
+  <data name="SPC000629" xml:space="preserve">
+    <value>More than</value>
+  </data>
+  <data name="SPC000630" xml:space="preserve">
+    <value>Do you want to save it?</value>
+  </data>
+  <data name="SPC000631" xml:space="preserve">
+    <value>Inspection items by product</value>
+  </data>
+</root>

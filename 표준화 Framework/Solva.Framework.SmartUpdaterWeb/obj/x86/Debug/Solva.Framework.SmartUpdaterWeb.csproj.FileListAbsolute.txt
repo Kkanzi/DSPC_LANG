@@ -1,0 +1,12 @@
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.SmartUpdaterWeb\bin\Debug\Solva.Framework.SmartUpdaterWeb.exe.config
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.SmartUpdaterWeb\bin\Debug\Solva.Framework.SmartUpdaterWeb.exe
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.SmartUpdaterWeb\bin\Debug\Solva.Framework.SmartUpdaterWeb.pdb
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.SmartUpdaterWeb\bin\Debug\Newtonsoft.Json.dll
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.SmartUpdaterWeb\obj\x86\Debug\Solva.Framework.SmartUpdaterWeb.Properties.Resources.resources
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.SmartUpdaterWeb\obj\x86\Debug\Solva.Framework.SmartUpdaterWeb.SmartUpdaterWeb.resources
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.SmartUpdaterWeb\obj\x86\Debug\Solva.Framework.SmartUpdaterWeb.csproj.GenerateResource.cache
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.SmartUpdaterWeb\obj\x86\Debug\Solva.Framework.SmartUpdaterWeb.csproj.CoreCompileInputs.cache
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.SmartUpdaterWeb\obj\x86\Debug\Solva.Framework.SmartUpdaterWeb.csproj.CopyComplete
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.SmartUpdaterWeb\obj\x86\Debug\Solva.Framework.SmartUpdaterWeb.exe
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.SmartUpdaterWeb\obj\x86\Debug\Solva.Framework.SmartUpdaterWeb.pdb
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.SmartUpdaterWeb\obj\x86\Debug\Solva.Framework.SmartUpdaterWeb.csprojAssemblyReference.cache

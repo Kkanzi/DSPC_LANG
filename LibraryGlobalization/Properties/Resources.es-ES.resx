@@ -1,0 +1,2021 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="000112" xml:space="preserve">
+    <value>
+    </value>
+  </data>
+  <data name="000113" xml:space="preserve">
+    <value>
+    </value>
+  </data>
+  <data name="SPC000001" xml:space="preserve">
+    <value>Compañía</value>
+  </data>
+  <data name="SPC000002" xml:space="preserve">
+    <value>ID de usuario</value>
+  </data>
+  <data name="SPC000003" xml:space="preserve">
+    <value>Contraseña</value>
+  </data>
+  <data name="SPC000004" xml:space="preserve">
+    <value>Selección de idioma</value>
+  </data>
+  <data name="SPC000005" xml:space="preserve">
+    <value>Iniciar Sesion</value>
+  </data>
+  <data name="SPC000006" xml:space="preserve">
+    <value>경기도 안산시 단원구 산단로 31 (원시동, 8-27블럭)</value>
+  </data>
+  <data name="SPC000007" xml:space="preserve">
+    <value>Guardar ID</value>
+  </data>
+  <data name="SPC000008" xml:space="preserve">
+    <value>Contraer Menu</value>
+  </data>
+  <data name="SPC000009" xml:space="preserve">
+    <value>Cuadro de control de búsqueda</value>
+  </data>
+  <data name="SPC000010" xml:space="preserve">
+    <value>Tabla variable</value>
+  </data>
+  <data name="SPC000011" xml:space="preserve">
+    <value>Tabla de atributos</value>
+  </data>
+  <data name="SPC000012" xml:space="preserve">
+    <value>Mira todos los gráficos</value>
+  </data>
+  <data name="SPC000013" xml:space="preserve">
+    <value>Gestion de informacion</value>
+  </data>
+  <data name="SPC000014" xml:space="preserve">
+    <value>Entrada manual de informacion</value>
+  </data>
+  <data name="SPC000015" xml:space="preserve">
+    <value>Accion Correctiva</value>
+  </data>
+  <data name="SPC000016" xml:space="preserve">
+    <value>Estado de accion correctiva</value>
+  </data>
+  <data name="SPC000017" xml:space="preserve">
+    <value>Estado de PPI</value>
+  </data>
+  <data name="SPC000018" xml:space="preserve">
+    <value>Estado de causa asignable</value>
+  </data>
+  <data name="SPC000019" xml:space="preserve">
+    <value>Gestion de codigo maestro</value>
+  </data>
+  <data name="SPC000020" xml:space="preserve">
+    <value>Entrada de codigo maestro</value>
+  </data>
+  <data name="SPC000021" xml:space="preserve">
+    <value>Manejo de usuario</value>
+  </data>
+  <data name="SPC000022" xml:space="preserve">
+    <value>Elemento SPC</value>
+  </data>
+  <data name="SPC000023" xml:space="preserve">
+    <value>Mapeo de datos SPC</value>
+  </data>
+  <data name="SPC000024" xml:space="preserve">
+    <value>Configuraciones</value>
+  </data>
+  <data name="SPC000025" xml:space="preserve">
+    <value>Configuracion de causa asignable</value>
+  </data>
+  <data name="SPC000026" xml:space="preserve">
+    <value>Favoritos</value>
+  </data>
+  <data name="SPC000027" xml:space="preserve">
+    <value>Rango de PPI</value>
+  </data>
+  <data name="SPC000028" xml:space="preserve">
+    <value>Tendencia de capacidad de proceso</value>
+  </data>
+  <data name="SPC000029" xml:space="preserve">
+    <value>Acumulado</value>
+  </data>
+  <data name="SPC000030" xml:space="preserve">
+    <value>Tendencia de accion correctiva</value>
+  </data>
+  <data name="SPC000031" xml:space="preserve">
+    <value>Monitor</value>
+  </data>
+  <data name="SPC000032" xml:space="preserve">
+    <value>Ayuda</value>
+  </data>
+  <data name="SPC000033" xml:space="preserve">
+    <value>Guardar</value>
+  </data>
+  <data name="SPC000034" xml:space="preserve">
+    <value>Registrar</value>
+  </data>
+  <data name="SPC000035" xml:space="preserve">
+    <value>Carga EXCEL</value>
+  </data>
+  <data name="SPC000036" xml:space="preserve">
+    <value>Descarga EXCEL</value>
+  </data>
+  <data name="SPC000037" xml:space="preserve">
+    <value>Buscar</value>
+  </data>
+  <data name="SPC000038" xml:space="preserve">
+    <value>Cerrar</value>
+  </data>
+  <data name="SPC000039" xml:space="preserve">
+    <value>Indicador SPC</value>
+  </data>
+  <data name="SPC000040" xml:space="preserve">
+    <value>Estado de capacidad del proceso</value>
+  </data>
+  <data name="SPC000041" xml:space="preserve">
+    <value>Cuadro de control aplicar estado</value>
+  </data>
+  <data name="SPC000042" xml:space="preserve">
+    <value>Estado de aplicación de la carta de control de retraso</value>
+  </data>
+  <data name="SPC000043" xml:space="preserve">
+    <value>Alarma de causa asignable</value>
+  </data>
+  <data name="SPC000044" xml:space="preserve">
+    <value>Caso</value>
+  </data>
+  <data name="SPC000045" xml:space="preserve">
+    <value>Tarifa CA</value>
+  </data>
+  <data name="SPC000046" xml:space="preserve">
+    <value>Media</value>
+  </data>
+  <data name="SPC000047" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="SPC000048" xml:space="preserve">
+    <value>Acumulacion</value>
+  </data>
+  <data name="SPC000049" xml:space="preserve">
+    <value>Fecha</value>
+  </data>
+  <data name="SPC000050" xml:space="preserve">
+    <value>Control de uso</value>
+  </data>
+  <data name="SPC000051" xml:space="preserve">
+    <value>Proceso</value>
+  </data>
+  <data name="SPC000052" xml:space="preserve">
+    <value>Nombre de parte</value>
+  </data>
+  <data name="SPC000053" xml:space="preserve">
+    <value>Cada uno</value>
+  </data>
+  <data name="SPC000054" xml:space="preserve">
+    <value>Elemento SPC</value>
+  </data>
+  <data name="SPC000055" xml:space="preserve">
+    <value>Muestreo de informacion</value>
+  </data>
+  <data name="SPC000056" xml:space="preserve">
+    <value>Numero de muestras</value>
+  </data>
+  <data name="SPC000057" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="SPC000058" xml:space="preserve">
+    <value>Correcto</value>
+  </data>
+  <data name="SPC000059" xml:space="preserve">
+    <value>Buscar</value>
+  </data>
+  <data name="SPC000060" xml:space="preserve">
+    <value>Nombre del proceso</value>
+  </data>
+  <data name="SPC000061" xml:space="preserve">
+    <value>Elemento SPC</value>
+  </data>
+  <data name="SPC000062" xml:space="preserve">
+    <value>Lugar de trabajo</value>
+  </data>
+  <data name="SPC000063" xml:space="preserve">
+    <value>Tipo de tabla</value>
+  </data>
+  <data name="SPC000064" xml:space="preserve">
+    <value>Causa asignable</value>
+  </data>
+  <data name="SPC000065" xml:space="preserve">
+    <value>Regla</value>
+  </data>
+  <data name="SPC000066" xml:space="preserve">
+    <value>Cuadro de zona de control</value>
+  </data>
+  <data name="SPC000067" xml:space="preserve">
+    <value>Especificacion</value>
+  </data>
+  <data name="SPC000068" xml:space="preserve">
+    <value>Rango de PPK</value>
+  </data>
+  <data name="SPC000069" xml:space="preserve">
+    <value>Rango</value>
+  </data>
+  <data name="SPC000070" xml:space="preserve">
+    <value>Uso de analisis</value>
+  </data>
+  <data name="SPC000071" xml:space="preserve">
+    <value>Tabla de control</value>
+  </data>
+  <data name="SPC000072" xml:space="preserve">
+    <value>Estadisticas basicas</value>
+  </data>
+  <data name="SPC000073" xml:space="preserve">
+    <value>Busqueda individual</value>
+  </data>
+  <data name="SPC000074" xml:space="preserve">
+    <value>Planta</value>
+  </data>
+  <data name="SPC000075" xml:space="preserve">
+    <value>Nombre de maquina</value>
+  </data>
+  <data name="SPC000076" xml:space="preserve">
+    <value>Valor medido</value>
+  </data>
+  <data name="SPC000077" xml:space="preserve">
+    <value>LIE</value>
+  </data>
+  <data name="SPC000078" xml:space="preserve">
+    <value>LSE</value>
+  </data>
+  <data name="SPC000079" xml:space="preserve">
+    <value>Especificacion</value>
+  </data>
+  <data name="SPC000080" xml:space="preserve">
+    <value>Limite de control</value>
+  </data>
+  <data name="SPC000081" xml:space="preserve">
+    <value>Seccion</value>
+  </data>
+  <data name="SPC000082" xml:space="preserve">
+    <value>Valor</value>
+  </data>
+  <data name="SPC000083" xml:space="preserve">
+    <value>Numero de muestras</value>
+  </data>
+  <data name="SPC000084" xml:space="preserve">
+    <value>Desviacion estandar</value>
+  </data>
+  <data name="SPC000085" xml:space="preserve">
+    <value>varianza</value>
+  </data>
+  <data name="SPC000086" xml:space="preserve">
+    <value>Resultado</value>
+  </data>
+  <data name="SPC000087" xml:space="preserve">
+    <value>Anormal</value>
+  </data>
+  <data name="SPC000088" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="SPC000089" xml:space="preserve">
+    <value>Termino corto</value>
+  </data>
+  <data name="SPC000090" xml:space="preserve">
+    <value>Termino largo</value>
+  </data>
+  <data name="SPC000091" xml:space="preserve">
+    <value>Dentro de desviacion estandar</value>
+  </data>
+  <data name="SPC000092" xml:space="preserve">
+    <value>Suma de cuadros</value>
+  </data>
+  <data name="SPC000093" xml:space="preserve">
+    <value>Desviación estándar general</value>
+  </data>
+  <data name="SPC000094" xml:space="preserve">
+    <value>Estadísticas AD</value>
+  </data>
+  <data name="SPC000095" xml:space="preserve">
+    <value>Tasa estimada de defectos (límite superior, ppm)</value>
+  </data>
+  <data name="SPC000096" xml:space="preserve">
+    <value>Inferior PPM</value>
+  </data>
+  <data name="SPC000097" xml:space="preserve">
+    <value>Total PPM</value>
+  </data>
+  <data name="SPC000098" xml:space="preserve">
+    <value>Opcion</value>
+  </data>
+  <data name="SPC000099" xml:space="preserve">
+    <value>Metodo de entrada automatica</value>
+  </data>
+  <data name="SPC000100" xml:space="preserve">
+    <value>Manual</value>
+  </data>
+  <data name="SPC000101" xml:space="preserve">
+    <value>La condición no se cumple.</value>
+  </data>
+  <data name="SPC000102" xml:space="preserve">
+    <value>Advertencia</value>
+  </data>
+  <data name="SPC000103" xml:space="preserve">
+    <value>En progreso</value>
+  </data>
+  <data name="SPC000104" xml:space="preserve">
+    <value>Falta de datos</value>
+  </data>
+  <data name="SPC000105" xml:space="preserve">
+    <value>Sin informacion</value>
+  </data>
+  <data name="SPC000106" xml:space="preserve">
+    <value>Informacion</value>
+  </data>
+  <data name="SPC000107" xml:space="preserve">
+    <value>Tabla basica</value>
+  </data>
+  <data name="SPC000108" xml:space="preserve">
+    <value>Coreano</value>
+  </data>
+  <data name="SPC000109" xml:space="preserve">
+    <value>Ingles</value>
+  </data>
+  <data name="SPC000110" xml:space="preserve">
+    <value>Chino</value>
+  </data>
+  <data name="SPC000111" xml:space="preserve">
+    <value>Manejo de idioma</value>
+  </data>
+  <data name="SPC000112" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="SPC000113" xml:space="preserve">
+    <value>Mes Actual</value>
+  </data>
+  <data name="SPC000114" xml:space="preserve">
+    <value>3 Meses</value>
+  </data>
+  <data name="SPC000115" xml:space="preserve">
+    <value>Incluyendo sin usar</value>
+  </data>
+  <data name="SPC000116" xml:space="preserve">
+    <value>Estatus del Rango PPI</value>
+  </data>
+  <data name="SPC000117" xml:space="preserve">
+    <value>Lotes Multiples</value>
+  </data>
+  <data name="SPC000118" xml:space="preserve">
+    <value>Numero de Elemento</value>
+  </data>
+  <data name="SPC000119" xml:space="preserve">
+    <value>Inspeccion de Elementos</value>
+  </data>
+  <data name="SPC000120" xml:space="preserve">
+    <value>Agregar una celda</value>
+  </data>
+  <data name="SPC000121" xml:space="preserve">
+    <value>Consulta de datos</value>
+  </data>
+  <data name="SPC000122" xml:space="preserve">
+    <value>Cantidad de Produccion</value>
+  </data>
+  <data name="SPC000123" xml:space="preserve">
+    <value>Cantidad deficiente</value>
+  </data>
+  <data name="SPC000124" xml:space="preserve">
+    <value>Productos iniciales</value>
+  </data>
+  <data name="SPC000125" xml:space="preserve">
+    <value>Productos intermedios</value>
+  </data>
+  <data name="SPC000126" xml:space="preserve">
+    <value>Ultimos productos</value>
+  </data>
+  <data name="SPC000127" xml:space="preserve">
+    <value>Flujo de trabajo</value>
+  </data>
+  <data name="SPC000128" xml:space="preserve">
+    <value>Selección de producto</value>
+  </data>
+  <data name="SPC000129" xml:space="preserve">
+    <value>Selección de Numero de Elemento</value>
+  </data>
+  <data name="SPC000130" xml:space="preserve">
+    <value>Selección de Elemento SPC</value>
+  </data>
+  <data name="SPC000131" xml:space="preserve">
+    <value>Selección de Fecha</value>
+  </data>
+  <data name="SPC000132" xml:space="preserve">
+    <value>Fecha de entrada/editar y guardar</value>
+  </data>
+  <data name="SPC000133" xml:space="preserve">
+    <value>Consulta de datos de entrada manual</value>
+  </data>
+  <data name="SPC000134" xml:space="preserve">
+    <value>Causa asignable de ocurrencia/estado de la acción</value>
+  </data>
+  <data name="SPC000135" xml:space="preserve">
+    <value>Fecha de ocurrencia</value>
+  </data>
+  <data name="SPC000136" xml:space="preserve">
+    <value>Fecha de Accion</value>
+  </data>
+  <data name="SPC000137" xml:space="preserve">
+    <value>Condicion de regla anormal</value>
+  </data>
+  <data name="SPC000138" xml:space="preserve">
+    <value>Progreso</value>
+  </data>
+  <data name="SPC000139" xml:space="preserve">
+    <value>Verificacion de Resultado</value>
+  </data>
+  <data name="SPC000140" xml:space="preserve">
+    <value>Resultado de Accion</value>
+  </data>
+  <data name="SPC000141" xml:space="preserve">
+    <value>Incompleto</value>
+  </data>
+  <data name="SPC000142" xml:space="preserve">
+    <value>Inscripción OCAP</value>
+  </data>
+  <data name="SPC000143" xml:space="preserve">
+    <value>Criterios de clasificación de PPK</value>
+  </data>
+  <data name="SPC000144" xml:space="preserve">
+    <value>Materia de confirmación</value>
+  </data>
+  <data name="SPC000145" xml:space="preserve">
+    <value>Solucion</value>
+  </data>
+  <data name="SPC000146" xml:space="preserve">
+    <value>Uso</value>
+  </data>
+  <data name="SPC000147" xml:space="preserve">
+    <value>Todo el rendimiento de la empresa</value>
+  </data>
+  <data name="SPC000148" xml:space="preserve">
+    <value>Detalle de Datos</value>
+  </data>
+  <data name="SPC000149" xml:space="preserve">
+    <value>Fecha Especifica</value>
+  </data>
+  <data name="SPC000150" xml:space="preserve">
+    <value>Desempeño</value>
+  </data>
+  <data name="SPC000151" xml:space="preserve">
+    <value>Acumular</value>
+  </data>
+  <data name="SPC000152" xml:space="preserve">
+    <value>Mes  </value>
+  </data>
+  <data name="SPC000153" xml:space="preserve">
+    <value>Tendencias Mensuales</value>
+  </data>
+  <data name="SPC000154" xml:space="preserve">
+    <value>Capacidad de Proceso</value>
+  </data>
+  <data name="SPC000155" xml:space="preserve">
+    <value>Código de artículo de SPC</value>
+  </data>
+  <data name="SPC000156" xml:space="preserve">
+    <value>Código de artículo</value>
+  </data>
+  <data name="SPC000157" xml:space="preserve">
+    <value>Un promedio anual</value>
+  </data>
+  <data name="SPC000158" xml:space="preserve">
+    <value>Véase también tendencias</value>
+  </data>
+  <data name="SPC000159" xml:space="preserve">
+    <value>Eliminar archivo de registro</value>
+  </data>
+  <data name="SPC000160" xml:space="preserve">
+    <value>¿Está seguro de que desea quitar los archivos registrados?</value>
+  </data>
+  <data name="SPC000161" xml:space="preserve">
+    <value>Eliminar archivo</value>
+  </data>
+  <data name="SPC000162" xml:space="preserve">
+    <value>Regla de la causa asignable</value>
+  </data>
+  <data name="SPC000163" xml:space="preserve">
+    <value>Causa de ocurrencia de causa anormal por planta</value>
+  </data>
+  <data name="SPC000164" xml:space="preserve">
+    <value>Tendencia de acción</value>
+  </data>
+  <data name="SPC000165" xml:space="preserve">
+    <value>Caso de causa asignable</value>
+  </data>
+  <data name="SPC000166" xml:space="preserve">
+    <value>Estado de acción de causa asignable</value>
+  </data>
+  <data name="SPC000167" xml:space="preserve">
+    <value>Tasa de finalización</value>
+  </data>
+  <data name="SPC000168" xml:space="preserve">
+    <value>Continua</value>
+  </data>
+  <data name="SPC000169" xml:space="preserve">
+    <value>Terminación</value>
+  </data>
+  <data name="SPC000170" xml:space="preserve">
+    <value>Consulte estándar de aplicación de gráfico de control de gestión</value>
+  </data>
+  <data name="SPC000171" xml:space="preserve">
+    <value>Seleccione año/mes</value>
+  </data>
+  <data name="SPC000172" xml:space="preserve">
+    <value>Tipo de artículo</value>
+  </data>
+  <data name="SPC000173" xml:space="preserve">
+    <value>Tipo de gráfico de control</value>
+  </data>
+  <data name="SPC000174" xml:space="preserve">
+    <value>Tabla de control de gestión estándar de aplicación </value>
+  </data>
+  <data name="SPC000175" xml:space="preserve">
+    <value>Estándar</value>
+  </data>
+  <data name="SPC000176" xml:space="preserve">
+    <value>Código de artículo</value>
+  </data>
+  <data name="SPC000177" xml:space="preserve">
+    <value>Nombre del artículo</value>
+  </data>
+  <data name="SPC000178" xml:space="preserve">
+    <value>El período de recolección de datos es de más de 1 mes</value>
+  </data>
+  <data name="SPC000179" xml:space="preserve">
+    <value>Más de 20</value>
+  </data>
+  <data name="SPC000180" xml:space="preserve">
+    <value>Sobre PPK 1,0 </value>
+  </data>
+  <data name="SPC000181" xml:space="preserve">
+    <value>Línea de límite de control Recalcular no está incluido en el número de fuera de control</value>
+  </data>
+  <data name="SPC000182" xml:space="preserve">
+    <value>Para la distribución normal (sólo para el tipo de medición)</value>
+  </data>
+  <data name="SPC000183" xml:space="preserve">
+    <value>Si el número de fuera de control es inferior al 10% de los puntos totales</value>
+  </data>
+  <data name="SPC000184" xml:space="preserve">
+    <value>Se cambiará para la gestión en las 5 condiciones anteriores.</value>
+  </data>
+  <data name="SPC000185" xml:space="preserve">
+    <value>Lista de alarmas de correo</value>
+  </data>
+  <data name="SPC000186" xml:space="preserve">
+    <value>Seleccionar fecha de anormalidad</value>
+  </data>
+  <data name="SPC000187" xml:space="preserve">
+    <value>Seleccione tipo de alarma</value>
+  </data>
+  <data name="SPC000188" xml:space="preserve">
+    <value>Hoy</value>
+  </data>
+  <data name="SPC000189" xml:space="preserve">
+    <value>Fecha de anormalidad</value>
+  </data>
+  <data name="SPC000190" xml:space="preserve">
+    <value>Fecha de búsqueda (fecha en que se envió el correo</value>
+  </data>
+  <data name="SPC000191" xml:space="preserve">
+    <value>Tipo de alarma de correo</value>
+  </data>
+  <data name="SPC000192" xml:space="preserve">
+    <value>Dirección de correo</value>
+  </data>
+  <data name="SPC000193" xml:space="preserve">
+    <value>Titulo</value>
+  </data>
+  <data name="SPC000194" xml:space="preserve">
+    <value>Correo</value>
+  </data>
+  <data name="SPC000195" xml:space="preserve">
+    <value>Nota</value>
+  </data>
+  <data name="SPC000196" xml:space="preserve">
+    <value>Resetar Contraseña</value>
+  </data>
+  <data name="SPC000197" xml:space="preserve">
+    <value>Configuración del gráfico de control</value>
+  </data>
+  <data name="SPC000198" xml:space="preserve">
+    <value>Punto de gráfico de control</value>
+  </data>
+  <data name="SPC000199" xml:space="preserve">
+    <value>El numero</value>
+  </data>
+  <data name="SPC000200" xml:space="preserve">
+    <value>Tamaño</value>
+  </data>
+  <data name="SPC000201" xml:space="preserve">
+    <value>Color de la carta de control</value>
+  </data>
+  <data name="SPC000202" xml:space="preserve">
+    <value>Estandar</value>
+  </data>
+  <data name="SPC000203" xml:space="preserve">
+    <value>Control Estandar</value>
+  </data>
+  <data name="SPC000204" xml:space="preserve">
+    <value>Configuración del producto del gráfico de control</value>
+  </data>
+  <data name="SPC000205" xml:space="preserve">
+    <value>Grafico de control del Grosor</value>
+  </data>
+  <data name="SPC000206" xml:space="preserve">
+    <value>Ajustes de fuente</value>
+  </data>
+  <data name="SPC000207" xml:space="preserve">
+    <value>Cambiar contraseña</value>
+  </data>
+  <data name="SPC000208" xml:space="preserve">
+    <value>Nombre de la fuente</value>
+  </data>
+  <data name="SPC000209" xml:space="preserve">
+    <value>Tamaño de fuente</value>
+  </data>
+  <data name="SPC000210" xml:space="preserve">
+    <value>Lugar decimal</value>
+  </data>
+  <data name="SPC000211" xml:space="preserve">
+    <value>Contraseña original</value>
+  </data>
+  <data name="SPC000212" xml:space="preserve">
+    <value>Nueva contraseña</value>
+  </data>
+  <data name="SPC000213" xml:space="preserve">
+    <value>Confirmar contraseña</value>
+  </data>
+  <data name="SPC000214" xml:space="preserve">
+    <value>Regla de combinación de contraseña: Inglés + número + signo especial (no importa en orden)</value>
+  </data>
+  <data name="SPC000215" xml:space="preserve">
+    <value>Seleccione la opción de usar</value>
+  </data>
+  <data name="SPC000216" xml:space="preserve">
+    <value>Un punto está fuera de la desviación estándar K de la línea central</value>
+  </data>
+  <data name="SPC000217" xml:space="preserve">
+    <value>Los puntos consecutivos K-Tuple están en el mismo lado de la línea central</value>
+  </data>
+  <data name="SPC000218" xml:space="preserve">
+    <value>K-Tuple puntos consecutivos todo subida o caída</value>
+  </data>
+  <data name="SPC000219" xml:space="preserve">
+    <value>K-Tuple puntos consecutivos subiendo o bajando alternativamente</value>
+  </data>
+  <data name="SPC000220" xml:space="preserve">
+    <value>K-Tuple puntos de K +1-Tuple puntos están fuera de 2 desviación estándar de la línea central (un lado)</value>
+  </data>
+  <data name="SPC000221" xml:space="preserve">
+    <value>K-Tuple puntos de K +1-Tuple puntos están dentro de 1 desviación estándar de la línea central (un lado)</value>
+  </data>
+  <data name="SPC000222" xml:space="preserve">
+    <value>K-Tuple puntos consecutivos están dentro de una desviación estándar de la línea central (ambos lados)</value>
+  </data>
+  <data name="SPC000223" xml:space="preserve">
+    <value>K-Tuple puntos consecutivos fuera del rango de desviación estándar de la línea central (ambos lados)</value>
+  </data>
+  <data name="SPC000224" xml:space="preserve">
+    <value>Identificacion de administrador</value>
+  </data>
+  <data name="SPC000225" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="SPC000226" xml:space="preserve">
+    <value>Si utiliza o no</value>
+  </data>
+  <data name="SPC000227" xml:space="preserve">
+    <value>Línea fuera de control (N-Tuple consecutiva)</value>
+  </data>
+  <data name="SPC000228" xml:space="preserve">
+    <value>Configuración de la alarma de correo</value>
+  </data>
+  <data name="SPC000229" xml:space="preserve">
+    <value>Jefe de equipo o no</value>
+  </data>
+  <data name="SPC000230" xml:space="preserve">
+    <value>Configuración estándar de la aplicación gráfico de control de gestión</value>
+  </data>
+  <data name="SPC000231" xml:space="preserve">
+    <value>Más que el lote de la N-tupla</value>
+  </data>
+  <data name="SPC000232" xml:space="preserve">
+    <value>N Sobre PPK</value>
+  </data>
+  <data name="SPC000233" xml:space="preserve">
+    <value>Si se trata de una distribución normal</value>
+  </data>
+  <data name="SPC000234" xml:space="preserve">
+    <value>Si el número de fuera de control es inferior al N% del total de puntos</value>
+  </data>
+  <data name="SPC000235" xml:space="preserve">
+    <value>Ya ha seleccionado los datos.</value>
+  </data>
+  <data name="SPC000236" xml:space="preserve">
+    <value>No hay datos seleccionados.</value>
+  </data>
+  <data name="SPC000237" xml:space="preserve">
+    <value>Regla de aplicación diferencial de desviación estándar</value>
+  </data>
+  <data name="SPC000238" xml:space="preserve">
+    <value>Expediente de la observación</value>
+  </data>
+  <data name="SPC000239" xml:space="preserve">
+    <value>Límite de control desviación estándar estándar de aplicación diferencial</value>
+  </data>
+  <data name="SPC000240" xml:space="preserve">
+    <value>Condición de la aplicación</value>
+  </data>
+  <data name="SPC000241" xml:space="preserve">
+    <value>Artículo para mantener un rango de PPK por más de 6 meses</value>
+  </data>
+  <data name="SPC000242" xml:space="preserve">
+    <value>Aplicar sólo a la gráfica de control XBar (X) (no aplicable a R, gráfico de RM)</value>
+  </data>
+  <data name="SPC000243" xml:space="preserve">
+    <value>Desviación estándar aplicable múltiple</value>
+  </data>
+  <data name="SPC000244" xml:space="preserve">
+    <value>Contenido</value>
+  </data>
+  <data name="SPC000245" xml:space="preserve">
+    <value>Cantidad de producción</value>
+  </data>
+  <data name="SPC000246" xml:space="preserve">
+    <value>Chequeo de Contorno</value>
+  </data>
+  <data name="SPC000247" xml:space="preserve">
+    <value>P (porcentaje defectuoso)</value>
+  </data>
+  <data name="SPC000248" xml:space="preserve">
+    <value>Resultado de la reflexión</value>
+  </data>
+  <data name="SPC000249" xml:space="preserve">
+    <value>Satisface</value>
+  </data>
+  <data name="SPC000250" xml:space="preserve">
+    <value>Falla</value>
+  </data>
+  <data name="SPC000251" xml:space="preserve">
+    <value>or favor ingrese cantidad de producción o número de productos defectuosos.</value>
+  </data>
+  <data name="SPC000252" xml:space="preserve">
+    <value>Por favor, seleccione primero el producto.</value>
+  </data>
+  <data name="SPC000253" xml:space="preserve">
+    <value>Por favor, seleccione el elemento correctamente.</value>
+  </data>
+  <data name="SPC000254" xml:space="preserve">
+    <value>El número de defectos no puede ser mayor que el número de productos</value>
+  </data>
+  <data name="SPC000255" xml:space="preserve">
+    <value>Guardado</value>
+  </data>
+  <data name="SPC000256" xml:space="preserve">
+    <value>Introducio menos muestras</value>
+  </data>
+  <data name="SPC000257" xml:space="preserve">
+    <value>Error al guardar</value>
+  </data>
+  <data name="SPC000258" xml:space="preserve">
+    <value>No se pudo guardar</value>
+  </data>
+  <data name="SPC000259" xml:space="preserve">
+    <value>Hay un valor de medición incorrecto. Por favor, compruebe.</value>
+  </data>
+  <data name="SPC000260" xml:space="preserve">
+    <value>Guardar resultado</value>
+  </data>
+  <data name="SPC000261" xml:space="preserve">
+    <value>Por favor, seleccione elemento SPC.</value>
+  </data>
+  <data name="SPC000262" xml:space="preserve">
+    <value>El archivo se ha eliminado.</value>
+  </data>
+  <data name="SPC000263" xml:space="preserve">
+    <value>Planta</value>
+  </data>
+  <data name="SPC000264" xml:space="preserve">
+    <value>Nombre de planta</value>
+  </data>
+  <data name="SPC000265" xml:space="preserve">
+    <value>Tema código 1</value>
+  </data>
+  <data name="SPC000266" xml:space="preserve">
+    <value>Nombre código 1</value>
+  </data>
+  <data name="SPC000267" xml:space="preserve">
+    <value>Tema código 2</value>
+  </data>
+  <data name="SPC000268" xml:space="preserve">
+    <value>Nombre código 2</value>
+  </data>
+  <data name="SPC000269" xml:space="preserve">
+    <value>Tema código 3</value>
+  </data>
+  <data name="SPC000270" xml:space="preserve">
+    <value>Nombre de tema 3</value>
+  </data>
+  <data name="SPC000271" xml:space="preserve">
+    <value>Código del lugar de trabajo</value>
+  </data>
+  <data name="SPC000272" xml:space="preserve">
+    <value>Nombre del lugar de trabajo</value>
+  </data>
+  <data name="SPC000273" xml:space="preserve">
+    <value>Código de vehículo</value>
+  </data>
+  <data name="SPC000274" xml:space="preserve">
+    <value>Nombre del vehículo</value>
+  </data>
+  <data name="SPC000275" xml:space="preserve">
+    <value>Código de planta</value>
+  </data>
+  <data name="SPC000276" xml:space="preserve">
+    <value>Nombre de la planta (Coreano)</value>
+  </data>
+  <data name="SPC000277" xml:space="preserve">
+    <value>Nombre de la planta (Inglés)</value>
+  </data>
+  <data name="SPC000278" xml:space="preserve">
+    <value>Nombre del materia (Coreano)</value>
+  </data>
+  <data name="SPC000279" xml:space="preserve">
+    <value>Nombre del sujeto (Inglés)</value>
+  </data>
+  <data name="SPC000280" xml:space="preserve">
+    <value>Tema 1</value>
+  </data>
+  <data name="SPC000281" xml:space="preserve">
+    <value>Tema 2</value>
+  </data>
+  <data name="SPC000282" xml:space="preserve">
+    <value>Tema 3</value>
+  </data>
+  <data name="SPC000283" xml:space="preserve">
+    <value>Taller/instalación</value>
+  </data>
+  <data name="SPC000284" xml:space="preserve">
+    <value>Nombre del taller (Coreano)</value>
+  </data>
+  <data name="SPC000285" xml:space="preserve">
+    <value>Nombre del taller (Inglés)</value>
+  </data>
+  <data name="SPC000286" xml:space="preserve">
+    <value>Gestión de talleres</value>
+  </data>
+  <data name="SPC000287" xml:space="preserve">
+    <value>Gestión de instalaciones</value>
+  </data>
+  <data name="SPC000288" xml:space="preserve">
+    <value>Nombre del producto (Coreano)</value>
+  </data>
+  <data name="SPC000289" xml:space="preserve">
+    <value>Nombre del producto (Inglés)</value>
+  </data>
+  <data name="SPC000290" xml:space="preserve">
+    <value>Nombre del vehículo (Coreano)</value>
+  </data>
+  <data name="SPC000291" xml:space="preserve">
+    <value>Nombre del vehículo (Inglés)</value>
+  </data>
+  <data name="SPC000292" xml:space="preserve">
+    <value>Nombre del tipo de inspección (Coreano)</value>
+  </data>
+  <data name="SPC000293" xml:space="preserve">
+    <value>Nombre del tipo de inspección (Inglés)</value>
+  </data>
+  <data name="SPC000294" xml:space="preserve">
+    <value>Nombre del producto (Coreano)</value>
+  </data>
+  <data name="SPC000295" xml:space="preserve">
+    <value>Nombre del producto (Inglés)</value>
+  </data>
+  <data name="SPC000296" xml:space="preserve">
+    <value>Tabla de mapeo</value>
+  </data>
+  <data name="SPC000297" xml:space="preserve">
+    <value>Gestión de vehículos</value>
+  </data>
+  <data name="SPC000298" xml:space="preserve">
+    <value>Tipo de inspección</value>
+  </data>
+  <data name="SPC000299" xml:space="preserve">
+    <value>Información del proceso</value>
+  </data>
+  <data name="SPC000300" xml:space="preserve">
+    <value>Datos de SAP</value>
+  </data>
+  <data name="SPC000301" xml:space="preserve">
+    <value>ID (número de empleado)</value>
+  </data>
+  <data name="SPC000302" xml:space="preserve">
+    <value>Gestión de grupos</value>
+  </data>
+  <data name="SPC000303" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="SPC000304" xml:space="preserve">
+    <value>Número de teléfono celular</value>
+  </data>
+  <data name="SPC000305" xml:space="preserve">
+    <value>Dirección de correo electrónico</value>
+  </data>
+  <data name="SPC000306" xml:space="preserve">
+    <value>Departamento</value>
+  </data>
+  <data name="SPC000307" xml:space="preserve">
+    <value>Autoridad</value>
+  </data>
+  <data name="SPC000308" xml:space="preserve">
+    <value>Código de grupo</value>
+  </data>
+  <data name="SPC000309" xml:space="preserve">
+    <value>Nombre del grupo (Coreano)</value>
+  </data>
+  <data name="SPC000310" xml:space="preserve">
+    <value>Nombre del grupo (Inglés)</value>
+  </data>
+  <data name="SPC000311" xml:space="preserve">
+    <value>Nombre del grupo</value>
+  </data>
+  <data name="SPC000312" xml:space="preserve">
+    <value>Código individual</value>
+  </data>
+  <data name="SPC000313" xml:space="preserve">
+    <value>Nombre de código individual (Coreano)</value>
+  </data>
+  <data name="SPC000314" xml:space="preserve">
+    <value>Nombre de código individual (Inglés)</value>
+  </data>
+  <data name="SPC000315" xml:space="preserve">
+    <value>Gestión individual</value>
+  </data>
+  <data name="SPC000316" xml:space="preserve">
+    <value>Código de proceso</value>
+  </data>
+  <data name="SPC000317" xml:space="preserve">
+    <value>Código de tipo de inspección</value>
+  </data>
+  <data name="SPC000318" xml:space="preserve">
+    <value>Nombre del proceso</value>
+  </data>
+  <data name="SPC000319" xml:space="preserve">
+    <value>Código de artículos de inspección</value>
+  </data>
+  <data name="SPC000320" xml:space="preserve">
+    <value>Nombre de los artículos de inspección (Coreano)</value>
+  </data>
+  <data name="SPC000321" xml:space="preserve">
+    <value>Nombre de los artículos de inspección (Inglés)</value>
+  </data>
+  <data name="SPC000322" xml:space="preserve">
+    <value>Tamaño del lote</value>
+  </data>
+  <data name="SPC000323" xml:space="preserve">
+    <value>Tamaño de muestra</value>
+  </data>
+  <data name="SPC000324" xml:space="preserve">
+    <value>Estándar del centro</value>
+  </data>
+  <data name="SPC000325" xml:space="preserve">
+    <value>Límite superior estándar</value>
+  </data>
+  <data name="SPC000326" xml:space="preserve">
+    <value>Límite inferior estándar</value>
+  </data>
+  <data name="SPC000327" xml:space="preserve">
+    <value>Infomación estándar</value>
+  </data>
+  <data name="SPC000328" xml:space="preserve">
+    <value>Límite (superior)</value>
+  </data>
+  <data name="SPC000329" xml:space="preserve">
+    <value>Límite (inferior)</value>
+  </data>
+  <data name="SPC000330" xml:space="preserve">
+    <value>Automático o no</value>
+  </data>
+  <data name="SPC000331" xml:space="preserve">
+    <value>Atributo de elemento administrado</value>
+  </data>
+  <data name="SPC000332" xml:space="preserve">
+    <value>Gestion de caracteristicas</value>
+  </data>
+  <data name="SPC000333" xml:space="preserve">
+    <value>Grafico de gestión para cuando este aplique</value>
+  </data>
+  <data name="SPC000334" xml:space="preserve">
+    <value>xbar CL(Limite central)</value>
+  </data>
+  <data name="SPC000335" xml:space="preserve">
+    <value>xbar UCL(Limite - Máximo)</value>
+  </data>
+  <data name="SPC000336" xml:space="preserve">
+    <value>xbar LCL(Limite Mínimo)</value>
+  </data>
+  <data name="SPC000337" xml:space="preserve">
+    <value>R CL(Limite Central)</value>
+  </data>
+  <data name="SPC000338" xml:space="preserve">
+    <value>R UCL(Limite Máximo)</value>
+  </data>
+  <data name="SPC000339" xml:space="preserve">
+    <value>R LCL(Limite Mínimo)</value>
+  </data>
+  <data name="SPC000340" xml:space="preserve">
+    <value>Manejo de corrección automática</value>
+  </data>
+  <data name="SPC000341" xml:space="preserve">
+    <value>Lista de acceso</value>
+  </data>
+  <data name="SPC000342" xml:space="preserve">
+    <value>Fecha de acceso</value>
+  </data>
+  <data name="SPC000343" xml:space="preserve">
+    <value>Fecha de terminación</value>
+  </data>
+  <data name="SPC000344" xml:space="preserve">
+    <value>Numero de usuario</value>
+  </data>
+  <data name="SPC000345" xml:space="preserve">
+    <value>Nombre de Usuario</value>
+  </data>
+  <data name="SPC000346" xml:space="preserve">
+    <value>Código de negocio</value>
+  </data>
+  <data name="SPC000347" xml:space="preserve">
+    <value>Días laborales</value>
+  </data>
+  <data name="SPC000348" xml:space="preserve">
+    <value>Numero de empleado</value>
+  </data>
+  <data name="SPC000349" xml:space="preserve">
+    <value>Por favor seleccionar la información de la compañía</value>
+  </data>
+  <data name="SPC000350" xml:space="preserve">
+    <value>Por favor escriba su ID</value>
+  </data>
+  <data name="SPC000351" xml:space="preserve">
+    <value>Por favor escriba si contraseña</value>
+  </data>
+  <data name="SPC000352" xml:space="preserve">
+    <value>No existe ID</value>
+  </data>
+  <data name="SPC000353" xml:space="preserve">
+    <value>Por favor contacte a su administrados</value>
+  </data>
+  <data name="SPC000354" xml:space="preserve">
+    <value>Contraseña no coincide</value>
+  </data>
+  <data name="SPC000355" xml:space="preserve">
+    <value>La contraseña escrita no coincide</value>
+  </data>
+  <data name="SPC000356" xml:space="preserve">
+    <value>Ingles + numero + Símbolos especiales (No importa el orden)</value>
+  </data>
+  <data name="SPC000357" xml:space="preserve">
+    <value>Por favor escriba su contraseña</value>
+  </data>
+  <data name="SPC000358" xml:space="preserve">
+    <value>Salvado</value>
+  </data>
+  <data name="SPC000359" xml:space="preserve">
+    <value>Falla en salvado</value>
+  </data>
+  <data name="SPC000360" xml:space="preserve">
+    <value>Pantalla</value>
+  </data>
+  <data name="SPC000361" xml:space="preserve">
+    <value>Columna1</value>
+  </data>
+  <data name="SPC000362" xml:space="preserve">
+    <value>Preparar</value>
+  </data>
+  <data name="SPC000363" xml:space="preserve">
+    <value>Columna2</value>
+  </data>
+  <data name="SPC000364" xml:space="preserve">
+    <value>Columna3</value>
+  </data>
+  <data name="SPC000365" xml:space="preserve">
+    <value>Cuadricula</value>
+  </data>
+  <data name="SPC000366" xml:space="preserve">
+    <value>Ultima 1 semana</value>
+  </data>
+  <data name="SPC000367" xml:space="preserve">
+    <value>Ultimas 2 semanas</value>
+  </data>
+  <data name="SPC000368" xml:space="preserve">
+    <value>Ultimas 3 semanas</value>
+  </data>
+  <data name="SPC000369" xml:space="preserve">
+    <value>Ultimas 4 semanas</value>
+  </data>
+  <data name="SPC000370" xml:space="preserve">
+    <value>Periodo de recolección de datos</value>
+  </data>
+  <data name="SPC000371" xml:space="preserve">
+    <value>Página actual</value>
+  </data>
+  <data name="SPC000372" xml:space="preserve">
+    <value>Cerrar pantalla</value>
+  </data>
+  <data name="SPC000373" xml:space="preserve">
+    <value>Configuración de Artículos</value>
+  </data>
+  <data name="SPC000374" xml:space="preserve">
+    <value>Alto</value>
+  </data>
+  <data name="SPC000375" xml:space="preserve">
+    <value>Monitoreo en campo</value>
+  </data>
+  <data name="SPC000376" xml:space="preserve">
+    <value>Puntuación anormal</value>
+  </data>
+  <data name="SPC000377" xml:space="preserve">
+    <value>Articulo actual</value>
+  </data>
+  <data name="SPC000378" xml:space="preserve">
+    <value>LS Automotive</value>
+  </data>
+  <data name="SPC000379" xml:space="preserve">
+    <value>Daesung Electric</value>
+  </data>
+  <data name="SPC000380" xml:space="preserve">
+    <value>Producción en masa</value>
+  </data>
+  <data name="SPC000381" xml:space="preserve">
+    <value>DB Operando</value>
+  </data>
+  <data name="SPC000382" xml:space="preserve">
+    <value>1 mes</value>
+  </data>
+  <data name="SPC000383" xml:space="preserve">
+    <value>3 Meses</value>
+  </data>
+  <data name="SPC000384" xml:space="preserve">
+    <value>6 Meses</value>
+  </data>
+  <data name="SPC000385" xml:space="preserve">
+    <value>1 Año</value>
+  </data>
+  <data name="SPC000386" xml:space="preserve">
+    <value>2 Años</value>
+  </data>
+  <data name="SPC000387" xml:space="preserve">
+    <value>3 Años</value>
+  </data>
+  <data name="SPC000388" xml:space="preserve">
+    <value>Grafico de control total</value>
+  </data>
+  <data name="SPC000389" xml:space="preserve">
+    <value>Grafico de Gestión para la Gerencia</value>
+  </data>
+  <data name="SPC000390" xml:space="preserve">
+    <value>Interpretación de grafico de gestión</value>
+  </data>
+  <data name="SPC000391" xml:space="preserve">
+    <value>Propósito de la Administración</value>
+  </data>
+  <data name="SPC000392" xml:space="preserve">
+    <value>Años</value>
+  </data>
+  <data name="SPC000393" xml:space="preserve">
+    <value>Semana</value>
+  </data>
+  <data name="SPC000394" xml:space="preserve">
+    <value>Día</value>
+  </data>
+  <data name="SPC000395" xml:space="preserve">
+    <value>En la programación artículos, programe los artículos que va a monitorear</value>
+  </data>
+  <data name="SPC000396" xml:space="preserve">
+    <value>No artículos seleccionados</value>
+  </data>
+  <data name="SPC000397" xml:space="preserve">
+    <value>Archivo de ayuda no encontrado</value>
+  </data>
+  <data name="SPC000398" xml:space="preserve">
+    <value>Información</value>
+  </data>
+  <data name="SPC000399" xml:space="preserve">
+    <value>Desea marcar?</value>
+  </data>
+  <data name="SPC000400" xml:space="preserve">
+    <value>Esta seguro que desea eliminar la marca?</value>
+  </data>
+  <data name="SPC000401" xml:space="preserve">
+    <value>Esta seguro de salir?</value>
+  </data>
+  <data name="SPC000402" xml:space="preserve">
+    <value>Este no es un archivo de Excel</value>
+  </data>
+  <data name="SPC000403" xml:space="preserve">
+    <value>No hay columnas seleccionadas</value>
+  </data>
+  <data name="SPC000404" xml:space="preserve">
+    <value>Está seguro que desea eliminar las columnas seleccionadas?</value>
+  </data>
+  <data name="SPC000405" xml:space="preserve">
+    <value>Los datos registrados no pueden ser cancelados</value>
+  </data>
+  <data name="SPC000406" xml:space="preserve">
+    <value>Solo usted puede cancelar para las columnas agregadas</value>
+  </data>
+  <data name="SPC000407" xml:space="preserve">
+    <value>Por favor revisar y salvar</value>
+  </data>
+  <data name="SPC000408" xml:space="preserve">
+    <value>Algunas líneas están faltantes y requieren código</value>
+  </data>
+  <data name="SPC000409" xml:space="preserve">
+    <value>Código redundante</value>
+  </data>
+  <data name="SPC000410" xml:space="preserve">
+    <value>Código</value>
+  </data>
+  <data name="SPC000411" xml:space="preserve">
+    <value>Actualmente ya existe</value>
+  </data>
+  <data name="SPC000412" xml:space="preserve">
+    <value>Columna</value>
+  </data>
+  <data name="SPC000413" xml:space="preserve">
+    <value>No es una cadena de clave = valor.</value>
+  </data>
+  <data name="SPC000414" xml:space="preserve">
+    <value>Agregar Columna</value>
+  </data>
+  <data name="SPC000415" xml:space="preserve">
+    <value>Copiar</value>
+  </data>
+  <data name="SPC000416" xml:space="preserve">
+    <value>Pega</value>
+  </data>
+  <data name="SPC000417" xml:space="preserve">
+    <value>Análisis de Acción </value>
+  </data>
+  <data name="SPC000418" xml:space="preserve">
+    <value>Días Previos</value>
+  </data>
+  <data name="SPC000419" xml:space="preserve">
+    <value>Siguiente día</value>
+  </data>
+  <data name="SPC000420" xml:space="preserve">
+    <value>Años</value>
+  </data>
+  <data name="SPC000421" xml:space="preserve">
+    <value>Registro Incorrecto</value>
+  </data>
+  <data name="SPC000422" xml:space="preserve">
+    <value>Revisados</value>
+  </data>
+  <data name="SPC000423" xml:space="preserve">
+    <value>Resultado en proceso</value>
+  </data>
+  <data name="SPC000424" xml:space="preserve">
+    <value>Procedimiento anormal</value>
+  </data>
+  <data name="SPC000425" xml:space="preserve">
+    <value>Gráfica de Tendencia en proceso de capacidad</value>
+  </data>
+  <data name="SPC000426" xml:space="preserve">
+    <value>Búsqueda de todos los datos</value>
+  </data>
+  <data name="SPC000427" xml:space="preserve">
+    <value>Paso de Clasificación</value>
+  </data>
+  <data name="SPC000428" xml:space="preserve">
+    <value>Manual de ajuste para límites de control</value>
+  </data>
+  <data name="SPC000429" xml:space="preserve">
+    <value>Mostrar estadísticos adicionales</value>
+  </data>
+  <data name="SPC000430" xml:space="preserve">
+    <value>Propósito de Gráfico de Control</value>
+  </data>
+  <data name="SPC000431" xml:space="preserve">
+    <value>Número total de Datos</value>
+  </data>
+  <data name="SPC000432" xml:space="preserve">
+    <value>Resultado de Análisis</value>
+  </data>
+  <data name="SPC000433" xml:space="preserve">
+    <value>Facilidades</value>
+  </data>
+  <data name="SPC000434" xml:space="preserve">
+    <value>Análisis de Capacidad de Proceso</value>
+  </data>
+  <data name="SPC000435" xml:space="preserve">
+    <value>Ver artículos ocultos</value>
+  </data>
+  <data name="SPC000436" xml:space="preserve">
+    <value>Seleccionar todos los artículos activos</value>
+  </data>
+  <data name="SPC000437" xml:space="preserve">
+    <value>Criterio de Ppk</value>
+  </data>
+  <data name="SPC000438" xml:space="preserve">
+    <value>Entradas de Manual</value>
+  </data>
+  <data name="SPC000439" xml:space="preserve">
+    <value>Información</value>
+  </data>
+  <data name="SPC000440" xml:space="preserve">
+    <value>Producto inicial</value>
+  </data>
+  <data name="SPC000441" xml:space="preserve">
+    <value>Producto en proceso</value>
+  </data>
+  <data name="SPC000442" xml:space="preserve">
+    <value>Producto final</value>
+  </data>
+  <data name="SPC000443" xml:space="preserve">
+    <value>Semanalmente</value>
+  </data>
+  <data name="SPC000444" xml:space="preserve">
+    <value>Horario nocturno</value>
+  </data>
+  <data name="SPC000445" xml:space="preserve">
+    <value>División de día y noche</value>
+  </data>
+  <data name="SPC000446" xml:space="preserve">
+    <value>Inspector</value>
+  </data>
+  <data name="SPC000447" xml:space="preserve">
+    <value>Fecha de inspección</value>
+  </data>
+  <data name="SPC000448" xml:space="preserve">
+    <value>Número de lote</value>
+  </data>
+  <data name="SPC000449" xml:space="preserve">
+    <value>R Gráfico de Control</value>
+  </data>
+  <data name="SPC000450" xml:space="preserve">
+    <value>XBar Gráfico de Control</value>
+  </data>
+  <data name="SPC000451" xml:space="preserve">
+    <value>Unidad de Negocio / Corporación</value>
+  </data>
+  <data name="SPC000452" xml:space="preserve">
+    <value>Característica</value>
+  </data>
+  <data name="SPC000453" xml:space="preserve">
+    <value>Sub Total</value>
+  </data>
+  <data name="SPC000454" xml:space="preserve">
+    <value>Tipo de Carro</value>
+  </data>
+  <data name="SPC000455" xml:space="preserve">
+    <value>Días de estancia</value>
+  </data>
+  <data name="SPC000456" xml:space="preserve">
+    <value>D-6 Meses</value>
+  </data>
+  <data name="SPC000457" xml:space="preserve">
+    <value>D-5 Meses</value>
+  </data>
+  <data name="SPC000458" xml:space="preserve">
+    <value>D-4 Meses</value>
+  </data>
+  <data name="SPC000459" xml:space="preserve">
+    <value>D-3 Meses</value>
+  </data>
+  <data name="SPC000460" xml:space="preserve">
+    <value>D-2 Meses</value>
+  </data>
+  <data name="SPC000461" xml:space="preserve">
+    <value>D-1 Mes</value>
+  </data>
+  <data name="SPC000462" xml:space="preserve">
+    <value>D Mes</value>
+  </data>
+  <data name="SPC000463" xml:space="preserve">
+    <value>Tabla de datos por producto ( Número de Parte )</value>
+  </data>
+  <data name="SPC000464" xml:space="preserve">
+    <value>Artículo de Gestión</value>
+  </data>
+  <data name="SPC000465" xml:space="preserve">
+    <value>Propósito de Gestión</value>
+  </data>
+  <data name="SPC000466" xml:space="preserve">
+    <value>Detalles de capacidad de proceso</value>
+  </data>
+  <data name="SPC000467" xml:space="preserve">
+    <value>Estado de material</value>
+  </data>
+  <data name="SPC000468" xml:space="preserve">
+    <value>Análisis de Causa</value>
+  </data>
+  <data name="SPC000469" xml:space="preserve">
+    <value>Enero</value>
+  </data>
+  <data name="SPC000470" xml:space="preserve">
+    <value>Febrero</value>
+  </data>
+  <data name="SPC000471" xml:space="preserve">
+    <value>Marzo</value>
+  </data>
+  <data name="SPC000472" xml:space="preserve">
+    <value>Abril</value>
+  </data>
+  <data name="SPC000473" xml:space="preserve">
+    <value>Mayo</value>
+  </data>
+  <data name="SPC000474" xml:space="preserve">
+    <value>Junio</value>
+  </data>
+  <data name="SPC000475" xml:space="preserve">
+    <value>Julio</value>
+  </data>
+  <data name="SPC000476" xml:space="preserve">
+    <value>Agosto</value>
+  </data>
+  <data name="SPC000477" xml:space="preserve">
+    <value>Septiembre</value>
+  </data>
+  <data name="SPC000478" xml:space="preserve">
+    <value>Octubre</value>
+  </data>
+  <data name="SPC000479" xml:space="preserve">
+    <value>Noviembre</value>
+  </data>
+  <data name="SPC000480" xml:space="preserve">
+    <value>Diciembre</value>
+  </data>
+  <data name="SPC000481" xml:space="preserve">
+    <value>División HMI</value>
+  </data>
+  <data name="SPC000482" xml:space="preserve">
+    <value>Estatus de trabajo</value>
+  </data>
+  <data name="SPC000483" xml:space="preserve">
+    <value>Punto de ocurrencia de causa anormal de producto</value>
+  </data>
+  <data name="SPC000484" xml:space="preserve">
+    <value>División de Componentes Electrónicos</value>
+  </data>
+  <data name="SPC000485" xml:space="preserve">
+    <value>Causa de ocurrencia anormal por numero de articulo</value>
+  </data>
+  <data name="SPC000486" xml:space="preserve">
+    <value>División de Componentes Electrónicos Equipo de Producción</value>
+  </data>
+  <data name="SPC000487" xml:space="preserve">
+    <value>Departamento de Ingeniería de Producción</value>
+  </data>
+  <data name="SPC000488" xml:space="preserve">
+    <value>OOS Numero de ocurrencias</value>
+  </data>
+  <data name="SPC000489" xml:space="preserve">
+    <value>Defecto de proceso</value>
+  </data>
+  <data name="SPC000490" xml:space="preserve">
+    <value>Rangos</value>
+  </data>
+  <data name="SPC000491" xml:space="preserve">
+    <value>Detalle de registro </value>
+  </data>
+  <data name="SPC000492" xml:space="preserve">
+    <value>Porcentaje no inspeccionado</value>
+  </data>
+  <data name="SPC000493" xml:space="preserve">
+    <value>Por unidad de negocio</value>
+  </data>
+  <data name="SPC000494" xml:space="preserve">
+    <value>Componentes electrónicos</value>
+  </data>
+  <data name="SPC000495" xml:space="preserve">
+    <value>Interruptor</value>
+  </data>
+  <data name="SPC000496" xml:space="preserve">
+    <value>Corporación transnacional</value>
+  </data>
+  <data name="SPC000497" xml:space="preserve">
+    <value>Propósito</value>
+  </data>
+  <data name="SPC000498" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="SPC000499" xml:space="preserve">
+    <value>Por unidad de negocio / Artículo / Gráfico de control de producto</value>
+  </data>
+  <data name="SPC000500" xml:space="preserve">
+    <value>Selección de unidad de negocio</value>
+  </data>
+  <data name="SPC000501" xml:space="preserve">
+    <value>Desempeño mes anterior</value>
+  </data>
+  <data name="SPC000502" xml:space="preserve">
+    <value>15 años acumulado</value>
+  </data>
+  <data name="SPC000503" xml:space="preserve">
+    <value>Desempeño mensual</value>
+  </data>
+  <data name="SPC000504" xml:space="preserve">
+    <value>Causa Ocurrencia por tendencia de defectos por producto</value>
+  </data>
+  <data name="SPC000505" xml:space="preserve">
+    <value>Causa Ocurrencia por tendencia de defectos por numero de parte</value>
+  </data>
+  <data name="SPC000506" xml:space="preserve">
+    <value>Cantidad inicial</value>
+  </data>
+  <data name="SPC000507" xml:space="preserve">
+    <value>Más de 3 meses de estancamiento</value>
+  </data>
+  <data name="SPC000508" xml:space="preserve">
+    <value>Promedio de días</value>
+  </data>
+  <data name="SPC000509" xml:space="preserve">
+    <value>Cantidad de artículos sin utilizar</value>
+  </data>
+  <data name="SPC000510" xml:space="preserve">
+    <value>Número de artículos</value>
+  </data>
+  <data name="SPC000511" xml:space="preserve">
+    <value>Estándar 1</value>
+  </data>
+  <data name="SPC000512" xml:space="preserve">
+    <value>Estándar 2</value>
+  </data>
+  <data name="SPC000513" xml:space="preserve">
+    <value>Estándar 3</value>
+  </data>
+  <data name="SPC000514" xml:space="preserve">
+    <value>Estándar 4</value>
+  </data>
+  <data name="SPC000515" xml:space="preserve">
+    <value>Estándar 5</value>
+  </data>
+  <data name="SPC000516" xml:space="preserve">
+    <value>Código de unidad de negocio</value>
+  </data>
+  <data name="SPC000517" xml:space="preserve">
+    <value>Desempeño por unidad de negocio</value>
+  </data>
+  <data name="SPC000518" xml:space="preserve">
+    <value>Nivel de PPI por producto</value>
+  </data>
+  <data name="SPC000519" xml:space="preserve">
+    <value>A Grado</value>
+  </data>
+  <data name="SPC000520" xml:space="preserve">
+    <value>B Grado</value>
+  </data>
+  <data name="SPC000521" xml:space="preserve">
+    <value>C Grado</value>
+  </data>
+  <data name="SPC000522" xml:space="preserve">
+    <value>D Grado</value>
+  </data>
+  <data name="SPC000523" xml:space="preserve">
+    <value>E Grado</value>
+  </data>
+  <data name="SPC000524" xml:space="preserve">
+    <value>Registro Administrador de SPC</value>
+  </data>
+  <data name="SPC000525" xml:space="preserve">
+    <value>Limite superior</value>
+  </data>
+  <data name="SPC000526" xml:space="preserve">
+    <value>Limite inferior</value>
+  </data>
+  <data name="SPC000527" xml:space="preserve">
+    <value>Agregar celda</value>
+  </data>
+  <data name="SPC000528" xml:space="preserve">
+    <value>Mapeo de Datos en Administrado de SPC</value>
+  </data>
+  <data name="SPC000529" xml:space="preserve">
+    <value>SPC Nombre de articulo</value>
+  </data>
+  <data name="SPC000530" xml:space="preserve">
+    <value>Nuevo numero de articulo</value>
+  </data>
+  <data name="SPC000531" xml:space="preserve">
+    <value>Número existente de artículo</value>
+  </data>
+  <data name="SPC000532" xml:space="preserve">
+    <value>Inspección de código de articulo</value>
+  </data>
+  <data name="SPC000533" xml:space="preserve">
+    <value>Aplicabilidad para Administración</value>
+  </data>
+  <data name="SPC000534" xml:space="preserve">
+    <value>Estatus de Producción</value>
+  </data>
+  <data name="SPC000535" xml:space="preserve">
+    <value>DB Preparación para Conexión</value>
+  </data>
+  <data name="SPC000536" xml:space="preserve">
+    <value>Código de departamento</value>
+  </data>
+  <data name="SPC000537" xml:space="preserve">
+    <value>Toma de pantalla</value>
+  </data>
+  <data name="SPC000538" xml:space="preserve">
+    <value>Estatus de análisis</value>
+  </data>
+  <data name="SPC000539" xml:space="preserve">
+    <value>Análisis de correlación</value>
+  </data>
+  <data name="SPC000540" xml:space="preserve">
+    <value>Acción Correctiva</value>
+  </data>
+  <data name="SPC000541" xml:space="preserve">
+    <value>AC Estado</value>
+  </data>
+  <data name="SPC000542" xml:space="preserve">
+    <value>Artículo de inspección manual</value>
+  </data>
+  <data name="SPC000543" xml:space="preserve">
+    <value>Estado de Entrada</value>
+  </data>
+  <data name="SPC000544" xml:space="preserve">
+    <value>Entrada de dato</value>
+  </data>
+  <data name="SPC000545" xml:space="preserve">
+    <value>Establecimiento de análisis para aplicación de gráfico de control</value>
+  </data>
+  <data name="SPC000546" xml:space="preserve">
+    <value>Estatus de procesamiento</value>
+  </data>
+  <data name="SPC000547" xml:space="preserve">
+    <value>OCAP (Acción Correctiva)</value>
+  </data>
+  <data name="SPC000548" xml:space="preserve">
+    <value>SPC Monitoreo</value>
+  </data>
+  <data name="SPC000549" xml:space="preserve">
+    <value>Opcional</value>
+  </data>
+  <data name="SPC000550" xml:space="preserve">
+    <value>Selección de Artículo</value>
+  </data>
+  <data name="SPC000551" xml:space="preserve">
+    <value>Remover Selección</value>
+  </data>
+  <data name="SPC000552" xml:space="preserve">
+    <value>Grabar y Salvar</value>
+  </data>
+  <data name="SPC000553" xml:space="preserve">
+    <value>Causas Asignables</value>
+  </data>
+  <data name="SPC000554" xml:space="preserve">
+    <value>Mes anterior</value>
+  </data>
+  <data name="SPC000555" xml:space="preserve">
+    <value>No hay contenido introducido</value>
+  </data>
+  <data name="SPC000556" xml:space="preserve">
+    <value>darse cuenta</value>
+  </data>
+  <data name="SPC000557" xml:space="preserve">
+    <value>Número de anormal</value>
+  </data>
+  <data name="SPC000558" xml:space="preserve">
+    <value>Muy bien</value>
+  </data>
+  <data name="SPC000559" xml:space="preserve">
+    <value>Bueno</value>
+  </data>
+  <data name="SPC000560" xml:space="preserve">
+    <value>Generalmente</value>
+  </data>
+  <data name="SPC000561" xml:space="preserve">
+    <value>Ausencia</value>
+  </data>
+  <data name="SPC000562" xml:space="preserve">
+    <value>Muy bajo</value>
+  </data>
+  <data name="SPC000563" xml:space="preserve">
+    <value>Distribución</value>
+  </data>
+  <data name="SPC000564" xml:space="preserve">
+    <value>La entrada del resultado de confirmación no se ha introducido.</value>
+  </data>
+  <data name="SPC000565" xml:space="preserve">
+    <value>Después de ingresar el resultado de la confirmación, por favor guárdelo.</value>
+  </data>
+  <data name="SPC000566" xml:space="preserve">
+    <value>Acción Resultado La entrada no fue ingresada.</value>
+  </data>
+  <data name="SPC000567" xml:space="preserve">
+    <value>Acción Por favor ingrese el elemento y guarde.</value>
+  </data>
+  <data name="SPC000568" xml:space="preserve">
+    <value>fecha</value>
+  </data>
+  <data name="SPC000569" xml:space="preserve">
+    <value>Tema código</value>
+  </data>
+  <data name="SPC000570" xml:space="preserve">
+    <value>Diario</value>
+  </data>
+  <data name="SPC000571" xml:space="preserve">
+    <value>Mensual</value>
+  </data>
+  <data name="SPC000572" xml:space="preserve">
+    <value>Artículo</value>
+  </data>
+  <data name="SPC000573" xml:space="preserve">
+    <value>Tendencia</value>
+  </data>
+  <data name="SPC000574" xml:space="preserve">
+    <value>Gráfico</value>
+  </data>
+  <data name="SPC000575" xml:space="preserve">
+    <value>Separación</value>
+  </data>
+  <data name="SPC000576" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="SPC000577" xml:space="preserve">
+    <value>Por favor, use el botón de búsqueda superior primero</value>
+  </data>
+  <data name="SPC000578" xml:space="preserve">
+    <value>Una o más especificaciones no están definidas.</value>
+  </data>
+  <data name="SPC000579" xml:space="preserve">
+    <value>no identificado</value>
+  </data>
+  <data name="SPC000580" xml:space="preserve">
+    <value>Tendencia de ocurrencia anormal</value>
+  </data>
+  <data name="SPC000581" xml:space="preserve">
+    <value>Estándar de aplicación de la carta de control de gestión</value>
+  </data>
+  <data name="SPC000582" xml:space="preserve">
+    <value>Nombre de planta</value>
+  </data>
+  <data name="SPC000583" xml:space="preserve">
+    <value>de aplicación diferencial de desviación estándar</value>
+  </data>
+  <data name="SPC000584" xml:space="preserve">
+    <value>Establecer criterios de solo gestión</value>
+  </data>
+  <data name="SPC000585" xml:space="preserve">
+    <value>Código del número de artículo</value>
+  </data>
+  <data name="SPC000586" xml:space="preserve">
+    <value>Detalles del problema</value>
+  </data>
+  <data name="SPC000587" xml:space="preserve">
+    <value>registrante</value>
+  </data>
+  <data name="SPC000588" xml:space="preserve">
+    <value>Día de emisión</value>
+  </data>
+  <data name="SPC000589" xml:space="preserve">
+    <value>Procesando contenidos</value>
+  </data>
+  <data name="SPC000590" xml:space="preserve">
+    <value>Personal de procesamiento</value>
+  </data>
+  <data name="SPC000591" xml:space="preserve">
+    <value>Fecha de procesamiento</value>
+  </data>
+  <data name="SPC000592" xml:space="preserve">
+    <value>Terminado</value>
+  </data>
+  <data name="SPC000593" xml:space="preserve">
+    <value>Cuestiones totales</value>
+  </data>
+  <data name="SPC000594" xml:space="preserve">
+    <value>Problema de finalización</value>
+  </data>
+  <data name="SPC000595" xml:space="preserve">
+    <value>Problema de espera</value>
+  </data>
+  <data name="SPC000596" xml:space="preserve">
+    <value>Comienzo</value>
+  </data>
+  <data name="SPC000597" xml:space="preserve">
+    <value>Cerrar</value>
+  </data>
+  <data name="SPC000598" xml:space="preserve">
+    <value>Fuera de control</value>
+  </data>
+  <data name="SPC000599" xml:space="preserve">
+    <value>No hay datos disponibles para ese período de tiempo.</value>
+  </data>
+  <data name="SPC000600" xml:space="preserve">
+    <value>Sesgo izquierdo</value>
+  </data>
+  <data name="SPC000601" xml:space="preserve">
+    <value>Sesgo correcto</value>
+  </data>
+  <data name="SPC000602" xml:space="preserve">
+    <value>Punto de escapada</value>
+  </data>
+  <data name="SPC000603" xml:space="preserve">
+    <value>Proceso</value>
+  </data>
+  <data name="SPC000604" xml:space="preserve">
+    <value>Registro de contramedidas</value>
+  </data>
+  <data name="SPC000605" xml:space="preserve">
+    <value>El archivo ha sido guardado.</value>
+  </data>
+  <data name="SPC000606" xml:space="preserve">
+    <value>No se encontraron archivos.</value>
+  </data>
+  <data name="SPC000607" xml:space="preserve">
+    <value>El archivo está abierto.</value>
+  </data>
+  <data name="SPC000608" xml:space="preserve">
+    <value>Por favor, cierre el archivo existente.</value>
+  </data>
+  <data name="SPC000609" xml:space="preserve">
+    <value>Promedio anual</value>
+  </data>
+  <data name="SPC000610" xml:space="preserve">
+    <value>Cambiando informacion</value>
+  </data>
+  <data name="SPC000611" xml:space="preserve">
+    <value>Ahorre éxito</value>
+  </data>
+  <data name="SPC000612" xml:space="preserve">
+    <value>Guardar resultados</value>
+  </data>
+  <data name="SPC000613" xml:space="preserve">
+    <value>Periodo de busqueda</value>
+  </data>
+  <data name="SPC000614" xml:space="preserve">
+    <value>Seleccionar todos los productos</value>
+  </data>
+  <data name="SPC000615" xml:space="preserve">
+    <value>Registrado</value>
+  </data>
+  <data name="SPC000616" xml:space="preserve">
+    <value>No hay ningún elemento seleccionado o no hay datos en el rango de tiempo del elemento.</value>
+  </data>
+  <data name="SPC000617" xml:space="preserve">
+    <value>Selección</value>
+  </data>
+  <data name="SPC000618" xml:space="preserve">
+    <value>Registro de artículo SPC por número de producto</value>
+  </data>
+  <data name="SPC000619" xml:space="preserve">
+    <value>Seleccionar todo</value>
+  </data>
+  <data name="SPC000620" xml:space="preserve">
+    <value>Artículo no utilizado.</value>
+  </data>
+  <data name="SPC000621" xml:space="preserve">
+    <value>Seleccionar entradas completas</value>
+  </data>
+  <data name="SPC000622" xml:space="preserve">
+    <value>Datos detallados</value>
+  </data>
+  <data name="SPC000623" xml:space="preserve">
+    <value>La condición de búsqueda no es válida.</value>
+  </data>
+  <data name="SPC000624" xml:space="preserve">
+    <value>Nombre de los artículos de inspección</value>
+  </data>
+  <data name="SPC000625" xml:space="preserve">
+    <value>El SPEC del artículo no está definido.</value>
+  </data>
+  <data name="SPC000626" xml:space="preserve">
+    <value>Código de proceso2</value>
+  </data>
+  <data name="SPC000627" xml:space="preserve">
+    <value>Introduzca el nuevo Código de proceso en el Código de proceso2</value>
+  </data>
+  <data name="SPC000628" xml:space="preserve">
+    <value>Menos que</value>
+  </data>
+  <data name="SPC000629" xml:space="preserve">
+    <value>Mas que</value>
+  </data>
+  <data name="SPC000630" xml:space="preserve">
+    <value>¿Quieres guardarlo?</value>
+  </data>
+  <data name="SPC000631" xml:space="preserve">
+    <value>Artículos de inspección por producto.</value>
+  </data>
+</root>

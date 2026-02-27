@@ -1,0 +1,2019 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="000112" xml:space="preserve">
+    <value>TEST</value>
+  </data>
+  <data name="000113" xml:space="preserve">
+    <value>TEST1</value>
+  </data>
+  <data name="SPC000001" xml:space="preserve">
+    <value>회사</value>
+  </data>
+  <data name="SPC000002" xml:space="preserve">
+    <value>사용자 ID</value>
+  </data>
+  <data name="SPC000003" xml:space="preserve">
+    <value>비밀번호</value>
+  </data>
+  <data name="SPC000004" xml:space="preserve">
+    <value>언어선택</value>
+  </data>
+  <data name="SPC000005" xml:space="preserve">
+    <value>로그인</value>
+  </data>
+  <data name="SPC000006" xml:space="preserve">
+    <value>경기도 안산시 단원구 산단로 31 (원시동, 8-27블럭)</value>
+  </data>
+  <data name="SPC000007" xml:space="preserve">
+    <value>아이디저장</value>
+  </data>
+  <data name="SPC000008" xml:space="preserve">
+    <value>메뉴접기</value>
+  </data>
+  <data name="SPC000009" xml:space="preserve">
+    <value>관리도조회</value>
+  </data>
+  <data name="SPC000010" xml:space="preserve">
+    <value>계량형관리도</value>
+  </data>
+  <data name="SPC000011" xml:space="preserve">
+    <value>계수형관리도</value>
+  </data>
+  <data name="SPC000012" xml:space="preserve">
+    <value>관리도일괄조회</value>
+  </data>
+  <data name="SPC000013" xml:space="preserve">
+    <value>Data 관리</value>
+  </data>
+  <data name="SPC000014" xml:space="preserve">
+    <value>수동Data입력</value>
+  </data>
+  <data name="SPC000015" xml:space="preserve">
+    <value>이상원인 시정조치</value>
+  </data>
+  <data name="SPC000016" xml:space="preserve">
+    <value>이상조치현황</value>
+  </data>
+  <data name="SPC000017" xml:space="preserve">
+    <value>공정능력현황</value>
+  </data>
+  <data name="SPC000018" xml:space="preserve">
+    <value>이상발생현황</value>
+  </data>
+  <data name="SPC000019" xml:space="preserve">
+    <value>기준정보관리</value>
+  </data>
+  <data name="SPC000020" xml:space="preserve">
+    <value>기준정보코드등록</value>
+  </data>
+  <data name="SPC000021" xml:space="preserve">
+    <value>사용자관리</value>
+  </data>
+  <data name="SPC000022" xml:space="preserve">
+    <value>SPC항목등록</value>
+  </data>
+  <data name="SPC000023" xml:space="preserve">
+    <value>SPC데이터매핑</value>
+  </data>
+  <data name="SPC000024" xml:space="preserve">
+    <value>환경설정</value>
+  </data>
+  <data name="SPC000025" xml:space="preserve">
+    <value>이상원인설정</value>
+  </data>
+  <data name="SPC000026" xml:space="preserve">
+    <value>즐겨찾기</value>
+  </data>
+  <data name="SPC000027" xml:space="preserve">
+    <value>년 공정능력 등급현황</value>
+  </data>
+  <data name="SPC000028" xml:space="preserve">
+    <value>공정능력 추이도</value>
+  </data>
+  <data name="SPC000029" xml:space="preserve">
+    <value>누적(이상조치)</value>
+  </data>
+  <data name="SPC000030" xml:space="preserve">
+    <value>이상발생조치율 추이도</value>
+  </data>
+  <data name="SPC000031" xml:space="preserve">
+    <value>현장monitor</value>
+  </data>
+  <data name="SPC000032" xml:space="preserve">
+    <value>도움말</value>
+  </data>
+  <data name="SPC000033" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="SPC000034" xml:space="preserve">
+    <value>등록</value>
+  </data>
+  <data name="SPC000035" xml:space="preserve">
+    <value>엑셀업로드</value>
+  </data>
+  <data name="SPC000036" xml:space="preserve">
+    <value>엑셀다운로드</value>
+  </data>
+  <data name="SPC000037" xml:space="preserve">
+    <value>조회</value>
+  </data>
+  <data name="SPC000038" xml:space="preserve">
+    <value>종료</value>
+  </data>
+  <data name="SPC000039" xml:space="preserve">
+    <value>SPC 관리지표</value>
+  </data>
+  <data name="SPC000040" xml:space="preserve">
+    <value>공정능력추이현황</value>
+  </data>
+  <data name="SPC000041" xml:space="preserve">
+    <value>관리도적용현황</value>
+  </data>
+  <data name="SPC000042" xml:space="preserve">
+    <value>해석용관리도정체현황</value>
+  </data>
+  <data name="SPC000043" xml:space="preserve">
+    <value>이상발생알람</value>
+  </data>
+  <data name="SPC000044" xml:space="preserve">
+    <value>발생건수</value>
+  </data>
+  <data name="SPC000045" xml:space="preserve">
+    <value>조치율</value>
+  </data>
+  <data name="SPC000046" xml:space="preserve">
+    <value>평균</value>
+  </data>
+  <data name="SPC000047" xml:space="preserve">
+    <value>전체계</value>
+  </data>
+  <data name="SPC000048" xml:space="preserve">
+    <value>누적(이상조치)</value>
+  </data>
+  <data name="SPC000049" xml:space="preserve">
+    <value>일자</value>
+  </data>
+  <data name="SPC000050" xml:space="preserve">
+    <value>관리용</value>
+  </data>
+  <data name="SPC000051" xml:space="preserve">
+    <value>공정</value>
+  </data>
+  <data name="SPC000052" xml:space="preserve">
+    <value>품명</value>
+  </data>
+  <data name="SPC000053" xml:space="preserve">
+    <value>건</value>
+  </data>
+  <data name="SPC000054" xml:space="preserve">
+    <value>SPC관리항목</value>
+  </data>
+  <data name="SPC000055" xml:space="preserve">
+    <value>샘플링 데이타</value>
+  </data>
+  <data name="SPC000056" xml:space="preserve">
+    <value>샘플수</value>
+  </data>
+  <data name="SPC000057" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="SPC000058" xml:space="preserve">
+    <value>확인</value>
+  </data>
+  <data name="SPC000059" xml:space="preserve">
+    <value>검색</value>
+  </data>
+  <data name="SPC000060" xml:space="preserve">
+    <value>공정명</value>
+  </data>
+  <data name="SPC000061" xml:space="preserve">
+    <value>SPC항목</value>
+  </data>
+  <data name="SPC000062" xml:space="preserve">
+    <value>작업장</value>
+  </data>
+  <data name="SPC000063" xml:space="preserve">
+    <value>관리도종류</value>
+  </data>
+  <data name="SPC000064" xml:space="preserve">
+    <value>이상원인</value>
+  </data>
+  <data name="SPC000065" xml:space="preserve">
+    <value>Rule 보기</value>
+  </data>
+  <data name="SPC000066" xml:space="preserve">
+    <value>ZONE 관리도</value>
+  </data>
+  <data name="SPC000067" xml:space="preserve">
+    <value>SPEC 표시</value>
+  </data>
+  <data name="SPC000068" xml:space="preserve">
+    <value>Ppk등급</value>
+  </data>
+  <data name="SPC000069" xml:space="preserve">
+    <value>등급</value>
+  </data>
+  <data name="SPC000070" xml:space="preserve">
+    <value>해석용</value>
+  </data>
+  <data name="SPC000071" xml:space="preserve">
+    <value>관리도</value>
+  </data>
+  <data name="SPC000072" xml:space="preserve">
+    <value>기초통계</value>
+  </data>
+  <data name="SPC000073" xml:space="preserve">
+    <value>관리도 개별 조회</value>
+  </data>
+  <data name="SPC000074" xml:space="preserve">
+    <value>사업부</value>
+  </data>
+  <data name="SPC000075" xml:space="preserve">
+    <value>설비명</value>
+  </data>
+  <data name="SPC000076" xml:space="preserve">
+    <value>측정값</value>
+  </data>
+  <data name="SPC000077" xml:space="preserve">
+    <value>규격하한</value>
+  </data>
+  <data name="SPC000078" xml:space="preserve">
+    <value>규격상한</value>
+  </data>
+  <data name="SPC000079" xml:space="preserve">
+    <value>규격 (Spec.)</value>
+  </data>
+  <data name="SPC000080" xml:space="preserve">
+    <value>관리한계선</value>
+  </data>
+  <data name="SPC000081" xml:space="preserve">
+    <value>구분</value>
+  </data>
+  <data name="SPC000082" xml:space="preserve">
+    <value>값</value>
+  </data>
+  <data name="SPC000083" xml:space="preserve">
+    <value>시료수</value>
+  </data>
+  <data name="SPC000084" xml:space="preserve">
+    <value>표준편차</value>
+  </data>
+  <data name="SPC000085" xml:space="preserve">
+    <value>분산</value>
+  </data>
+  <data name="SPC000086" xml:space="preserve">
+    <value>판정결과</value>
+  </data>
+  <data name="SPC000087" xml:space="preserve">
+    <value>정규분포에 따르지 않음</value>
+  </data>
+  <data name="SPC000088" xml:space="preserve">
+    <value>정규분포에 따름</value>
+  </data>
+  <data name="SPC000089" xml:space="preserve">
+    <value>단기공정(Short-Term.)</value>
+  </data>
+  <data name="SPC000090" xml:space="preserve">
+    <value>장기공정(Long-Term.)</value>
+  </data>
+  <data name="SPC000091" xml:space="preserve">
+    <value>군내표준편차</value>
+  </data>
+  <data name="SPC000092" xml:space="preserve">
+    <value>제곱합</value>
+  </data>
+  <data name="SPC000093" xml:space="preserve">
+    <value>전체표준편차</value>
+  </data>
+  <data name="SPC000094" xml:space="preserve">
+    <value>AD통계량</value>
+  </data>
+  <data name="SPC000095" xml:space="preserve">
+    <value>추정불량율(상한,ppm)</value>
+  </data>
+  <data name="SPC000096" xml:space="preserve">
+    <value>추정불량율(하한,ppm)</value>
+  </data>
+  <data name="SPC000097" xml:space="preserve">
+    <value>추정불량율(전체,ppm)</value>
+  </data>
+  <data name="SPC000098" xml:space="preserve">
+    <value>관리항목 옵션</value>
+  </data>
+  <data name="SPC000099" xml:space="preserve">
+    <value>자동입력방식</value>
+  </data>
+  <data name="SPC000100" xml:space="preserve">
+    <value>수동입력방식</value>
+  </data>
+  <data name="SPC000101" xml:space="preserve">
+    <value>조건에 만족하지 않습니다.</value>
+  </data>
+  <data name="SPC000102" xml:space="preserve">
+    <value>경고</value>
+  </data>
+  <data name="SPC000103" xml:space="preserve">
+    <value>진행중입니다.</value>
+  </data>
+  <data name="SPC000104" xml:space="preserve">
+    <value>분석할 데이터가 부족합니다.</value>
+  </data>
+  <data name="SPC000105" xml:space="preserve">
+    <value>데이터가 존재하지 않습니다.</value>
+  </data>
+  <data name="SPC000106" xml:space="preserve">
+    <value>측정Data</value>
+  </data>
+  <data name="SPC000107" xml:space="preserve">
+    <value>기초통계관리도</value>
+  </data>
+  <data name="SPC000108" xml:space="preserve">
+    <value>한국어</value>
+  </data>
+  <data name="SPC000109" xml:space="preserve">
+    <value>영어</value>
+  </data>
+  <data name="SPC000110" xml:space="preserve">
+    <value>중국어</value>
+  </data>
+  <data name="SPC000111" xml:space="preserve">
+    <value>다국어 관리</value>
+  </data>
+  <data name="SPC000112" xml:space="preserve">
+    <value>전체</value>
+  </data>
+  <data name="SPC000113" xml:space="preserve">
+    <value>당월</value>
+  </data>
+  <data name="SPC000114" xml:space="preserve">
+    <value>삼개월</value>
+  </data>
+  <data name="SPC000115" xml:space="preserve">
+    <value>미사용포함</value>
+  </data>
+  <data name="SPC000116" xml:space="preserve">
+    <value>공정능력 등급현황</value>
+  </data>
+  <data name="SPC000117" xml:space="preserve">
+    <value>다품종일괄조회</value>
+  </data>
+  <data name="SPC000118" xml:space="preserve">
+    <value>품번</value>
+  </data>
+  <data name="SPC000119" xml:space="preserve">
+    <value>검사항목</value>
+  </data>
+  <data name="SPC000120" xml:space="preserve">
+    <value>칸추가</value>
+  </data>
+  <data name="SPC000121" xml:space="preserve">
+    <value>Data조회</value>
+  </data>
+  <data name="SPC000122" xml:space="preserve">
+    <value>생산수</value>
+  </data>
+  <data name="SPC000123" xml:space="preserve">
+    <value>불량수</value>
+  </data>
+  <data name="SPC000124" xml:space="preserve">
+    <value>초물</value>
+  </data>
+  <data name="SPC000125" xml:space="preserve">
+    <value>중물</value>
+  </data>
+  <data name="SPC000126" xml:space="preserve">
+    <value>종물</value>
+  </data>
+  <data name="SPC000127" xml:space="preserve">
+    <value>작업순서</value>
+  </data>
+  <data name="SPC000128" xml:space="preserve">
+    <value>제품선택</value>
+  </data>
+  <data name="SPC000129" xml:space="preserve">
+    <value>품번선택</value>
+  </data>
+  <data name="SPC000130" xml:space="preserve">
+    <value>SPC관리항목선택</value>
+  </data>
+  <data name="SPC000131" xml:space="preserve">
+    <value>날짜선택</value>
+  </data>
+  <data name="SPC000132" xml:space="preserve">
+    <value>Data입력/수정 후 저장</value>
+  </data>
+  <data name="SPC000133" xml:space="preserve">
+    <value>수동입력DATA 조회</value>
+  </data>
+  <data name="SPC000134" xml:space="preserve">
+    <value>이상원인 발생/조치현황</value>
+  </data>
+  <data name="SPC000135" xml:space="preserve">
+    <value>발생 날짜</value>
+  </data>
+  <data name="SPC000136" xml:space="preserve">
+    <value>조치 날짜</value>
+  </data>
+  <data name="SPC000137" xml:space="preserve">
+    <value>이상상태 Rule</value>
+  </data>
+  <data name="SPC000138" xml:space="preserve">
+    <value>진행상태</value>
+  </data>
+  <data name="SPC000139" xml:space="preserve">
+    <value>확인결과</value>
+  </data>
+  <data name="SPC000140" xml:space="preserve">
+    <value>조치결과</value>
+  </data>
+  <data name="SPC000141" xml:space="preserve">
+    <value>미완료</value>
+  </data>
+  <data name="SPC000142" xml:space="preserve">
+    <value>OCAP 등록</value>
+  </data>
+  <data name="SPC000143" xml:space="preserve">
+    <value>Ppk등급기준</value>
+  </data>
+  <data name="SPC000144" xml:space="preserve">
+    <value>확인사항</value>
+  </data>
+  <data name="SPC000145" xml:space="preserve">
+    <value>조치방법</value>
+  </data>
+  <data name="SPC000146" xml:space="preserve">
+    <value>사용여부</value>
+  </data>
+  <data name="SPC000147" xml:space="preserve">
+    <value>전사실적</value>
+  </data>
+  <data name="SPC000148" xml:space="preserve">
+    <value>세부DATA</value>
+  </data>
+  <data name="SPC000149" xml:space="preserve">
+    <value>날짜 지정</value>
+  </data>
+  <data name="SPC000150" xml:space="preserve">
+    <value>실적</value>
+  </data>
+  <data name="SPC000151" xml:space="preserve">
+    <value>누적</value>
+  </data>
+  <data name="SPC000152" xml:space="preserve">
+    <value>월</value>
+  </data>
+  <data name="SPC000153" xml:space="preserve">
+    <value>월별추이</value>
+  </data>
+  <data name="SPC000154" xml:space="preserve">
+    <value>공정능력</value>
+  </data>
+  <data name="SPC000155" xml:space="preserve">
+    <value>SPC 항목코드</value>
+  </data>
+  <data name="SPC000156" xml:space="preserve">
+    <value>항목 코드</value>
+  </data>
+  <data name="SPC000157" xml:space="preserve">
+    <value>년평균</value>
+  </data>
+  <data name="SPC000158" xml:space="preserve">
+    <value>추이도보기</value>
+  </data>
+  <data name="SPC000159" xml:space="preserve">
+    <value>등록파일 삭제</value>
+  </data>
+  <data name="SPC000160" xml:space="preserve">
+    <value>등록한 파일을 제거하시겠습니까?</value>
+  </data>
+  <data name="SPC000161" xml:space="preserve">
+    <value>파일 삭제</value>
+  </data>
+  <data name="SPC000162" xml:space="preserve">
+    <value>이상원인 Rule 보기</value>
+  </data>
+  <data name="SPC000163" xml:space="preserve">
+    <value>플랜트별 이상원인 발생현황</value>
+  </data>
+  <data name="SPC000164" xml:space="preserve">
+    <value>조치 추이도</value>
+  </data>
+  <data name="SPC000165" xml:space="preserve">
+    <value>이상원인발생건수</value>
+  </data>
+  <data name="SPC000166" xml:space="preserve">
+    <value>이상원인조치현황</value>
+  </data>
+  <data name="SPC000167" xml:space="preserve">
+    <value>완료율</value>
+  </data>
+  <data name="SPC000168" xml:space="preserve">
+    <value>진행중</value>
+  </data>
+  <data name="SPC000169" xml:space="preserve">
+    <value>완료</value>
+  </data>
+  <data name="SPC000170" xml:space="preserve">
+    <value>관리용 관리도 적용 기준 보기</value>
+  </data>
+  <data name="SPC000171" xml:space="preserve">
+    <value>년월 선택</value>
+  </data>
+  <data name="SPC000172" xml:space="preserve">
+    <value>항목 타입</value>
+  </data>
+  <data name="SPC000173" xml:space="preserve">
+    <value>관리도 타입</value>
+  </data>
+  <data name="SPC000174" xml:space="preserve">
+    <value>관리용 관리도 적용기준</value>
+  </data>
+  <data name="SPC000175" xml:space="preserve">
+    <value>기준</value>
+  </data>
+  <data name="SPC000176" xml:space="preserve">
+    <value>항목코드</value>
+  </data>
+  <data name="SPC000177" xml:space="preserve">
+    <value>항목명</value>
+  </data>
+  <data name="SPC000178" xml:space="preserve">
+    <value>data의 수집기간이 1개월 이상</value>
+  </data>
+  <data name="SPC000179" xml:space="preserve">
+    <value>군의 수가 20개 이상</value>
+  </data>
+  <data name="SPC000180" xml:space="preserve">
+    <value>Ppk 1.0이상</value>
+  </data>
+  <data name="SPC000181" xml:space="preserve">
+    <value>관리한계선 재계산시 관리이탈수는 제외</value>
+  </data>
+  <data name="SPC000182" xml:space="preserve">
+    <value>정규분포인 경우(계량형에 한함)</value>
+  </data>
+  <data name="SPC000183" xml:space="preserve">
+    <value>관리이탈수가 전체타점수의 10%이내일 경우</value>
+  </data>
+  <data name="SPC000184" xml:space="preserve">
+    <value>위 5가지 조건시에 관리용으로 변경됩니다.</value>
+  </data>
+  <data name="SPC000185" xml:space="preserve">
+    <value>메일알람이력</value>
+  </data>
+  <data name="SPC000186" xml:space="preserve">
+    <value>이상일자 선택</value>
+  </data>
+  <data name="SPC000187" xml:space="preserve">
+    <value>알람 타입 선택</value>
+  </data>
+  <data name="SPC000188" xml:space="preserve">
+    <value>당일</value>
+  </data>
+  <data name="SPC000189" xml:space="preserve">
+    <value>이상일자</value>
+  </data>
+  <data name="SPC000190" xml:space="preserve">
+    <value>검색날짜(메일발송날짜)</value>
+  </data>
+  <data name="SPC000191" xml:space="preserve">
+    <value>메일 알람 타입</value>
+  </data>
+  <data name="SPC000192" xml:space="preserve">
+    <value>메일 주소</value>
+  </data>
+  <data name="SPC000193" xml:space="preserve">
+    <value>제목</value>
+  </data>
+  <data name="SPC000194" xml:space="preserve">
+    <value>메일</value>
+  </data>
+  <data name="SPC000195" xml:space="preserve">
+    <value>비고</value>
+  </data>
+  <data name="SPC000196" xml:space="preserve">
+    <value>비밀번호 초기화</value>
+  </data>
+  <data name="SPC000197" xml:space="preserve">
+    <value>관리도 설정</value>
+  </data>
+  <data name="SPC000198" xml:space="preserve">
+    <value>관리도 타점</value>
+  </data>
+  <data name="SPC000199" xml:space="preserve">
+    <value>갯수</value>
+  </data>
+  <data name="SPC000200" xml:space="preserve">
+    <value>크기</value>
+  </data>
+  <data name="SPC000201" xml:space="preserve">
+    <value>관리도 색상</value>
+  </data>
+  <data name="SPC000202" xml:space="preserve">
+    <value>규격</value>
+  </data>
+  <data name="SPC000203" xml:space="preserve">
+    <value>관리규격</value>
+  </data>
+  <data name="SPC000204" xml:space="preserve">
+    <value>관리도 제품 설정</value>
+  </data>
+  <data name="SPC000205" xml:space="preserve">
+    <value>관리도 두께</value>
+  </data>
+  <data name="SPC000206" xml:space="preserve">
+    <value>글자 설정</value>
+  </data>
+  <data name="SPC000207" xml:space="preserve">
+    <value>비밀번호 변경</value>
+  </data>
+  <data name="SPC000208" xml:space="preserve">
+    <value>글자명</value>
+  </data>
+  <data name="SPC000209" xml:space="preserve">
+    <value>글자크기</value>
+  </data>
+  <data name="SPC000210" xml:space="preserve">
+    <value>소숫점자리</value>
+  </data>
+  <data name="SPC000211" xml:space="preserve">
+    <value>기존 비밀번호</value>
+  </data>
+  <data name="SPC000212" xml:space="preserve">
+    <value>새 비밀번호</value>
+  </data>
+  <data name="SPC000213" xml:space="preserve">
+    <value>비밀번호 확인</value>
+  </data>
+  <data name="SPC000214" xml:space="preserve">
+    <value>비밀번호 조합 규칙 : 영문 + 숫자 + 특수기호 (순서 상관 없음)</value>
+  </data>
+  <data name="SPC000215" xml:space="preserve">
+    <value>사용 옵션 선택</value>
+  </data>
+  <data name="SPC000216" xml:space="preserve">
+    <value>1개의 점이 중심선으로부터 K 표준 편차 범위 밖에 있음</value>
+  </data>
+  <data name="SPC000217" xml:space="preserve">
+    <value>K개의 연속된 점이 중심선으로부터 같은 쪽에 있음</value>
+  </data>
+  <data name="SPC000218" xml:space="preserve">
+    <value>K개의 연속된 점이 모두 상승 또는 하락</value>
+  </data>
+  <data name="SPC000219" xml:space="preserve">
+    <value>K개의 연속된 점이 교대로 상승 또는 하락</value>
+  </data>
+  <data name="SPC000220" xml:space="preserve">
+    <value>K+1개의 점 중에서 K개 점이 중심선으로부터 2표준 편차 범위 밖에 있음(한쪽)</value>
+  </data>
+  <data name="SPC000221" xml:space="preserve">
+    <value>K+1개의 점 중에서 K개 점이 중심선으로부터 1표준 편차 범위 밖에 있음(한쪽)</value>
+  </data>
+  <data name="SPC000222" xml:space="preserve">
+    <value>K개의 연속된 점이 중심선으로부터 1표준 편차 범위 내에 있음(양쪽)</value>
+  </data>
+  <data name="SPC000223" xml:space="preserve">
+    <value>K개의 연속된 점이 중심선으로부터 1표준 편차 범위 밖에 있음(양쪽)</value>
+  </data>
+  <data name="SPC000224" xml:space="preserve">
+    <value>담당자ID</value>
+  </data>
+  <data name="SPC000225" xml:space="preserve">
+    <value>이름</value>
+  </data>
+  <data name="SPC000226" xml:space="preserve">
+    <value>사용유무</value>
+  </data>
+  <data name="SPC000227" xml:space="preserve">
+    <value>관리선이탈(연속n개)</value>
+  </data>
+  <data name="SPC000228" xml:space="preserve">
+    <value>메일알람설정</value>
+  </data>
+  <data name="SPC000229" xml:space="preserve">
+    <value>팀장여부</value>
+  </data>
+  <data name="SPC000230" xml:space="preserve">
+    <value>관리용 관리도 적용 기준 설정</value>
+  </data>
+  <data name="SPC000231" xml:space="preserve">
+    <value>군의 수가 N개 이상</value>
+  </data>
+  <data name="SPC000232" xml:space="preserve">
+    <value>PPK N이상</value>
+  </data>
+  <data name="SPC000233" xml:space="preserve">
+    <value>정규분포인 경우</value>
+  </data>
+  <data name="SPC000234" xml:space="preserve">
+    <value>관리이탈수가 전체 타점수의 N% 이내일 경우</value>
+  </data>
+  <data name="SPC000235" xml:space="preserve">
+    <value>이미 선택된 데이터가 있습니다.</value>
+  </data>
+  <data name="SPC000236" xml:space="preserve">
+    <value>선택된 데이터가 없습니다.</value>
+  </data>
+  <data name="SPC000237" xml:space="preserve">
+    <value>표준편차 차등적용 Rule</value>
+  </data>
+  <data name="SPC000238" xml:space="preserve">
+    <value>특이사항 기록</value>
+  </data>
+  <data name="SPC000239" xml:space="preserve">
+    <value>관리한계선의 표준편차 차등적용 기준</value>
+  </data>
+  <data name="SPC000240" xml:space="preserve">
+    <value>적용조건</value>
+  </data>
+  <data name="SPC000241" xml:space="preserve">
+    <value>6개월이상 Ppk A등급 유지하는 항목</value>
+  </data>
+  <data name="SPC000242" xml:space="preserve">
+    <value>Xbar(X) 관리도에만 적용 (R, Rm 관리도에는 미적용)</value>
+  </data>
+  <data name="SPC000243" xml:space="preserve">
+    <value>적용표준편차 배수</value>
+  </data>
+  <data name="SPC000244" xml:space="preserve">
+    <value>내용</value>
+  </data>
+  <data name="SPC000245" xml:space="preserve">
+    <value>생산수량</value>
+  </data>
+  <data name="SPC000246" xml:space="preserve">
+    <value>이탈여부</value>
+  </data>
+  <data name="SPC000247" xml:space="preserve">
+    <value>P(불량율)</value>
+  </data>
+  <data name="SPC000248" xml:space="preserve">
+    <value>반영 결과</value>
+  </data>
+  <data name="SPC000249" xml:space="preserve">
+    <value>성공</value>
+  </data>
+  <data name="SPC000250" xml:space="preserve">
+    <value>실패</value>
+  </data>
+  <data name="SPC000251" xml:space="preserve">
+    <value>생산수 OR 불량수 값을 올바르게 입력하여 주세요.</value>
+  </data>
+  <data name="SPC000252" xml:space="preserve">
+    <value>제품을 먼저 선택하여 주세요.</value>
+  </data>
+  <data name="SPC000253" xml:space="preserve">
+    <value>항목을 올바르게 선택하여 주세요.</value>
+  </data>
+  <data name="SPC000254" xml:space="preserve">
+    <value>생산수보다 불량수가 클 수 없습니다.</value>
+  </data>
+  <data name="SPC000255" xml:space="preserve">
+    <value>저장완료..</value>
+  </data>
+  <data name="SPC000256" xml:space="preserve">
+    <value>시료수를 적게 입력했습니다</value>
+  </data>
+  <data name="SPC000257" xml:space="preserve">
+    <value>저장실패</value>
+  </data>
+  <data name="SPC000258" xml:space="preserve">
+    <value>을 저장하지 못했습니다.</value>
+  </data>
+  <data name="SPC000259" xml:space="preserve">
+    <value>잘못된 측정값이 있습니다. 확인하여 주십시오.</value>
+  </data>
+  <data name="SPC000260" xml:space="preserve">
+    <value>저장 결과</value>
+  </data>
+  <data name="SPC000261" xml:space="preserve">
+    <value>SPC 관리항목을 선택하세요.</value>
+  </data>
+  <data name="SPC000262" xml:space="preserve">
+    <value>파일이 삭제되었습니다.</value>
+  </data>
+  <data name="SPC000263" xml:space="preserve">
+    <value>플랜트</value>
+  </data>
+  <data name="SPC000264" xml:space="preserve">
+    <value>플랜트명</value>
+  </data>
+  <data name="SPC000265" xml:space="preserve">
+    <value>품목1코드</value>
+  </data>
+  <data name="SPC000266" xml:space="preserve">
+    <value>품목1명</value>
+  </data>
+  <data name="SPC000267" xml:space="preserve">
+    <value>품목2코드</value>
+  </data>
+  <data name="SPC000268" xml:space="preserve">
+    <value>품목2명</value>
+  </data>
+  <data name="SPC000269" xml:space="preserve">
+    <value>품목3코드</value>
+  </data>
+  <data name="SPC000270" xml:space="preserve">
+    <value>품목3명</value>
+  </data>
+  <data name="SPC000271" xml:space="preserve">
+    <value>작업장코드</value>
+  </data>
+  <data name="SPC000272" xml:space="preserve">
+    <value>작업장명</value>
+  </data>
+  <data name="SPC000273" xml:space="preserve">
+    <value>차종코드</value>
+  </data>
+  <data name="SPC000274" xml:space="preserve">
+    <value>차종명</value>
+  </data>
+  <data name="SPC000275" xml:space="preserve">
+    <value>플랜트코드</value>
+  </data>
+  <data name="SPC000276" xml:space="preserve">
+    <value>플랜트명(한글)</value>
+  </data>
+  <data name="SPC000277" xml:space="preserve">
+    <value>플랜트명(영문)</value>
+  </data>
+  <data name="SPC000278" xml:space="preserve">
+    <value>품목명(한글)</value>
+  </data>
+  <data name="SPC000279" xml:space="preserve">
+    <value>품목명(영문)</value>
+  </data>
+  <data name="SPC000280" xml:space="preserve">
+    <value>품목1</value>
+  </data>
+  <data name="SPC000281" xml:space="preserve">
+    <value>품목2</value>
+  </data>
+  <data name="SPC000282" xml:space="preserve">
+    <value>품목3</value>
+  </data>
+  <data name="SPC000283" xml:space="preserve">
+    <value>작업장/설비</value>
+  </data>
+  <data name="SPC000284" xml:space="preserve">
+    <value>작업장명(한글)</value>
+  </data>
+  <data name="SPC000285" xml:space="preserve">
+    <value>작업장명(영문)</value>
+  </data>
+  <data name="SPC000286" xml:space="preserve">
+    <value>작업장관리</value>
+  </data>
+  <data name="SPC000287" xml:space="preserve">
+    <value>설비관리</value>
+  </data>
+  <data name="SPC000288" xml:space="preserve">
+    <value>품명(한글)</value>
+  </data>
+  <data name="SPC000289" xml:space="preserve">
+    <value>품명(영문)</value>
+  </data>
+  <data name="SPC000290" xml:space="preserve">
+    <value>차종명(한글)</value>
+  </data>
+  <data name="SPC000291" xml:space="preserve">
+    <value>차종명(영문)</value>
+  </data>
+  <data name="SPC000292" xml:space="preserve">
+    <value>검사유형명(한글)</value>
+  </data>
+  <data name="SPC000293" xml:space="preserve">
+    <value>검사유형명(영문)</value>
+  </data>
+  <data name="SPC000294" xml:space="preserve">
+    <value>공정명(한글)</value>
+  </data>
+  <data name="SPC000295" xml:space="preserve">
+    <value>공정명(영문)</value>
+  </data>
+  <data name="SPC000296" xml:space="preserve">
+    <value>매핑테이블</value>
+  </data>
+  <data name="SPC000297" xml:space="preserve">
+    <value>차종관리</value>
+  </data>
+  <data name="SPC000298" xml:space="preserve">
+    <value>검사유형</value>
+  </data>
+  <data name="SPC000299" xml:space="preserve">
+    <value>공정정보</value>
+  </data>
+  <data name="SPC000300" xml:space="preserve">
+    <value>SAP 데이터</value>
+  </data>
+  <data name="SPC000301" xml:space="preserve">
+    <value>ID(사번)</value>
+  </data>
+  <data name="SPC000302" xml:space="preserve">
+    <value>그룹관리</value>
+  </data>
+  <data name="SPC000303" xml:space="preserve">
+    <value>성명</value>
+  </data>
+  <data name="SPC000304" xml:space="preserve">
+    <value>핸드폰번호</value>
+  </data>
+  <data name="SPC000305" xml:space="preserve">
+    <value>메일주소</value>
+  </data>
+  <data name="SPC000306" xml:space="preserve">
+    <value>부서</value>
+  </data>
+  <data name="SPC000307" xml:space="preserve">
+    <value>권한</value>
+  </data>
+  <data name="SPC000308" xml:space="preserve">
+    <value>그룹코드</value>
+  </data>
+  <data name="SPC000309" xml:space="preserve">
+    <value>그룹명(한글)</value>
+  </data>
+  <data name="SPC000310" xml:space="preserve">
+    <value>그룹명(영문)</value>
+  </data>
+  <data name="SPC000311" xml:space="preserve">
+    <value>그룹명</value>
+  </data>
+  <data name="SPC000312" xml:space="preserve">
+    <value>개별코드</value>
+  </data>
+  <data name="SPC000313" xml:space="preserve">
+    <value>개별코드명(한글)</value>
+  </data>
+  <data name="SPC000314" xml:space="preserve">
+    <value>개별코드명(영문)</value>
+  </data>
+  <data name="SPC000315" xml:space="preserve">
+    <value>개별관리</value>
+  </data>
+  <data name="SPC000316" xml:space="preserve">
+    <value>공정코드</value>
+  </data>
+  <data name="SPC000317" xml:space="preserve">
+    <value>검사유형코드</value>
+  </data>
+  <data name="SPC000318" xml:space="preserve">
+    <value>공정명</value>
+  </data>
+  <data name="SPC000319" xml:space="preserve">
+    <value>검사항목코드</value>
+  </data>
+  <data name="SPC000320" xml:space="preserve">
+    <value>검사항목명(한글)</value>
+  </data>
+  <data name="SPC000321" xml:space="preserve">
+    <value>검사항목명(영문)</value>
+  </data>
+  <data name="SPC000322" xml:space="preserve">
+    <value>군크기</value>
+  </data>
+  <data name="SPC000323" xml:space="preserve">
+    <value>샘플크기</value>
+  </data>
+  <data name="SPC000324" xml:space="preserve">
+    <value>중심규격</value>
+  </data>
+  <data name="SPC000325" xml:space="preserve">
+    <value>상한규격</value>
+  </data>
+  <data name="SPC000326" xml:space="preserve">
+    <value>하한규격</value>
+  </data>
+  <data name="SPC000327" xml:space="preserve">
+    <value>규격정보</value>
+  </data>
+  <data name="SPC000328" xml:space="preserve">
+    <value>Limit(상한)</value>
+  </data>
+  <data name="SPC000329" xml:space="preserve">
+    <value>Limit(하한)</value>
+  </data>
+  <data name="SPC000330" xml:space="preserve">
+    <value>자동여부</value>
+  </data>
+  <data name="SPC000331" xml:space="preserve">
+    <value>관리항목특성</value>
+  </data>
+  <data name="SPC000332" xml:space="preserve">
+    <value>관리특성</value>
+  </data>
+  <data name="SPC000333" xml:space="preserve">
+    <value>관리용관리도적용여부</value>
+  </data>
+  <data name="SPC000334" xml:space="preserve">
+    <value>xbar CL(관리-중심)</value>
+  </data>
+  <data name="SPC000335" xml:space="preserve">
+    <value>xbar UCL(관리상한)</value>
+  </data>
+  <data name="SPC000336" xml:space="preserve">
+    <value>xbar LCL(관리하한)</value>
+  </data>
+  <data name="SPC000337" xml:space="preserve">
+    <value>R CL(관리중심)</value>
+  </data>
+  <data name="SPC000338" xml:space="preserve">
+    <value>R UCL(관리상한)</value>
+  </data>
+  <data name="SPC000339" xml:space="preserve">
+    <value>R LCL(관리하한)</value>
+  </data>
+  <data name="SPC000340" xml:space="preserve">
+    <value>관리용-자동수정</value>
+  </data>
+  <data name="SPC000341" xml:space="preserve">
+    <value>로그인 이력</value>
+  </data>
+  <data name="SPC000342" xml:space="preserve">
+    <value>접속일자</value>
+  </data>
+  <data name="SPC000343" xml:space="preserve">
+    <value>종료일자</value>
+  </data>
+  <data name="SPC000344" xml:space="preserve">
+    <value>사용자ID</value>
+  </data>
+  <data name="SPC000345" xml:space="preserve">
+    <value>사용자이름</value>
+  </data>
+  <data name="SPC000346" xml:space="preserve">
+    <value>사업부 코드</value>
+  </data>
+  <data name="SPC000347" xml:space="preserve">
+    <value>작업일</value>
+  </data>
+  <data name="SPC000348" xml:space="preserve">
+    <value>사번</value>
+  </data>
+  <data name="SPC000349" xml:space="preserve">
+    <value>회사정보를 선택하세요.</value>
+  </data>
+  <data name="SPC000350" xml:space="preserve">
+    <value>아이디를 입력하세요.</value>
+  </data>
+  <data name="SPC000351" xml:space="preserve">
+    <value>비밀번호를 입력하세요.</value>
+  </data>
+  <data name="SPC000352" xml:space="preserve">
+    <value>아이디가 존재하지 않습니다.</value>
+  </data>
+  <data name="SPC000353" xml:space="preserve">
+    <value>관리자에게 문의하십시오.</value>
+  </data>
+  <data name="SPC000354" xml:space="preserve">
+    <value>비밀번호가 일치하지 않습니다.</value>
+  </data>
+  <data name="SPC000355" xml:space="preserve">
+    <value>입력하신 비밀번호가 일치하지 않습니다.</value>
+  </data>
+  <data name="SPC000356" xml:space="preserve">
+    <value>영문 + 숫자 + 특수기호 (순서 상관 없음)</value>
+  </data>
+  <data name="SPC000357" xml:space="preserve">
+    <value>조합으로 비밀번호를 입력하세요.</value>
+  </data>
+  <data name="SPC000358" xml:space="preserve">
+    <value>저장되었습니다.</value>
+  </data>
+  <data name="SPC000359" xml:space="preserve">
+    <value>저장실패하였습니다.</value>
+  </data>
+  <data name="SPC000360" xml:space="preserve">
+    <value>화면</value>
+  </data>
+  <data name="SPC000361" xml:space="preserve">
+    <value>컬럼1</value>
+  </data>
+  <data name="SPC000362" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="SPC000363" xml:space="preserve">
+    <value>컬럼2</value>
+  </data>
+  <data name="SPC000364" xml:space="preserve">
+    <value>컬럼3</value>
+  </data>
+  <data name="SPC000365" xml:space="preserve">
+    <value>그리드 컬럼</value>
+  </data>
+  <data name="SPC000366" xml:space="preserve">
+    <value>최근 1 주</value>
+  </data>
+  <data name="SPC000367" xml:space="preserve">
+    <value>최근 2 주</value>
+  </data>
+  <data name="SPC000368" xml:space="preserve">
+    <value>최근 3 주</value>
+  </data>
+  <data name="SPC000369" xml:space="preserve">
+    <value>최근 4 주</value>
+  </data>
+  <data name="SPC000370" xml:space="preserve">
+    <value>데이터 수집 기간</value>
+  </data>
+  <data name="SPC000371" xml:space="preserve">
+    <value>현재 페이지</value>
+  </data>
+  <data name="SPC000372" xml:space="preserve">
+    <value>화면 닫기</value>
+  </data>
+  <data name="SPC000373" xml:space="preserve">
+    <value>항목 설정</value>
+  </data>
+  <data name="SPC000374" xml:space="preserve">
+    <value>정지</value>
+  </data>
+  <data name="SPC000375" xml:space="preserve">
+    <value>현장 모니터링</value>
+  </data>
+  <data name="SPC000376" xml:space="preserve">
+    <value>이상점 수</value>
+  </data>
+  <data name="SPC000377" xml:space="preserve">
+    <value>현재 항목</value>
+  </data>
+  <data name="SPC000378" xml:space="preserve">
+    <value>LS오토모티브</value>
+  </data>
+  <data name="SPC000379" xml:space="preserve">
+    <value>대성전기</value>
+  </data>
+  <data name="SPC000380" xml:space="preserve">
+    <value>양산여부</value>
+  </data>
+  <data name="SPC000381" xml:space="preserve">
+    <value>운영DB</value>
+  </data>
+  <data name="SPC000382" xml:space="preserve">
+    <value>1개월</value>
+  </data>
+  <data name="SPC000383" xml:space="preserve">
+    <value>3개월</value>
+  </data>
+  <data name="SPC000384" xml:space="preserve">
+    <value>6개월</value>
+  </data>
+  <data name="SPC000385" xml:space="preserve">
+    <value>1년</value>
+  </data>
+  <data name="SPC000386" xml:space="preserve">
+    <value>2년</value>
+  </data>
+  <data name="SPC000387" xml:space="preserve">
+    <value>3년</value>
+  </data>
+  <data name="SPC000388" xml:space="preserve">
+    <value>전체관리도</value>
+  </data>
+  <data name="SPC000389" xml:space="preserve">
+    <value>관리용관리도</value>
+  </data>
+  <data name="SPC000390" xml:space="preserve">
+    <value>해석용관리도</value>
+  </data>
+  <data name="SPC000391" xml:space="preserve">
+    <value>관리 용도</value>
+  </data>
+  <data name="SPC000392" xml:space="preserve">
+    <value>년</value>
+  </data>
+  <data name="SPC000393" xml:space="preserve">
+    <value>주</value>
+  </data>
+  <data name="SPC000394" xml:space="preserve">
+    <value>일</value>
+  </data>
+  <data name="SPC000395" xml:space="preserve">
+    <value>항목설정에서 모니터링할 항목을 설정하세요.</value>
+  </data>
+  <data name="SPC000396" xml:space="preserve">
+    <value>선택된 항목이 없습니다.</value>
+  </data>
+  <data name="SPC000397" xml:space="preserve">
+    <value>도움말 파일을 찾을 수 없습니다.</value>
+  </data>
+  <data name="SPC000398" xml:space="preserve">
+    <value>안내</value>
+  </data>
+  <data name="SPC000399" xml:space="preserve">
+    <value>즐겨찾기에 추가하시겠습니까?</value>
+  </data>
+  <data name="SPC000400" xml:space="preserve">
+    <value>즐겨찾기를 삭제하시겠습니까?</value>
+  </data>
+  <data name="SPC000401" xml:space="preserve">
+    <value>종료하시겠습니까?</value>
+  </data>
+  <data name="SPC000402" xml:space="preserve">
+    <value>엑셀 파일 형식이 아닙니다.</value>
+  </data>
+  <data name="SPC000403" xml:space="preserve">
+    <value>선택된 행이 없습니다.</value>
+  </data>
+  <data name="SPC000404" xml:space="preserve">
+    <value>선택된 행을 삭제하시겠습니까?</value>
+  </data>
+  <data name="SPC000405" xml:space="preserve">
+    <value>등록된 데이터는 취소할 수 없습니다.</value>
+  </data>
+  <data name="SPC000406" xml:space="preserve">
+    <value>추가된 행에 대해서만 취소기능을 사용할 수 있습니다.</value>
+  </data>
+  <data name="SPC000407" xml:space="preserve">
+    <value>확인하시고 저장하여 주세요.</value>
+  </data>
+  <data name="SPC000408" xml:space="preserve">
+    <value>필수코드가 입력되지 않은 행이 있습니다.</value>
+  </data>
+  <data name="SPC000409" xml:space="preserve">
+    <value>중복코드</value>
+  </data>
+  <data name="SPC000410" xml:space="preserve">
+    <value>코드</value>
+  </data>
+  <data name="SPC000411" xml:space="preserve">
+    <value>가 이미 존재합니다.(</value>
+  </data>
+  <data name="SPC000412" xml:space="preserve">
+    <value>행</value>
+  </data>
+  <data name="SPC000413" xml:space="preserve">
+    <value>'키=값'으로 된 문자열 형태가 아닙니다.</value>
+  </data>
+  <data name="SPC000414" xml:space="preserve">
+    <value>행추가</value>
+  </data>
+  <data name="SPC000415" xml:space="preserve">
+    <value>복사</value>
+  </data>
+  <data name="SPC000416" xml:space="preserve">
+    <value>붙여넣기</value>
+  </data>
+  <data name="SPC000417" xml:space="preserve">
+    <value>이상조치 분석</value>
+  </data>
+  <data name="SPC000418" xml:space="preserve">
+    <value>이전일</value>
+  </data>
+  <data name="SPC000419" xml:space="preserve">
+    <value>다음일</value>
+  </data>
+  <data name="SPC000420" xml:space="preserve">
+    <value>년도</value>
+  </data>
+  <data name="SPC000421" xml:space="preserve">
+    <value>이상조치 등록</value>
+  </data>
+  <data name="SPC000422" xml:space="preserve">
+    <value>확인자</value>
+  </data>
+  <data name="SPC000423" xml:space="preserve">
+    <value>처리결과</value>
+  </data>
+  <data name="SPC000424" xml:space="preserve">
+    <value>이상조치 절차서</value>
+  </data>
+  <data name="SPC000425" xml:space="preserve">
+    <value>공정능력 추이현황 차트</value>
+  </data>
+  <data name="SPC000426" xml:space="preserve">
+    <value>전수DATA 조회</value>
+  </data>
+  <data name="SPC000427" xml:space="preserve">
+    <value>단계구분</value>
+  </data>
+  <data name="SPC000428" xml:space="preserve">
+    <value>관리한계수동조정</value>
+  </data>
+  <data name="SPC000429" xml:space="preserve">
+    <value>통계량 추가항목 표시</value>
+  </data>
+  <data name="SPC000430" xml:space="preserve">
+    <value>관리도용도</value>
+  </data>
+  <data name="SPC000431" xml:space="preserve">
+    <value>전수DATA</value>
+  </data>
+  <data name="SPC000432" xml:space="preserve">
+    <value>분석결과</value>
+  </data>
+  <data name="SPC000433" xml:space="preserve">
+    <value>설비</value>
+  </data>
+  <data name="SPC000434" xml:space="preserve">
+    <value>공정능력분석</value>
+  </data>
+  <data name="SPC000435" xml:space="preserve">
+    <value>숨겨진항목 보기</value>
+  </data>
+  <data name="SPC000436" xml:space="preserve">
+    <value>관리항목 전체선택</value>
+  </data>
+  <data name="SPC000437" xml:space="preserve">
+    <value>Ppk 등급판정기준</value>
+  </data>
+  <data name="SPC000438" xml:space="preserve">
+    <value>수동입력</value>
+  </data>
+  <data name="SPC000439" xml:space="preserve">
+    <value>정보</value>
+  </data>
+  <data name="SPC000440" xml:space="preserve">
+    <value>초품</value>
+  </data>
+  <data name="SPC000441" xml:space="preserve">
+    <value>중품</value>
+  </data>
+  <data name="SPC000442" xml:space="preserve">
+    <value>종품</value>
+  </data>
+  <data name="SPC000443" xml:space="preserve">
+    <value>주간</value>
+  </data>
+  <data name="SPC000444" xml:space="preserve">
+    <value>야간</value>
+  </data>
+  <data name="SPC000445" xml:space="preserve">
+    <value>주야구분</value>
+  </data>
+  <data name="SPC000446" xml:space="preserve">
+    <value>검사자</value>
+  </data>
+  <data name="SPC000447" xml:space="preserve">
+    <value>검사일자</value>
+  </data>
+  <data name="SPC000448" xml:space="preserve">
+    <value>로트번호</value>
+  </data>
+  <data name="SPC000449" xml:space="preserve">
+    <value>R 관리도</value>
+  </data>
+  <data name="SPC000450" xml:space="preserve">
+    <value>XBar 관리도</value>
+  </data>
+  <data name="SPC000451" xml:space="preserve">
+    <value>사업부/법인</value>
+  </data>
+  <data name="SPC000452" xml:space="preserve">
+    <value>특성</value>
+  </data>
+  <data name="SPC000453" xml:space="preserve">
+    <value>소계</value>
+  </data>
+  <data name="SPC000454" xml:space="preserve">
+    <value>차종</value>
+  </data>
+  <data name="SPC000455" xml:space="preserve">
+    <value>정체일수</value>
+  </data>
+  <data name="SPC000456" xml:space="preserve">
+    <value>D-6월</value>
+  </data>
+  <data name="SPC000457" xml:space="preserve">
+    <value>D-5월</value>
+  </data>
+  <data name="SPC000458" xml:space="preserve">
+    <value>D-4월</value>
+  </data>
+  <data name="SPC000459" xml:space="preserve">
+    <value>D-3월</value>
+  </data>
+  <data name="SPC000460" xml:space="preserve">
+    <value>D-2월</value>
+  </data>
+  <data name="SPC000461" xml:space="preserve">
+    <value>D-1월</value>
+  </data>
+  <data name="SPC000462" xml:space="preserve">
+    <value>D월</value>
+  </data>
+  <data name="SPC000463" xml:space="preserve">
+    <value>제품(품번)별 Data Table</value>
+  </data>
+  <data name="SPC000464" xml:space="preserve">
+    <value>관리항목</value>
+  </data>
+  <data name="SPC000465" xml:space="preserve">
+    <value>관리용도</value>
+  </data>
+  <data name="SPC000466" xml:space="preserve">
+    <value>공정능력현황 세부정보</value>
+  </data>
+  <data name="SPC000467" xml:space="preserve">
+    <value>관리항목 현황</value>
+  </data>
+  <data name="SPC000468" xml:space="preserve">
+    <value>이상원인 Rule</value>
+  </data>
+  <data name="SPC000469" xml:space="preserve">
+    <value>1월</value>
+  </data>
+  <data name="SPC000470" xml:space="preserve">
+    <value>2월</value>
+  </data>
+  <data name="SPC000471" xml:space="preserve">
+    <value>3월</value>
+  </data>
+  <data name="SPC000472" xml:space="preserve">
+    <value>4월</value>
+  </data>
+  <data name="SPC000473" xml:space="preserve">
+    <value>5월</value>
+  </data>
+  <data name="SPC000474" xml:space="preserve">
+    <value>6월</value>
+  </data>
+  <data name="SPC000475" xml:space="preserve">
+    <value>7월</value>
+  </data>
+  <data name="SPC000476" xml:space="preserve">
+    <value>8월</value>
+  </data>
+  <data name="SPC000477" xml:space="preserve">
+    <value>9월</value>
+  </data>
+  <data name="SPC000478" xml:space="preserve">
+    <value>10월</value>
+  </data>
+  <data name="SPC000479" xml:space="preserve">
+    <value>11월</value>
+  </data>
+  <data name="SPC000480" xml:space="preserve">
+    <value>12월</value>
+  </data>
+  <data name="SPC000481" xml:space="preserve">
+    <value>HMI사업부</value>
+  </data>
+  <data name="SPC000482" xml:space="preserve">
+    <value>Worst현황</value>
+  </data>
+  <data name="SPC000483" xml:space="preserve">
+    <value>제품별 이상원인 발생현황</value>
+  </data>
+  <data name="SPC000484" xml:space="preserve">
+    <value>전장사업부</value>
+  </data>
+  <data name="SPC000485" xml:space="preserve">
+    <value>품번별 이상원인 발생현황</value>
+  </data>
+  <data name="SPC000486" xml:space="preserve">
+    <value>전장사업부MC생산팀</value>
+  </data>
+  <data name="SPC000487" xml:space="preserve">
+    <value>생산기술본부</value>
+  </data>
+  <data name="SPC000488" xml:space="preserve">
+    <value>OOS발생건수</value>
+  </data>
+  <data name="SPC000489" xml:space="preserve">
+    <value>공정이상 Rule</value>
+  </data>
+  <data name="SPC000490" xml:space="preserve">
+    <value>순위</value>
+  </data>
+  <data name="SPC000491" xml:space="preserve">
+    <value>세부실적</value>
+  </data>
+  <data name="SPC000492" xml:space="preserve">
+    <value>이상원인발생룰</value>
+  </data>
+  <data name="SPC000493" xml:space="preserve">
+    <value>사업부별</value>
+  </data>
+  <data name="SPC000494" xml:space="preserve">
+    <value>전장</value>
+  </data>
+  <data name="SPC000495" xml:space="preserve">
+    <value>스위치</value>
+  </data>
+  <data name="SPC000496" xml:space="preserve">
+    <value>해외법인</value>
+  </data>
+  <data name="SPC000497" xml:space="preserve">
+    <value>목표</value>
+  </data>
+  <data name="SPC000498" xml:space="preserve">
+    <value>합계</value>
+  </data>
+  <data name="SPC000499" xml:space="preserve">
+    <value>사업부별/품목별/제품별 관리도 전환 정체율</value>
+  </data>
+  <data name="SPC000500" xml:space="preserve">
+    <value>사업부선택</value>
+  </data>
+  <data name="SPC000501" xml:space="preserve">
+    <value>전월 실적</value>
+  </data>
+  <data name="SPC000502" xml:space="preserve">
+    <value>15년 누적</value>
+  </data>
+  <data name="SPC000503" xml:space="preserve">
+    <value>당월 실적</value>
+  </data>
+  <data name="SPC000504" xml:space="preserve">
+    <value>제품별 이상원인 발생 추이도</value>
+  </data>
+  <data name="SPC000505" xml:space="preserve">
+    <value>품번별 이상원인 발생 추이도</value>
+  </data>
+  <data name="SPC000506" xml:space="preserve">
+    <value>관리대상항목수</value>
+  </data>
+  <data name="SPC000507" xml:space="preserve">
+    <value>3개월이상 정체</value>
+  </data>
+  <data name="SPC000508" xml:space="preserve">
+    <value>평균정체일수</value>
+  </data>
+  <data name="SPC000509" xml:space="preserve">
+    <value>미적용항목수</value>
+  </data>
+  <data name="SPC000510" xml:space="preserve">
+    <value>관리항목수</value>
+  </data>
+  <data name="SPC000511" xml:space="preserve">
+    <value>기준1</value>
+  </data>
+  <data name="SPC000512" xml:space="preserve">
+    <value>기준2</value>
+  </data>
+  <data name="SPC000513" xml:space="preserve">
+    <value>기준3</value>
+  </data>
+  <data name="SPC000514" xml:space="preserve">
+    <value>기준4</value>
+  </data>
+  <data name="SPC000515" xml:space="preserve">
+    <value>기준5</value>
+  </data>
+  <data name="SPC000516" xml:space="preserve">
+    <value>사업부코드</value>
+  </data>
+  <data name="SPC000517" xml:space="preserve">
+    <value>사업부별실적</value>
+  </data>
+  <data name="SPC000518" xml:space="preserve">
+    <value>제품별 공정능력 등급현황</value>
+  </data>
+  <data name="SPC000519" xml:space="preserve">
+    <value>A등급</value>
+  </data>
+  <data name="SPC000520" xml:space="preserve">
+    <value>B등급</value>
+  </data>
+  <data name="SPC000521" xml:space="preserve">
+    <value>C등급</value>
+  </data>
+  <data name="SPC000522" xml:space="preserve">
+    <value>D등급</value>
+  </data>
+  <data name="SPC000523" xml:space="preserve">
+    <value>E등급</value>
+  </data>
+  <data name="SPC000524" xml:space="preserve">
+    <value>SPC관리항목등록</value>
+  </data>
+  <data name="SPC000525" xml:space="preserve">
+    <value>관리상한</value>
+  </data>
+  <data name="SPC000526" xml:space="preserve">
+    <value>관리하한</value>
+  </data>
+  <data name="SPC000527" xml:space="preserve">
+    <value>칸 추가하기</value>
+  </data>
+  <data name="SPC000528" xml:space="preserve">
+    <value>SPC관리항목데이터매핑</value>
+  </data>
+  <data name="SPC000529" xml:space="preserve">
+    <value>SPC 항목명</value>
+  </data>
+  <data name="SPC000530" xml:space="preserve">
+    <value>신규품번</value>
+  </data>
+  <data name="SPC000531" xml:space="preserve">
+    <value>기존품번</value>
+  </data>
+  <data name="SPC000532" xml:space="preserve">
+    <value>검사항목코드명</value>
+  </data>
+  <data name="SPC000533" xml:space="preserve">
+    <value>관리용적용여부</value>
+  </data>
+  <data name="SPC000534" xml:space="preserve">
+    <value>생산 현황</value>
+  </data>
+  <data name="SPC000535" xml:space="preserve">
+    <value>DB 연결 설정</value>
+  </data>
+  <data name="SPC000536" xml:space="preserve">
+    <value>부서코드</value>
+  </data>
+  <data name="SPC000537" xml:space="preserve">
+    <value>화면캡춰</value>
+  </data>
+  <data name="SPC000538" xml:space="preserve">
+    <value>종합분석현황</value>
+  </data>
+  <data name="SPC000539" xml:space="preserve">
+    <value>상관분석</value>
+  </data>
+  <data name="SPC000540" xml:space="preserve">
+    <value>시정조치</value>
+  </data>
+  <data name="SPC000541" xml:space="preserve">
+    <value>이상발생현황</value>
+  </data>
+  <data name="SPC000542" xml:space="preserve">
+    <value>수동검사항목</value>
+  </data>
+  <data name="SPC000543" xml:space="preserve">
+    <value>로그인현황</value>
+  </data>
+  <data name="SPC000544" xml:space="preserve">
+    <value>Data입력</value>
+  </data>
+  <data name="SPC000545" xml:space="preserve">
+    <value>관리도적용기준설정</value>
+  </data>
+  <data name="SPC000546" xml:space="preserve">
+    <value>처리현황</value>
+  </data>
+  <data name="SPC000547" xml:space="preserve">
+    <value>OCAP(시정조치)</value>
+  </data>
+  <data name="SPC000548" xml:space="preserve">
+    <value>SPC 모니터링</value>
+  </data>
+  <data name="SPC000549" xml:space="preserve">
+    <value>선택 항목</value>
+  </data>
+  <data name="SPC000550" xml:space="preserve">
+    <value>항목 선택</value>
+  </data>
+  <data name="SPC000551" xml:space="preserve">
+    <value>선택 제거</value>
+  </data>
+  <data name="SPC000552" xml:space="preserve">
+    <value>저장 및 닫기</value>
+  </data>
+  <data name="SPC000553" xml:space="preserve">
+    <value>이상발생Rule</value>
+  </data>
+  <data name="SPC000554" xml:space="preserve">
+    <value>전월</value>
+  </data>
+  <data name="SPC000555" xml:space="preserve">
+    <value>내용이 입력되지 않았습니다.</value>
+  </data>
+  <data name="SPC000556" xml:space="preserve">
+    <value>알림</value>
+  </data>
+  <data name="SPC000557" xml:space="preserve">
+    <value>이상건수</value>
+  </data>
+  <data name="SPC000558" xml:space="preserve">
+    <value>매우 우수</value>
+  </data>
+  <data name="SPC000559" xml:space="preserve">
+    <value>양호</value>
+  </data>
+  <data name="SPC000560" xml:space="preserve">
+    <value>보통</value>
+  </data>
+  <data name="SPC000561" xml:space="preserve">
+    <value>부족</value>
+  </data>
+  <data name="SPC000562" xml:space="preserve">
+    <value>매우 부족</value>
+  </data>
+  <data name="SPC000563" xml:space="preserve">
+    <value>분포</value>
+  </data>
+  <data name="SPC000564" xml:space="preserve">
+    <value>확인결과 항목이 입력되지 않았습니다.</value>
+  </data>
+  <data name="SPC000565" xml:space="preserve">
+    <value>확인결과 항목을 입력 후, 저장하여 주세요.</value>
+  </data>
+  <data name="SPC000566" xml:space="preserve">
+    <value>조치결과 항목이 입력되지 않았습니다.</value>
+  </data>
+  <data name="SPC000567" xml:space="preserve">
+    <value>조치결과 항목을 입력 후, 저장하여 주세요.</value>
+  </data>
+  <data name="SPC000568" xml:space="preserve">
+    <value>날짜</value>
+  </data>
+  <data name="SPC000569" xml:space="preserve">
+    <value>제품코드</value>
+  </data>
+  <data name="SPC000570" xml:space="preserve">
+    <value>일간</value>
+  </data>
+  <data name="SPC000571" xml:space="preserve">
+    <value>월간</value>
+  </data>
+  <data name="SPC000572" xml:space="preserve">
+    <value>항목</value>
+  </data>
+  <data name="SPC000573" xml:space="preserve">
+    <value>추이도</value>
+  </data>
+  <data name="SPC000574" xml:space="preserve">
+    <value>차트</value>
+  </data>
+  <data name="SPC000575" xml:space="preserve">
+    <value>이탈</value>
+  </data>
+  <data name="SPC000576" xml:space="preserve">
+    <value>정상</value>
+  </data>
+  <data name="SPC000577" xml:space="preserve">
+    <value>먼저 상단 조회버튼을 이용해주세요</value>
+  </data>
+  <data name="SPC000578" xml:space="preserve">
+    <value>스펙이 정의되지 않은 항목이 하나 이상 있습니다.</value>
+  </data>
+  <data name="SPC000579" xml:space="preserve">
+    <value>미확인</value>
+  </data>
+  <data name="SPC000580" xml:space="preserve">
+    <value>이상발생추이현황</value>
+  </data>
+  <data name="SPC000581" xml:space="preserve">
+    <value>관리용 관리도 적용 기준</value>
+  </data>
+  <data name="SPC000582" xml:space="preserve">
+    <value>사업부명</value>
+  </data>
+  <data name="SPC000583" xml:space="preserve">
+    <value>표준편차차등적용</value>
+  </data>
+  <data name="SPC000584" xml:space="preserve">
+    <value>관리용 관리도 전용 기준 설정</value>
+  </data>
+  <data name="SPC000585" xml:space="preserve">
+    <value>품번코드</value>
+  </data>
+  <data name="SPC000586" xml:space="preserve">
+    <value>이슈 상세 내용</value>
+  </data>
+  <data name="SPC000587" xml:space="preserve">
+    <value>등록자</value>
+  </data>
+  <data name="SPC000588" xml:space="preserve">
+    <value>이슈일</value>
+  </data>
+  <data name="SPC000589" xml:space="preserve">
+    <value>처리내용</value>
+  </data>
+  <data name="SPC000590" xml:space="preserve">
+    <value>처리담당자</value>
+  </data>
+  <data name="SPC000591" xml:space="preserve">
+    <value>처리일자</value>
+  </data>
+  <data name="SPC000592" xml:space="preserve">
+    <value>완료여부</value>
+  </data>
+  <data name="SPC000593" xml:space="preserve">
+    <value>총 이슈</value>
+  </data>
+  <data name="SPC000594" xml:space="preserve">
+    <value>완료 이슈</value>
+  </data>
+  <data name="SPC000595" xml:space="preserve">
+    <value>대기 이슈</value>
+  </data>
+  <data name="SPC000596" xml:space="preserve">
+    <value>시작</value>
+  </data>
+  <data name="SPC000597" xml:space="preserve">
+    <value>닫기</value>
+  </data>
+  <data name="SPC000598" xml:space="preserve">
+    <value>관리이탈</value>
+  </data>
+  <data name="SPC000599" xml:space="preserve">
+    <value>해당 기간에 계산된 데이터가 없습니다.</value>
+  </data>
+  <data name="SPC000600" xml:space="preserve">
+    <value>좌 치우침</value>
+  </data>
+  <data name="SPC000601" xml:space="preserve">
+    <value>우 치우침</value>
+  </data>
+  <data name="SPC000602" xml:space="preserve">
+    <value>이탈점</value>
+  </data>
+  <data name="SPC000603" xml:space="preserve">
+    <value>공정</value>
+  </data>
+  <data name="SPC000604" xml:space="preserve">
+    <value>대첵등록</value>
+  </data>
+  <data name="SPC000605" xml:space="preserve">
+    <value>파일이 저장되었습니다.</value>
+  </data>
+  <data name="SPC000606" xml:space="preserve">
+    <value>파일이 없습니다.</value>
+  </data>
+  <data name="SPC000607" xml:space="preserve">
+    <value>파일이 열려있습니다.</value>
+  </data>
+  <data name="SPC000608" xml:space="preserve">
+    <value>기존 파일을 닫아주세요.</value>
+  </data>
+  <data name="SPC000609" xml:space="preserve">
+    <value>연 평균</value>
+  </data>
+  <data name="SPC000610" xml:space="preserve">
+    <value>정보수정</value>
+  </data>
+  <data name="SPC000611" xml:space="preserve">
+    <value>저장성공</value>
+  </data>
+  <data name="SPC000612" xml:space="preserve">
+    <value>결과 저장</value>
+  </data>
+  <data name="SPC000613" xml:space="preserve">
+    <value>검색 기간</value>
+  </data>
+  <data name="SPC000614" xml:space="preserve">
+    <value>품명 전체선택</value>
+  </data>
+  <data name="SPC000615" xml:space="preserve">
+    <value>등록됨</value>
+  </data>
+  <data name="SPC000616" xml:space="preserve">
+    <value>선택하신 항목이 없거나, 해당항목의 기간 내 데이터가 없습니다.</value>
+  </data>
+  <data name="SPC000617" xml:space="preserve">
+    <value>선택</value>
+  </data>
+  <data name="SPC000618" xml:space="preserve">
+    <value>품번별 SPC 항목 등록</value>
+  </data>
+  <data name="SPC000619" xml:space="preserve">
+    <value>모두 선택하기</value>
+  </data>
+  <data name="SPC000620" xml:space="preserve">
+    <value>미사용 항목입니다.</value>
+  </data>
+  <data name="SPC000621" xml:space="preserve">
+    <value>항목 전체 선택</value>
+  </data>
+  <data name="SPC000622" xml:space="preserve">
+    <value>세부 데이터</value>
+  </data>
+  <data name="SPC000623" xml:space="preserve">
+    <value>검색 조건이 올바르지 않습니다.</value>
+  </data>
+  <data name="SPC000624" xml:space="preserve">
+    <value>검사유형명</value>
+  </data>
+  <data name="SPC000625" xml:space="preserve">
+    <value>해당 항목의 SPEC이 정의되어 있지 않습니다.</value>
+  </data>
+  <data name="SPC000626" xml:space="preserve">
+    <value>공정코드2</value>
+  </data>
+  <data name="SPC000627" xml:space="preserve">
+    <value>새로운 공정코드는 공정코드2에 입력하세요</value>
+  </data>
+  <data name="SPC000628" xml:space="preserve">
+    <value>이하</value>
+  </data>
+  <data name="SPC000629" xml:space="preserve">
+    <value>이상</value>
+  </data>
+  <data name="SPC000630" xml:space="preserve">
+    <value>저장 하시겠습니까?</value>
+  </data>
+  <data name="SPC000631" xml:space="preserve">
+    <value>제품별 검사항목 정보</value>
+  </data>
+</root>

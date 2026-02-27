@@ -1,0 +1,47 @@
+﻿[
+    {
+        "FileName": "Customer.Framework.Data.dll",
+        "Url": "http://",
+        "UpdateDate": "2018-03-29 15:16:26"
+    },
+	{
+        "FileName": "Customer.SPC.Business.dll",
+        "Url": "http://",
+        "UpdateDate": "2018-03-29 15:16:26"
+    },
+	{
+        "FileName": "Customer.SPC.Setting.dll",
+        "Url": "http://",
+        "UpdateDate": "2018-03-29 15:16:26"
+    },
+	{
+        "FileName": "Solva.Framework.Comm.dll",
+        "Url": "http://",
+        "UpdateDate": "2018-03-29 15:16:26"
+    },
+	{
+        "FileName": "Solva.Framework.Data.dll",
+        "Url": "http://",
+        "UpdateDate": "2018-03-29 15:16:26"
+    },
+	{
+        "FileName": "Solva.SPC.ControlChart.dll",
+        "Url": "http://",
+        "UpdateDate": "2018-03-29 15:16:26"
+    },
+	{
+        "FileName": "Solva.SPC.exe",
+        "Url": "http://",
+        "UpdateDate": "2018-03-29 15:16:26"
+    },
+	{
+        "FileName": "Solva.SPC.Graph.dll",
+        "Url": "http://",
+        "UpdateDate": "2018-03-29 15:16:26"
+    },
+	{
+        "FileName": "Solva.STAT.Basic.dll",
+        "Url": "http://",
+        "UpdateDate": "2018-03-29 15:16:26"
+    }
+]

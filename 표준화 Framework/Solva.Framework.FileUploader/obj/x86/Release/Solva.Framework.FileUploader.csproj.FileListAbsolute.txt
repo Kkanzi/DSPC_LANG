@@ -1,0 +1,14 @@
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.FileUploader\bin\Release\Solva.Framework.FileUploader.exe.config
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.FileUploader\bin\Release\Solva.Framework.FileUploader.exe
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.FileUploader\bin\Release\Solva.Framework.FileUploader.pdb
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.FileUploader\bin\Release\Solva.Framework.DB.dll
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.FileUploader\bin\Release\Oracle.DataAccess.dll
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.FileUploader\bin\Release\Solva.Framework.DB.pdb
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.FileUploader\obj\x86\Release\Solva.Framework.FileUploader.csprojAssemblyReference.cache
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.FileUploader\obj\x86\Release\Solva.Framework.FileUploader.FileUploader.resources
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.FileUploader\obj\x86\Release\Solva.Framework.FileUploader.Properties.Resources.resources
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.FileUploader\obj\x86\Release\Solva.Framework.FileUploader.csproj.GenerateResource.cache
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.FileUploader\obj\x86\Release\Solva.Framework.FileUploader.csproj.CoreCompileInputs.cache
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.FileUploader\obj\x86\Release\Solva.Framework.FileUploader.csproj.CopyComplete
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.FileUploader\obj\x86\Release\Solva.Framework.FileUploader.exe
+C:\Users\River-J\Desktop\HD현대\90. 개발소스\DSPC\표준화 Framework\Solva.Framework.FileUploader\obj\x86\Release\Solva.Framework.FileUploader.pdb

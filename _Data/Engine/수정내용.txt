@@ -1,0 +1,285 @@
+﻿2020-06-22 DI 협력사SPC 시스템 화면정의서에 의한 수정/개발
+1. 협력업체 ( 기준정보 )  > 기준정보(품번)(SPC002050)  사업부 컬럼 :( Heavy / Engine) 추가
+	-> 공통코드의 : Division 사용   Default : Heavy  
+	-> TBL_COM_GOODS에 DIVISION 컬럼 추가
+	-> TBL_COM_CODEINFO 공통코드에 division 그룹 Heavy / Engine 코드 데이타 추가
+	-> USP_GET_GOODS_LIST 프로시져 수정
+	-> SPC002050 수정완료
+
+2. 협력업체 ( 기준정보 )  > 기준정보( Spec 정보) (SPC002100)  -. Cp / Cpk 수정 저장이 되도록
+	-> 공통코드의 : Cp_Cpk_Use 사용   Default : Cpk
+	-> TBL_SPC_GOODSINSPECT에 Cp_Cpk_Use 컬럼 추가
+	-> TBL_COM_CODEINFO 공통코드에 Cp_Cpk_Use 그룹 Cp / Cpk 코드 데이타 추가
+	-> USP_GET_GOODSINSPECT_LIST 프로시져 수정
+	-> SPC002100 수정완료
+
+
+3. 협력업체 ( 기준정보 )  > 기준정보(사용자 관리) (SPC001040)  -. 부서관리 추가, 지역 추가
+	-> 공통코드의 department  사용
+	-> 코드는 이미 있으나 화면에 표출안되게 되어있어 표출하게  변경함
+	-> SPC001040 수정완료
+
+
+4. 협력업체 ( 기준정보 )  > 기준정보(개인정보관리) (SPC001050)  
+	-> 부서, 지역 Admin은 수정가능, User는 수정 불가
+	-> 수정완료
+
+2020-06-23 DI 협력사SPC 시스템 화면정의서에 의한 수정/개발
+1. 협력업체 ( 기준정보 )  > 기준정보(품번) 추가 컬럼  MQ 전송 수정
+	-> Division
+	-> USP_GET_MQ_GOODS_LIST 수정
+
+2. 협력업체 ( 기준정보 )  > 기준정보( Spec 정보)  추가 컬럼  MQ 전송 수정
+	-> Cp_Cpk_Use
+	-> USP_GET_MQ_GOODSINSPECT_LIST 수정
+
+3. 부서코드 MQ 전송 추가 
+	-> USP_GET_MQ_DEPARTMENT_LIST 생성
+	-> Customer.Server.UploadBasicInfo > frmMain 코드 수정
+
+2020-06-25 DI 협력사SPC 시스템 화면정의서에 의한 수정/개발
+1. MQ 데이타 연동 수정
+   -> department 연동 부분 추가
+   -> 테스트 진행 데이타 연동 안됨 -> 소스에 문제가 있었음 -> 정상작동 소스 찾음 -> 2019-10-08일 버전으로 다시 작업
+   -> 테스트서버에 문제가 있어 MQ 데이타 연동 진행중
+
+2020-06-26 DI 협력사SPC 시스템 화면정의서에 의한 수정/개발
+1. 업데이트 정보 MAIN 화면에 표출및 바로 업데이트 가능 추가
+	-> 업데이트 분석
+	-> 업데이트 체크 로직 추가
+	-> frmMain > ProgramUpdateCheckWeb()
+	-> 최초실행 또는 메뉴 클릭시 업데이트 검사 -> 업데이트 정보 상단 표출 -> 업데이트 버튼 클릭-> 업데이트 프로그램 가동 - > 다시 프로그램 시작 -> 재로그인
+
+2. SPEC 정보 (SPC002100) 리스트 컬럼 삭제
+	삭제 컬럼
+		최소(선택입력)
+		최대(선택입력)
+		고정성관리선 여부 : Y
+		고정성 sub관리하한
+		고정성 sub관리중앙
+		고정성 sub관리상한
+		데이터 타입
+		자동여부
+	-> USP_GET_GOODSINSPECT_LIST 프로시저 수정 -> OPL_YN을 Y로 디폴트 값 유지 수정
+
+2020-06-29 협력사SPC 시스템 화면정의서에 의한 수정/개발
+1. 협력업체 ( DATA 입력) (InputMeasureData.cs) 2020-06-29 ~2020-07-01
+   가. 관리도 View 추가
+   나. 관리도  View 선택시 챠트 표현 
+		 모달이 아닌 별도의 창으로
+		 측정값 하나가 저장되면
+		창이 없으면 popup을 띄우며 데이타를 보여준다
+		창이 있으면 앞으로 나오게 하고 데이터를 보여준다
+	-> 수정완료
+
+2020-06-30 협력사SPC 시스템 화면정의서에 의한 수정/개발
+1. MQ 전송 시 1회 / 1일 인증을 하는데 (Customer.Server.UploadBasicInfo )
+	두번재는 인증을 하지 않아 instance 명이 누락이 되는 현상 발생
+	-> config 파일에 instance name 관리 추가
+	-> Customer.Framework.Data > clsRabbitMQ.cs 수정
+
+2. MQ 전송 Data 전송 시도 후 send_YN 이 Y 로 변경이 되는데 ( Customer.Server.UploadBasicInfo )
+   전송이 실패되면   send_YN 을 N 로 유지 
+   -> Customer.Server.UploadBasicInfo 수정
+   -> Customer.Framework.Data > clsRabbitMQ.cs 수정
+
+3. 계량형 관리도(SPC003010)에서 Cp/Cpk 구분값을 보여준다.
+   수정 불가이며, 현재정의된 데이터를 보여줌
+   -> SPC003010.cs 수정
+   -> popInspectionSelect.cs 수정
+   -> InspectionSelectInfo.cs 수정
+   -> DB USP_GET_GOODSINSPECT_LIST 수정
+
+4. 공정능력 추이도(SPC005020)에서 사용자가 선택한 Cp/Cpk 로 데이터 전개
+   -> 프로시져 USP_TRENDS_CPK 수정 완료
+
+2020-07-01 DI 협력사SPC 시스템 화면정의서에 의한 수정/개발
+1. SPEC 정보 (SPC002100)  CP/CPK  --> Cp/Cpk ( 국제 표준 용어)
+	-> 수정완료
+2. 계량형 관리도(SPC003010)에서 상단 텍스트 박스 Cp/Cpk 수정 금지
+	-> 수정완료
+3. 공정능력 추이도(SPC005020) SPEC 정보와 같이 Cp/Cpk 추가
+	-> USP_TRENDS_CPK 프로시져 수정
+	-> SPC005020.cs 컬럼 추가
+4. 공정능력 추이도(SPC005020) 월 Cell 클릭시 해당월의 알공정 능력 추이 View
+	-> SP_TRENDS_DAY_CPK 프로시져 신규 추가
+	-> SPC005020.cs 수정
+	-> popDayTrends.cs 신규 추가
+
+
+2020-07-02 DI 협력사SPC 시스템 화면정의서에 의한 수정/개발
+1. Monitoring 개발
+	-> Customer.Framework.Monitoring 신규 프로젝트 생성
+	-> 신규 개발
+	-> 화면 UI 만 원진 사용함 , 모든 개발 내용은 기존 두산 계량형 관리도 사용 모듈과 동일하게 개발
+	-> Query.cs 
+		가. GetMonInspectTodayList()
+		나. GetMonInspectData()
+	-> DB 프로시져
+		가. USP_GET_MON_INSPECT_TODAY_LIST
+		나. USP_GET_MON_INSPECT_DATA
+
+
+2020-07-03 김성남 수정
+1. 차트공용모듈에서  차트 관리이탈 포인트 추가시 2번이상 이탈점 제외함 
+	-> Solva.SPC.ControlChart -> ucChartMain -> drawChart() 
+
+
+2020-07-06 DI 협력사SPC 시스템 화면정의서에 의한 수정/개발
+1. 모니터링 : 개발 완료
+	가. NG 건수와 이상점 발생건수를 별도 프로시져와 별도 구분으로 화면 표현
+		-> USP_GET_MON_INSPECT_TODAY_BAD_ABNORMAL_CNT 김성남부장님이 프로시져 개발
+	나. 이상점수에 0 이상일시 빨간색 표현
+	다. 각 항목의 Cp, Cpk 에 따라 모니터링 화면 상의 Cp, Cpk에 색상표시
+
+
+2020-07-07 DI 협력사SPC 시스템 화면정의서에 의한 수정/개발
+1. 협력업체 ( DATA 입력) (InputMeasureData.cs) 
+   측정기에따른 셋팅 및 팝업 여부 확인 분석 
+   -> 문서 작성하여 김성남 부장님에게 전송함
+
+2.  삭제 컬럼 살리기(3개)
+    gridCol = XGridUtils.DevGrid_Add_Cell(this.gridGodsInsp, "CUT_LOWER", "최소(선택입력)", true, true, false, 100, idxColumnCount++);
+    gridCol = XGridUtils.DevGrid_Add_Cell(this.gridGodsInsp, "CUT_UPPER", "최대(선택입력)", true, true, false, 100, idxColumnCount++);
+    gridCol = XGridUtils.DevGrid_Add_Cell(this.gridGodsInsp, "DATA_TYPE_ID", "데이터타입", true, true, false, 80, idxColumnCount++); 
+	-> 수정완료
+
+3. "DATA_TYPE_ID", "데이터타입" 컬럼을 LUKUP 표시,  기본값 dtNormal
+    SELECT *
+    FROM TBL_COM_CODEINFO
+    WHERE GROUP_CODE = 'dataType' 
+	-> 수정완료
+
+2020-07-08 DI 협력사SPC 시스템 화면정의서에 의한 수정/개발
+1. 신규 추가 :
+    협력사 SPC를 사용하는 PC의 DATE TIME을
+    협력사 SPC MSSQL 서버의 시간과 동기화 
+       -. LOGIN 시 반영 
+	--> 완료
+
+2020-07-16 김성남부장님 지시
+1. 팩토리가 두개일경우도 있어 사용안함으로 처리 (InputMeasureData.cs)
+   -> 팩토리가 두개 있어도 시스템에 문제 없다고 정의 하심
+
+2020-07-17 DI 협력사SPC 시스템 화면정의서에 의한 수정/개발
+SPC Program
+1. 마스터 관리 코드 수정불가 처리 :
+    -> 고객 정보 SPC002005
+    -> 설비 정보 SPC002011
+    -> 품목군 관리 SPC002020
+	-> "SPC002050":   // 품번 정보
+	-> "SPC002060":   // 단위공정 관리
+	-> "SPC002090":   // 항목 관리
+	-> 수정완료
+
+2. 메인화면 버전 정보 변경 : 2020-08-17 01
+	-> 수정완료
+3. 프로그램 실행시 관리자 권한 승급 요구 추가
+	-> 수정완료
+4. SPC 메인 프로그램에서 중복실행방지  코드 수정 , Monitoring도 
+	-> 수정완료
+
+MQ전송
+1. MQ 전송 프로그램에서 일단 dev 진행 추후 운영으로 직접 변경하신다고 함 <- 김성남 부장님
+
+System Setup Wizard
+1. 설치 프로그램 생성시 config 다른 업체정보 뺄것
+2. TASK 등록 MQ 전송 프로그램 주기를 하루 한번 -> 매시간마다로 변경
+	-> 수정완료
+3. Task 등록시 모든 프로그램 -s 옵션 추가
+	-> 수정완료
+4. DoosanInfracoreCustomerID 를 모두 1000 으로 셋팅
+	-> 수정완료
+
+
+2020-07-20 DI 협력사SPC 시스템 화면정의서에 의한 수정/개발
+1. Data 입력 (InputMeasureData)
+	가. 확인을 좌측으로 이동 -> 수정함
+	나. 버튼 사이즈 좀 많이 키우기 -> 수정함
+
+2020-07-21 DI 협력사SPC 시스템 화면정의서에 의한 수정/개발
+1. Data 입력 (InputMeasureData)
+	가. LOOKUP 박스에서 터치시 바로 팝업 선택 창 나오게 수정 완료
+	나. 품번선택 콤보에서 콤보내용이 5개 나오게 수정 완료 
+	다. 현재 선택 상태 저장 버튼 사용하여 저장 기능 추가
+	라. 프로그램 실행후 화면 표출시 마지막 선택상태 불러와서 기본 값으로 셋팅하고
+        마지막 입력 상태로 전환 기능 -> 수정완료
+
+2020-07-23 DI 협력사SPC 시스템 화면정의서에 의한 수정/개발
+1. Data 입력 (InputMeasureData)
+	가. 현재 선택 상태 저장 버튼 사용하여 저장 기능 추가
+	나. 프로그램 실행후 화면 표출시 마지막 선택상태 불러와서 기본 값으로 셋팅하고
+        마지막 입력 상태로 전환 기능 -> 수정완료
+
+2020-07-27 DI 협력사SPC 시스템 화면정의서에 의한 수정/개발
+1. 사용자의 권한에 따라 Favorite 메뉴를 개인정보관리 화면에서 선택하게 하고
+	시스템 가동시 자동으로 화면에 표출하게
+	TBL_COM_MEMBERS 의 FAVORITE_MENU 컬럼사용
+	-> frmMain.cs, SPC001050.cs, Query.cs, UserInfo.cs , ucMenuNavigator.cs 수정함
+	-> 수정완료
+
+2020-07-28 ~ 30
+1. 협력사 업데이트 방식 변경 개발
+   가. 두산에서 협력사로의 업데이트: 솔바 웹서버 에서 협력사 웹서버로 다운로드 
+       협력사 내부 SPC 프로그램에서 업데이트 :  협력사 웹서버에서 다운로드 하여 업데이트
+   -> 
+        두산에서 협력사로의 업데이트: 솔바 웹서버 에서 협력사 DB로 다운로드 
+        협력사 내부 SPC 프로그램에서 업데이트 :  협력사 DB 애서 다운로드 하여 업데이트
+
+    프로그램 수정 범위 : 3개 : Update Server, Update Client. Setup
+
+2. 모니터링 시간 표시 기능 추가
+3. 모니터링 칼라 변경 수정하였으나 원복
+4. 협력사 설치 및 통신 테스트 
+
+2020-07-30
+1. 공장 정보 화면 일부 컬럼명 수정 
+
+
+2020-08-13
+1. 모니터링 시작시 데이타가 없어도 데이타 조회 시도하는 시간을 상단에 표기하도록 수정
+   -> 데이타가 없을경우 과거 시간이 나옴 <- 수정함
+2. DATA 입력 화면에서 (InputMeasureData.cs) 화면이 커질때 등록일과 일자가 떨어져서 표출
+	-> UI 수정 완료
+3. DB 일괄수정용 sql파일에서 아래내용 추가,수정
+	가. [TBL_COM_CODEGROUP] 에 division , Cp_Cpk_Use 그룹 추가 코드 추가
+	나. [TBL_COM_MEMBERS] 에서 [FAVORITE_MENU]의 not null을 null로 수정
+	다. USP_GET_MON_INSPECT_TODAY_BAD_ABNORMAL_CNT 에서 DONGLIN 부분 삭제
+
+
+2020-10-08 김건호
+1. 메인폼 타이틀 Config 파일로 관리하도록 수정
+	-> setTitle() 수정, LoadSetTitle() 추가
+2. InputMeasureData 화면 CAS 프로그램 체크박스 Config 파일로 관리하도록 수정
+	-> 기존의 셋업파일은 0(CAS사용안함)으로 설정되었으나 1(CAS사용)로 변경했음
+3. SPC003015 화면 
+	-> 콤보박스UI VALUE -> CODE + VALUE 변경
+4. RegisterSpecOut, SPC006010 
+	-> 미처리 체크박스 Config 파일로 관리하도록 수정
+	-> 조치완료된 항목 재등록 불가
+	-> 다중등록시 처리된 항목 미표시
+
+2020-12-08
+1. SPEC 정보 수정
+   -> SUB관리등 표현 되도록
+   -> 엑셀 UPLOAD 수정 : 컬럼조정
+   -> 데이타 티입 표현 수정
+2. 계량형 관리도
+   -> 데이타탭이 데이타 0 이 null 표시 되는 부분 수정
+3. 데이타 측정
+   --> dtSelect 일 경우 저장후에도 창이 올라오는 불편함이 있어 제거해 달라는 요청
+
+2021-01-18
+1. 항목정보 자동증가 변경
+   ID가 있으면 ID 사용, 없으면 증가로직으로 반영
+
+2021-02-24
+1. 대경기업의 경우
+   타이틀, 이미지 변경요청의 처리
+
+
+
+* 보류 사항
+ 2020-07-01 김성남 부장님 아래 내용 복잡함 확인하고 , 보류.
+ 1) 계량형 관리도(SPC003010)에서  검색 popup창을 빼기
+    검색 팝업 사용 1군데임
